@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-11-28T22:13Z",
-"count": 1910,
+"generated_at": "2026-11-28T23:10Z",
+"count": 1911,
 "jobs": [
 {
 "id": "4494253745",
@@ -914,7 +914,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4454315122",
@@ -2420,6 +2420,22 @@
 "work_auth": "Authorization required",
 "work_model": "Remote",
 "employment": "Full-time"
+},
+{
+"id": "6aa413c4f3aa936e2cdaf9f6",
+"source": "Jobright",
+"title": "2027 Intern - Digital Strategy Analyst, Strategic Advisory",
+"company": "Adobe",
+"location": "New York, NY",
+"url": "https://careers.adobe.com/us/en/job/ADOBUSR171828EXTERNALENUS/2027-intern-digital-strategy-analyst-strategic-advisory",
+"posted_at": "2026-11-27T17:36Z",
+"found_at": "2026-11-28T23:07Z",
+"score": 89,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "6aed0a1eab48a70793820cab",
