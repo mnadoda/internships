@@ -1,7 +1,103 @@
 {
-"generated_at": "2026-11-28T17:11Z",
-"count": 1883,
+"generated_at": "2026-11-28T18:11Z",
+"count": 1889,
 "jobs": [
+{
+"id": "4461921887",
+"source": "LinkedIn",
+"title": "Substation Engineer Intern - Grid (Summer 2027)",
+"company": "Sargent & Lundy",
+"location": "Phoenix, AZ",
+"url": "https://www.linkedin.com/jobs/view/substation-engineer-intern-grid-summer-2027-at-sargent-lundy-4461921887",
+"posted_at": "2026-11-28T18:06Z",
+"found_at": "2026-11-28T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4488461680",
+"source": "LinkedIn",
+"title": "2027 Information Technology Internship",
+"company": "Federal Reserve Bank of St. Louis",
+"location": "St Louis, MO",
+"url": "https://www.linkedin.com/jobs/view/2027-information-technology-internship-at-federal-reserve-bank-of-st-louis-4488461680",
+"posted_at": "2026-11-28T17:51Z",
+"found_at": "2026-11-28T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4488725444",
+"source": "LinkedIn",
+"title": "Research Intern - AI & Human Systems",
+"company": "Microsoft",
+"location": "New York, NY",
+"url": "https://www.linkedin.com/jobs/view/research-intern-ai-human-systems-at-microsoft-4488725444",
+"posted_at": "2026-11-28T17:35Z",
+"found_at": "2026-11-28T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4471688167",
+"source": "LinkedIn",
+"title": "Machine Learning Co-Op (Summer 2027)",
+"company": "Hendrickson",
+"location": "Canton, OH",
+"url": "https://www.linkedin.com/jobs/view/machine-learning-co-op-summer-2027-at-hendrickson-4471688167",
+"posted_at": "2026-11-28T17:30Z",
+"found_at": "2026-11-28T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4461343320",
+"source": "LinkedIn",
+"title": "2027 Summer Internship - Survey",
+"company": "Pape-Dawson",
+"location": "Newnan, GA",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-internship-survey-at-pape-dawson-4461343320",
+"posted_at": "2026-11-28T17:17Z",
+"found_at": "2026-11-28T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4461331666",
+"source": "LinkedIn",
+"title": "2027 Summer Internship - Survey",
+"company": "Pape-Dawson",
+"location": "Marietta, GA",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-internship-survey-at-pape-dawson-4461331666",
+"posted_at": "2026-11-28T17:07Z",
+"found_at": "2026-11-28T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4488463019",
 "source": "LinkedIn",
@@ -701,11 +797,14 @@
 "posted_at": "2026-11-28T11:07Z",
 "found_at": "2026-11-28T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4461339576",
@@ -717,11 +816,13 @@
 "posted_at": "2026-11-28T11:07Z",
 "found_at": "2026-11-28T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4488423115",
