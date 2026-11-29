@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-29T08:12Z",
+"generated_at": "2026-11-29T09:10Z",
 "count": 1950,
 "jobs": [
 {
@@ -1192,7 +1192,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "6aee290fc7498922fe0c90a5",
@@ -1239,11 +1239,14 @@
 "posted_at": "2026-11-28T15:29Z",
 "found_at": "2026-11-28T16:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4477323905",
