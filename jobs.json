@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-11-29T01:10Z",
-"count": 1923,
+"generated_at": "2026-11-29T02:10Z",
+"count": 1924,
 "jobs": [
 {
 "id": "4495384912",
@@ -1049,6 +1049,22 @@
 "employment": "Internship"
 },
 {
+"id": "6aee1dbb5c81f621d3111da6",
+"source": "Jobright",
+"title": "Implementation Consultant Intern",
+"company": "Paylocity",
+"location": "Rochester, NY",
+"url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49143",
+"posted_at": "2026-11-28T13:55Z",
+"found_at": "2026-11-29T02:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
 "id": "4480320514",
 "source": "LinkedIn",
 "title": "Intern, Finance & Investor Relations",
@@ -1058,11 +1074,13 @@
 "posted_at": "2026-11-28T12:55Z",
 "found_at": "2026-11-28T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4480133720",
@@ -1092,11 +1110,13 @@
 "posted_at": "2026-11-28T12:38Z",
 "found_at": "2026-11-28T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4470101168",
