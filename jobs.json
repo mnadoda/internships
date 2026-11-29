@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-11-29T03:11Z",
-"count": 1933,
+"generated_at": "2026-11-29T04:11Z",
+"count": 1934,
 "jobs": [
 {
 "id": "4496049936",
@@ -1032,11 +1032,13 @@
 "posted_at": "2026-11-28T15:01Z",
 "found_at": "2026-11-28T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4461385809",
@@ -1064,11 +1066,14 @@
 "posted_at": "2026-11-28T14:46Z",
 "found_at": "2026-11-28T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4470164443",
@@ -1080,11 +1085,13 @@
 "posted_at": "2026-11-28T14:41Z",
 "found_at": "2026-11-28T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4461783877",
@@ -1112,11 +1119,14 @@
 "posted_at": "2026-11-28T14:24Z",
 "found_at": "2026-11-28T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4460650469",
@@ -1128,11 +1138,13 @@
 "posted_at": "2026-11-28T14:21Z",
 "found_at": "2026-11-28T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4480157117",
@@ -1160,11 +1172,13 @@
 "posted_at": "2026-11-28T14:07Z",
 "found_at": "2026-11-28T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "6b089ecbaa59d5ea1da51fa0",
@@ -2232,6 +2246,22 @@
 "degree": "Bachelor's",
 "work_auth": "Authorization required",
 "work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "6a99dbb490a313642c6533c0",
+"source": "Jobright",
+"title": "Strategy & Operations Intern",
+"company": "Impact Advisors",
+"location": "United States",
+"url": "https://impactadvisors.wd501.myworkdayjobs.com/impactadvisors/job/US-Remote/Strategy---Operations-Intern_R101898",
+"posted_at": "2026-11-28T03:11Z",
+"found_at": "2026-11-29T04:07Z",
+"score": 81,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Remote",
 "employment": "Internship"
 },
 {
