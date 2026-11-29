@@ -1,7 +1,171 @@
 {
-"generated_at": "2026-11-29T17:12Z",
-"count": 1998,
+"generated_at": "2026-11-29T18:15Z",
+"count": 2008,
 "jobs": [
+{
+"id": "4461195649",
+"source": "LinkedIn",
+"title": "Application Engineer Intern, MS - Summer 2027",
+"company": "Marvell Technology",
+"location": "Westlake Village, CA",
+"url": "https://www.linkedin.com/jobs/view/application-engineer-intern-ms-summer-2027-at-marvell-technology-4461195649",
+"posted_at": "2026-11-29T18:05Z",
+"found_at": "2026-11-29T18:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4461922814",
+"source": "LinkedIn",
+"title": "Substation Engineer Intern - Grid (Summer 2027)",
+"company": "Sargent & Lundy",
+"location": "Charlotte, NC",
+"url": "https://www.linkedin.com/jobs/view/substation-engineer-intern-grid-summer-2027-at-sargent-lundy-4461922814",
+"posted_at": "2026-11-29T18:01Z",
+"found_at": "2026-11-29T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4472222185",
+"source": "LinkedIn",
+"title": "Intern, Operations Engineering",
+"company": "Day & Zimmermann",
+"location": "Middletown, IA",
+"url": "https://www.linkedin.com/jobs/view/intern-operations-engineering-at-day-zimmermann-4472222185",
+"posted_at": "2026-11-29T17:59Z",
+"found_at": "2026-11-29T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4461400585",
+"source": "LinkedIn",
+"title": "Application Engineer Intern, MS - Summer 2027",
+"company": "Marvell Technology",
+"location": "Santa Clara, CA",
+"url": "https://www.linkedin.com/jobs/view/application-engineer-intern-ms-summer-2027-at-marvell-technology-4461400585",
+"posted_at": "2026-11-29T17:58Z",
+"found_at": "2026-11-29T18:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4460748837",
+"source": "LinkedIn",
+"title": "Civil Engineering Intern - Summer 2027",
+"company": "STV",
+"location": "Franklin, TN",
+"url": "https://www.linkedin.com/jobs/view/civil-engineering-intern-summer-2027-at-stv-4460748837",
+"posted_at": "2026-11-29T17:56Z",
+"found_at": "2026-11-29T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4462863522",
+"source": "LinkedIn",
+"title": "Digital Solutions Intern",
+"company": "Arconic",
+"location": "Pittsburgh, PA",
+"url": "https://www.linkedin.com/jobs/view/digital-solutions-intern-at-arconic-4462863522",
+"posted_at": "2026-11-29T17:53Z",
+"found_at": "2026-11-29T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4477742286",
+"source": "LinkedIn",
+"title": "Civil Engineering Intern - Summer 2027",
+"company": "STV",
+"location": "Lexington, KY",
+"url": "https://www.linkedin.com/jobs/view/civil-engineering-intern-summer-2027-at-stv-4477742286",
+"posted_at": "2026-11-29T17:52Z",
+"found_at": "2026-11-29T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4494037231",
+"source": "LinkedIn",
+"title": "Intern, R&D Graduate Summer - FORSEES: Future of Research for Secure Energy and Earth Systems, Onsite",
+"company": "Sandia National Laboratories",
+"location": "Albuquerque, NM",
+"url": "https://www.linkedin.com/jobs/view/intern-r-d-graduate-summer-forsees-future-of-research-for-secure-energy-and-earth-systems-onsite-at-sandia-national-laboratories-4494037231",
+"posted_at": "2026-11-29T17:46Z",
+"found_at": "2026-11-29T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": ""
+},
+{
+"id": "4494278838",
+"source": "LinkedIn",
+"title": "Data Analyst Intern",
+"company": "Future Mode",
+"location": "Waller County, TX",
+"url": "https://www.linkedin.com/jobs/view/data-analyst-intern-at-future-mode-4494278838",
+"posted_at": "2026-11-29T17:07Z",
+"found_at": "2026-11-29T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4469778636",
+"source": "LinkedIn",
+"title": "Sales Internship - Summer 2027",
+"company": "The Kendall Group",
+"location": "Midland, MI",
+"url": "https://www.linkedin.com/jobs/view/sales-internship-summer-2027-at-the-kendall-group-4469778636",
+"posted_at": "2026-11-29T17:07Z",
+"found_at": "2026-11-29T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4461938611",
 "source": "LinkedIn",
@@ -1818,11 +1982,13 @@
 "posted_at": "2026-11-28T17:30Z",
 "found_at": "2026-11-28T18:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4461343320",
@@ -1838,7 +2004,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4461331666",
@@ -1854,7 +2020,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4488463019",
