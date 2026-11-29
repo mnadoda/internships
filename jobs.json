@@ -1,7 +1,77 @@
 {
-"generated_at": "2026-11-29T00:11Z",
-"count": 1919,
+"generated_at": "2026-11-29T01:10Z",
+"count": 1923,
 "jobs": [
+{
+"id": "4495384912",
+"source": "LinkedIn",
+"title": "UI/UX Design Intern",
+"company": "Labils",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/ui-ux-design-intern-at-labils-4495384912",
+"posted_at": "2026-11-29T01:00Z",
+"found_at": "2026-11-29T01:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Volunteer"
+},
+{
+"id": "4496052210",
+"source": "LinkedIn",
+"title": "Test Engineering Intern – EE Major (ANX0053)",
+"company": "AeroNex Systems",
+"location": "Milwaukee, WI",
+"url": "https://www.linkedin.com/jobs/view/test-engineering-intern-%E2%80%93-ee-major-anx0053-at-aeronex-systems-4496052210",
+"posted_at": "2026-11-29T00:49Z",
+"found_at": "2026-11-29T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4496041966",
+"source": "LinkedIn",
+"title": "Hospital Administration Internship - Summer 2027",
+"company": "Via Linda Behavioral Hospital",
+"location": "Scottsdale, AZ",
+"url": "https://www.linkedin.com/jobs/view/hospital-administration-internship-summer-2027-at-via-linda-behavioral-hospital-4496041966",
+"posted_at": "2026-11-29T00:44Z",
+"found_at": "2026-11-29T01:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4494254799",
+"source": "LinkedIn",
+"title": "Trim Engineering Intern",
+"company": "Adient",
+"location": "Plymouth, MI",
+"url": "https://www.linkedin.com/jobs/view/trim-engineering-intern-at-adient-4494254799",
+"posted_at": "2026-11-29T00:34Z",
+"found_at": "2026-11-29T01:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
 {
 "id": "4494247890",
 "source": "LinkedIn",
@@ -1054,11 +1124,14 @@
 "posted_at": "2026-11-28T12:30Z",
 "found_at": "2026-11-28T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Volunteer"
 },
 {
 "id": "4462858713",
