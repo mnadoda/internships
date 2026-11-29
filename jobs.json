@@ -1,7 +1,138 @@
 {
-"generated_at": "2026-11-29T12:10Z",
-"count": 1969,
+"generated_at": "2026-11-29T13:11Z",
+"count": 1978,
 "jobs": [
+{
+"id": "4454319066",
+"source": "LinkedIn",
+"title": "Technical Sales Engineering Intern - IT Channel (Summer 2027)",
+"company": "Vertiv",
+"location": "Columbus, OH",
+"url": "https://www.linkedin.com/jobs/view/technical-sales-engineering-intern-it-channel-summer-2027-at-vertiv-4454319066",
+"posted_at": "2026-11-29T13:06Z",
+"found_at": "2026-11-29T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4463611737",
+"source": "LinkedIn",
+"title": "Engineering Co-op - Summer 2027",
+"company": "RoviSys",
+"location": "Holly Springs, NC",
+"url": "https://www.linkedin.com/jobs/view/engineering-co-op-summer-2027-at-rovisys-4463611737",
+"posted_at": "2026-11-29T13:03Z",
+"found_at": "2026-11-29T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4470040615",
+"source": "LinkedIn",
+"title": "Planning Intern",
+"company": "Michael Baker International",
+"location": "Milwaukee, WI",
+"url": "https://www.linkedin.com/jobs/view/planning-intern-at-michael-baker-international-4470040615",
+"posted_at": "2026-11-29T12:45Z",
+"found_at": "2026-11-29T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Part-time"
+},
+{
+"id": "4479635750",
+"source": "LinkedIn",
+"title": "Branch Intern",
+"company": "Border States",
+"location": "Duluth, MN",
+"url": "https://www.linkedin.com/jobs/view/branch-intern-at-border-states-4479635750",
+"posted_at": "2026-11-29T12:45Z",
+"found_at": "2026-11-29T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4470175165",
+"source": "LinkedIn",
+"title": "Water Engineer Summer Intern",
+"company": "Arcadis",
+"location": "San Antonio, TX",
+"url": "https://www.linkedin.com/jobs/view/water-engineer-summer-intern-at-arcadis-4470175165",
+"posted_at": "2026-11-29T12:44Z",
+"found_at": "2026-11-29T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4487643700",
+"source": "LinkedIn",
+"title": "Legal & Compliance Intern - Marketing Operations",
+"company": "Greystar",
+"location": "Arizona, United States",
+"url": "https://www.linkedin.com/jobs/view/legal-compliance-intern-marketing-operations-at-greystar-4487643700",
+"posted_at": "2026-11-29T12:40Z",
+"found_at": "2026-11-29T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4462328182",
+"source": "LinkedIn",
+"title": "Networks PMO Intern",
+"company": "Ericsson",
+"location": "Plano, TX",
+"url": "https://www.linkedin.com/jobs/view/networks-pmo-intern-at-ericsson-4462328182",
+"posted_at": "2026-11-29T12:26Z",
+"found_at": "2026-11-29T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4488736453",
+"source": "LinkedIn",
+"title": "Area Leader Trainee Intern",
+"company": "7-Eleven",
+"location": "Arlington, VA",
+"url": "https://www.linkedin.com/jobs/view/area-leader-trainee-intern-at-7-eleven-4488736453",
+"posted_at": "2026-11-29T12:12Z",
+"found_at": "2026-11-29T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4450832803",
 "source": "LinkedIn",
@@ -305,6 +436,22 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
+},
+{
+"id": "6af904e15c0a9086f36142be",
+"source": "Jobright",
+"title": "Strategy Student Experience - Spring 2027 Job Details | Doosan Corp",
+"company": "Bobcat Company",
+"location": "Buford, GA",
+"url": "https://jobs.doosan.com/bobcat/job/Buford-Strategy-Student-Experience-Spring-2027-ND-30518/1426199800/",
+"posted_at": "2026-11-29T09:09Z",
+"found_at": "2026-11-29T13:07Z",
+"score": 86,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4494284215",
@@ -1388,11 +1535,13 @@
 "posted_at": "2026-11-28T16:59Z",
 "found_at": "2026-11-28T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Full-time"
 },
 {
 "id": "4495389103",
@@ -1476,11 +1625,13 @@
 "posted_at": "2026-11-28T16:07Z",
 "found_at": "2026-11-28T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4494258307",
