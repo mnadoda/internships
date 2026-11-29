@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-29T13:11Z",
+"generated_at": "2026-11-29T14:11Z",
 "count": 1978,
 "jobs": [
 {
@@ -1571,11 +1571,13 @@
 "posted_at": "2026-11-28T16:20Z",
 "found_at": "2026-11-28T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Remote",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4471116781",
