@@ -1,7 +1,148 @@
 {
-"generated_at": "2026-11-29T07:13Z",
-"count": 1942,
+"generated_at": "2026-11-29T08:12Z",
+"count": 1950,
 "jobs": [
+{
+"id": "4494284215",
+"source": "LinkedIn",
+"title": "Materials Engineer Intern",
+"company": "Horizon Lane",
+"location": "El Segundo, CA",
+"url": "https://www.linkedin.com/jobs/view/materials-engineer-intern-at-horizon-lane-4494284215",
+"posted_at": "2026-11-29T07:58Z",
+"found_at": "2026-11-29T08:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"degree": "Bachelor's or Master's or PhD",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4495393891",
+"source": "LinkedIn",
+"title": "Business Analyst  Intern",
+"company": "Ededge Groups",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/business-analyst-intern-at-ededge-groups-4495393891",
+"posted_at": "2026-11-29T07:33Z",
+"found_at": "2026-11-29T08:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Internship"
+},
+{
+"id": "4494265877",
+"source": "LinkedIn",
+"title": "Sales Intern",
+"company": "Hajoca Corporation",
+"location": "Marietta, GA",
+"url": "https://www.linkedin.com/jobs/view/sales-intern-at-hajoca-corporation-4494265877",
+"posted_at": "2026-11-29T07:07Z",
+"found_at": "2026-11-29T08:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4490150867",
+"source": "LinkedIn",
+"title": "Team Kentucky Internship Program - Energy & Environment - Office of Communication",
+"company": "Commonwealth of Kentucky",
+"location": "Frankfort, KY",
+"url": "https://www.linkedin.com/jobs/view/team-kentucky-internship-program-energy-environment-office-of-communication-at-commonwealth-of-kentucky-4490150867",
+"posted_at": "2026-11-29T07:07Z",
+"found_at": "2026-11-29T08:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Volunteer"
+},
+{
+"id": "4496071114",
+"source": "LinkedIn",
+"title": "Engineering Intern – Battery and Charger Systems",
+"company": "Allen Energy",
+"location": "Dallas, TX",
+"url": "https://www.linkedin.com/jobs/view/engineering-intern-%E2%80%93-battery-and-charger-systems-at-allen-energy-4496071114",
+"posted_at": "2026-11-29T07:07Z",
+"found_at": "2026-11-29T08:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4491098526",
+"source": "LinkedIn",
+"title": "Intern",
+"company": "TurnUp Activism",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/intern-at-turnup-activism-4491098526",
+"posted_at": "2026-11-29T07:07Z",
+"found_at": "2026-11-29T08:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4491210017",
+"source": "LinkedIn",
+"title": "Youth Activism Remote Internship",
+"company": "TurnUp Activism",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/youth-activism-remote-internship-at-turnup-activism-4491210017",
+"posted_at": "2026-11-29T07:07Z",
+"found_at": "2026-11-29T08:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": ""
+},
+{
+"id": "4494267660",
+"source": "LinkedIn",
+"title": "Electrical Engineering Intern",
+"company": "Blue Ventis",
+"location": "Louisville, KY",
+"url": "https://www.linkedin.com/jobs/view/electrical-engineering-intern-at-blue-ventis-4494267660",
+"posted_at": "2026-11-29T07:07Z",
+"found_at": "2026-11-29T08:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4494394478",
 "source": "LinkedIn",
@@ -1079,11 +1220,14 @@
 "posted_at": "2026-11-28T15:32Z",
 "found_at": "2026-11-28T16:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's",
+"PhD"
+],
+"degree": "Master's or PhD",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4487354255",
