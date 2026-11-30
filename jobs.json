@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-30T13:11Z",
+"generated_at": "2026-11-30T14:11Z",
 "count": 2092,
 "jobs": [
 {
@@ -2437,8 +2437,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4491210017",
@@ -2498,11 +2498,14 @@
 "posted_at": "2026-11-29T04:47Z",
 "found_at": "2026-11-29T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4495605252",
@@ -2514,11 +2517,14 @@
 "posted_at": "2026-11-29T04:47Z",
 "found_at": "2026-11-29T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4496074017",
@@ -2562,11 +2568,14 @@
 "posted_at": "2026-11-29T04:23Z",
 "found_at": "2026-11-29T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4482995942",
@@ -2578,11 +2587,13 @@
 "posted_at": "2026-11-29T04:23Z",
 "found_at": "2026-11-29T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4494276295",
