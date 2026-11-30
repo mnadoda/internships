@@ -1,7 +1,109 @@
 {
-"generated_at": "2026-11-30T05:11Z",
-"count": 2054,
+"generated_at": "2026-11-30T06:11Z",
+"count": 2060,
 "jobs": [
+{
+"id": "4496309717",
+"source": "LinkedIn",
+"title": "Plumbing & Fire Protection Intern - Boston - Summer 2027",
+"company": "Buro Happold",
+"location": "Boston, MA",
+"url": "https://www.linkedin.com/jobs/view/plumbing-fire-protection-intern-boston-summer-2027-at-buro-happold-4496309717",
+"posted_at": "2026-11-30T06:00Z",
+"found_at": "2026-11-30T06:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496309701",
+"source": "LinkedIn",
+"title": "Undergrad Intern  R&D Local Safety Officer (Summer 2027)",
+"company": "BioSpace",
+"location": "Washington, DC",
+"url": "https://www.linkedin.com/jobs/view/undergrad-intern-r-d-local-safety-officer-summer-2027-at-biospace-4496309701",
+"posted_at": "2026-11-30T05:50Z",
+"found_at": "2026-11-30T06:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496302907",
+"source": "LinkedIn",
+"title": "Software Engineer Intern",
+"company": "Cyto",
+"location": "Miami-Fort Lauderdale Area",
+"url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-cyto-4496302907",
+"posted_at": "2026-11-30T05:38Z",
+"found_at": "2026-11-30T06:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496305816",
+"source": "LinkedIn",
+"title": "Undergrad Intern  Global Patient Safety (Summer 2027)",
+"company": "BioSpace",
+"location": "Washington, DC",
+"url": "https://www.linkedin.com/jobs/view/undergrad-intern-global-patient-safety-summer-2027-at-biospace-4496305816",
+"posted_at": "2026-11-30T05:36Z",
+"found_at": "2026-11-30T06:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496302888",
+"source": "LinkedIn",
+"title": "Business Development Intern",
+"company": "Cyto",
+"location": "Miami-Fort Lauderdale Area",
+"url": "https://www.linkedin.com/jobs/view/business-development-intern-at-cyto-4496302888",
+"posted_at": "2026-11-30T05:31Z",
+"found_at": "2026-11-30T06:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496304873",
+"source": "LinkedIn",
+"title": "Marketing Analytics Undergraduate Summer Intern",
+"company": "Centene Corporation",
+"location": "Illinois, United States",
+"url": "https://www.linkedin.com/jobs/view/marketing-analytics-undergraduate-summer-intern-at-centene-corporation-4496304873",
+"posted_at": "2026-11-30T05:24Z",
+"found_at": "2026-11-30T06:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
 {
 "id": "4496307676",
 "source": "LinkedIn",
@@ -2233,11 +2335,13 @@
 "posted_at": "2026-11-28T23:26Z",
 "found_at": "2026-11-29T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4494259585",
@@ -2317,11 +2421,13 @@
 "posted_at": "2026-11-28T23:07Z",
 "found_at": "2026-11-29T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4494253745",
