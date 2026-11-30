@@ -1,7 +1,135 @@
 {
-"generated_at": "2026-11-30T20:14Z",
-"count": 2110,
+"generated_at": "2026-11-30T21:12Z",
+"count": 2118,
 "jobs": [
+{
+"id": "6b0de18139539c788e6dd0bd",
+"source": "Jobright",
+"title": "Intern, Business Strategy & Analytics",
+"company": "Minnesota Twins",
+"location": "Minneapolis, MN",
+"url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08b729b3e018b72dc67f6007f&id=8a7887aca1f5f45001a22de4721828e9&source=&lang=en&m=t",
+"posted_at": "2026-11-30T20:50Z",
+"found_at": "2026-11-30T21:08Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4496217548",
+"source": "LinkedIn",
+"title": "Sales Intern",
+"company": "Southwestern Advantage",
+"location": "Charlotte, NC",
+"url": "https://www.linkedin.com/jobs/view/sales-intern-at-southwestern-advantage-4496217548",
+"posted_at": "2026-11-30T20:39Z",
+"found_at": "2026-11-30T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496217538",
+"source": "LinkedIn",
+"title": "Sales Intern",
+"company": "ProCare Therapy",
+"location": "Atlanta, GA",
+"url": "https://www.linkedin.com/jobs/view/sales-intern-at-procare-therapy-4496217538",
+"posted_at": "2026-11-30T20:34Z",
+"found_at": "2026-11-30T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4494557996",
+"source": "LinkedIn",
+"title": "IT Intern Opportunities",
+"company": "Greenheck Group",
+"location": "Schofield, WI",
+"url": "https://www.linkedin.com/jobs/view/it-intern-opportunities-at-greenheck-group-4494557996",
+"posted_at": "2026-11-30T20:27Z",
+"found_at": "2026-11-30T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4494568470",
+"source": "LinkedIn",
+"title": "Customer Insights Co-op",
+"company": "Greenheck Group",
+"location": "Schofield, WI",
+"url": "https://www.linkedin.com/jobs/view/customer-insights-co-op-at-greenheck-group-4494568470",
+"posted_at": "2026-11-30T20:27Z",
+"found_at": "2026-11-30T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4487523975",
+"source": "LinkedIn",
+"title": "Electrical Engineering Intern - Summer 2027",
+"company": "The Austin Company",
+"location": "Mayfield Heights, OH",
+"url": "https://www.linkedin.com/jobs/view/electrical-engineering-intern-summer-2027-at-the-austin-company-4487523975",
+"posted_at": "2026-11-30T20:10Z",
+"found_at": "2026-11-30T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496502817",
+"source": "LinkedIn",
+"title": "Intern - HR Generalist",
+"company": "Gulf Coast Bank and Trust Company",
+"location": "Metairie, LA",
+"url": "https://www.linkedin.com/jobs/view/intern-hr-generalist-at-gulf-coast-bank-and-trust-company-4496502817",
+"posted_at": "2026-11-30T20:07Z",
+"found_at": "2026-11-30T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496501830",
+"source": "LinkedIn",
+"title": "Intern - Wealth Management",
+"company": "Trust Point Inc.",
+"location": "Minneapolis, MN",
+"url": "https://www.linkedin.com/jobs/view/intern-wealth-management-at-trust-point-inc-4496501830",
+"posted_at": "2026-11-30T20:07Z",
+"found_at": "2026-11-30T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "6b0dd34e4ecd54c2a7ecb249",
 "source": "Jobright",
@@ -2469,11 +2597,13 @@
 "posted_at": "2026-11-29T10:04Z",
 "found_at": "2026-11-29T10:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4462314362",
@@ -2485,11 +2615,13 @@
 "posted_at": "2026-11-29T09:51Z",
 "found_at": "2026-11-29T10:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4470042195",
@@ -2537,11 +2669,13 @@
 "posted_at": "2026-11-29T09:38Z",
 "found_at": "2026-11-29T10:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Temporary"
 },
 {
 "id": "4470734080",
