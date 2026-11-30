@@ -1,7 +1,137 @@
 {
-"generated_at": "2026-11-30T01:11Z",
-"count": 2035,
+"generated_at": "2026-11-30T02:11Z",
+"count": 2043,
 "jobs": [
+{
+"id": "4495664119",
+"source": "LinkedIn",
+"title": "Science Communication Intern",
+"company": "DesignDollars",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/science-communication-intern-at-designdollars-4495664119",
+"posted_at": "2026-11-30T01:27Z",
+"found_at": "2026-11-30T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4495653906",
+"source": "LinkedIn",
+"title": "Intern – Instagram & Reels",
+"company": "Vent Now",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/intern-%E2%80%93-instagram-reels-at-vent-now-4495653906",
+"posted_at": "2026-11-30T01:17Z",
+"found_at": "2026-11-30T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4495646955",
+"source": "LinkedIn",
+"title": "R&D PCG Summer Internship- Minneapolis, MN",
+"company": "Crosslinked",
+"location": "Minneapolis, MN",
+"url": "https://www.linkedin.com/jobs/view/r-d-pcg-summer-internship-minneapolis-mn-at-crosslinked-4495646955",
+"posted_at": "2026-11-30T01:07Z",
+"found_at": "2026-11-30T02:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Volunteer"
+},
+{
+"id": "4495647966",
+"source": "LinkedIn",
+"title": "Intern - Composites and Insulation Materials - Summer 2027",
+"company": "Crosslinked",
+"location": "Somerville, MA",
+"url": "https://www.linkedin.com/jobs/view/intern-composites-and-insulation-materials-summer-2027-at-crosslinked-4495647966",
+"posted_at": "2026-11-30T01:07Z",
+"found_at": "2026-11-30T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4494287670",
+"source": "LinkedIn",
+"title": "Investment and Risk Management Intern",
+"company": "VoltEdge Pro Systems",
+"location": "San Francisco, CA",
+"url": "https://www.linkedin.com/jobs/view/investment-and-risk-management-intern-at-voltedge-pro-systems-4494287670",
+"posted_at": "2026-11-30T01:07Z",
+"found_at": "2026-11-30T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4495656646",
+"source": "LinkedIn",
+"title": "Community Outreach & Marketing Intern",
+"company": "Sukoon Psychotherapy",
+"location": "Columbus, Ohio Metropolitan Area",
+"url": "https://www.linkedin.com/jobs/view/community-outreach-marketing-intern-at-sukoon-psychotherapy-4495656646",
+"posted_at": "2026-11-30T01:07Z",
+"found_at": "2026-11-30T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4494650373",
+"source": "LinkedIn",
+"title": "Marketing & Digital Communications Intern",
+"company": "Altiio",
+"location": "Raleigh-Durham-Chapel Hill Area",
+"url": "https://www.linkedin.com/jobs/view/marketing-digital-communications-intern-at-altiio-4494650373",
+"posted_at": "2026-11-30T01:07Z",
+"found_at": "2026-11-30T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4480293224",
+"source": "LinkedIn",
+"title": "Intern",
+"company": "Morgan Stanley",
+"location": "Winter Park, FL",
+"url": "https://www.linkedin.com/jobs/view/intern-at-morgan-stanley-4480293224",
+"posted_at": "2026-11-30T01:07Z",
+"found_at": "2026-11-30T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4495646707",
 "source": "LinkedIn",
@@ -1907,11 +2037,13 @@
 "posted_at": "2026-11-28T23:46Z",
 "found_at": "2026-11-29T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4496051482",
@@ -1959,7 +2091,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4494250859",
@@ -1971,11 +2103,13 @@
 "posted_at": "2026-11-28T23:07Z",
 "found_at": "2026-11-29T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4495380929",
