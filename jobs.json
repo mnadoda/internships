@@ -1,7 +1,149 @@
 {
-"generated_at": "2026-11-30T19:13Z",
-"count": 2102,
+"generated_at": "2026-11-30T20:14Z",
+"count": 2110,
 "jobs": [
+{
+"id": "6b0dd34e4ecd54c2a7ecb249",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Houston, TX",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-11-30T19:49Z",
+"found_at": "2026-11-30T20:07Z",
+"score": 89,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b0dd33a621caf01dbd9ec45",
+"source": "Jobright",
+"title": "Associate Intern",
+"company": "McKinsey & Company",
+"location": "Charlotte, NC",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/14918",
+"posted_at": "2026-11-30T19:49Z",
+"found_at": "2026-11-30T20:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b0dd330621caf01dbd9ec3f",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-11-30T19:49Z",
+"found_at": "2026-11-30T20:07Z",
+"score": 84,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4496517200",
+"source": "LinkedIn",
+"title": "Global Services Engineering Intern",
+"company": "HMH",
+"location": "Odessa, TX",
+"url": "https://www.linkedin.com/jobs/view/global-services-engineering-intern-at-hmh-4496517200",
+"posted_at": "2026-11-30T19:26Z",
+"found_at": "2026-11-30T20:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Volunteer"
+},
+{
+"id": "4496391871",
+"source": "LinkedIn",
+"title": "Intern, General Engineer, Advanced Engineering",
+"company": "Yazaki North America",
+"location": "Canton, MI",
+"url": "https://www.linkedin.com/jobs/view/intern-general-engineer-advanced-engineering-at-yazaki-north-america-4496391871",
+"posted_at": "2026-11-30T19:07Z",
+"found_at": "2026-11-30T20:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Volunteer"
+},
+{
+"id": "4462902864",
+"source": "LinkedIn",
+"title": "Electrical Design Intern - Kiewit Power Engineering (Summer 2027)",
+"company": "Kiewit",
+"location": "Lenexa, KS",
+"url": "https://www.linkedin.com/jobs/view/electrical-design-intern-kiewit-power-engineering-summer-2027-at-kiewit-4462902864",
+"posted_at": "2026-11-30T19:07Z",
+"found_at": "2026-11-30T20:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4492168187",
+"source": "LinkedIn",
+"title": "Project Engineer Intern, Commercial/Industrial",
+"company": "Graycor",
+"location": "Charlotte Metro",
+"url": "https://www.linkedin.com/jobs/view/project-engineer-intern-commercial-industrial-at-graycor-4492168187",
+"posted_at": "2026-11-30T19:07Z",
+"found_at": "2026-11-30T20:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4488876931",
+"source": "LinkedIn",
+"title": "Brand Marketing Intern",
+"company": "DwyerOmega",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/brand-marketing-intern-at-dwyeromega-4488876931",
+"posted_at": "2026-11-30T19:07Z",
+"found_at": "2026-11-30T20:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Internship"
+},
 {
 "id": "4496511126",
 "source": "LinkedIn",
