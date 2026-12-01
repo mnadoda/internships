@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T05:15Z",
+"generated_at": "2026-12-01T06:10Z",
 "count": 2157,
 "jobs": [
 {
@@ -2953,11 +2953,13 @@
 "posted_at": "2026-11-29T13:06Z",
 "found_at": "2026-11-29T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4463611737",
@@ -2969,11 +2971,14 @@
 "posted_at": "2026-11-29T13:03Z",
 "found_at": "2026-11-29T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4470040615",
@@ -3020,11 +3025,13 @@
 "posted_at": "2026-11-29T12:44Z",
 "found_at": "2026-11-29T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4487643700",
@@ -3052,11 +3059,14 @@
 "posted_at": "2026-11-29T12:26Z",
 "found_at": "2026-11-29T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4488736453",
