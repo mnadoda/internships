@@ -1,7 +1,103 @@
 {
-"generated_at": "2026-12-01T01:10Z",
-"count": 2132,
+"generated_at": "2026-12-01T02:12Z",
+"count": 2138,
 "jobs": [
+{
+"id": "4462178550",
+"source": "LinkedIn",
+"title": "Summer 2027 Water Resources Engineering Intern",
+"company": "Tarrant Regional Water District",
+"location": "Fort Worth, TX",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-water-resources-engineering-intern-at-tarrant-regional-water-district-4462178550",
+"posted_at": "2026-12-01T02:07Z",
+"found_at": "2026-12-01T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496556340",
+"source": "LinkedIn",
+"title": "Design Intern - Summer 2027",
+"company": "International Justice Mission",
+"location": "Arlington, VA",
+"url": "https://www.linkedin.com/jobs/view/design-intern-summer-2027-at-international-justice-mission-4496556340",
+"posted_at": "2026-12-01T01:07Z",
+"found_at": "2026-12-01T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496253054",
+"source": "LinkedIn",
+"title": "Intern – Supply Chain – Latham, NY - Summer 2027",
+"company": "Philips",
+"location": "Latham, NY",
+"url": "https://www.linkedin.com/jobs/view/intern-%E2%80%93-supply-chain-%E2%80%93-latham-ny-summer-2027-at-philips-4496253054",
+"posted_at": "2026-12-01T01:07Z",
+"found_at": "2026-12-01T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496564008",
+"source": "LinkedIn",
+"title": "Controls Project Management Intern (Summer 2027)",
+"company": "ARCO a Family of Construction Companies",
+"location": "Downers Grove, IL",
+"url": "https://www.linkedin.com/jobs/view/controls-project-management-intern-summer-2027-at-arco-a-family-of-construction-companies-4496564008",
+"posted_at": "2026-12-01T01:07Z",
+"found_at": "2026-12-01T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496545930",
+"source": "LinkedIn",
+"title": "IT Operations Intern - Summer 2027",
+"company": "International Justice Mission",
+"location": "Arlington, VA",
+"url": "https://www.linkedin.com/jobs/view/it-operations-intern-summer-2027-at-international-justice-mission-4496545930",
+"posted_at": "2026-12-01T01:07Z",
+"found_at": "2026-12-01T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496558163",
+"source": "LinkedIn",
+"title": "Channel Sales Intern (Summer 2027)",
+"company": "Tektronix",
+"location": "Beaverton, OR",
+"url": "https://www.linkedin.com/jobs/view/channel-sales-intern-summer-2027-at-tektronix-4496558163",
+"posted_at": "2026-12-01T01:07Z",
+"found_at": "2026-12-01T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4494585922",
 "source": "LinkedIn",
@@ -2744,11 +2840,13 @@
 "posted_at": "2026-11-29T11:07Z",
 "found_at": "2026-11-29T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4462321302",
@@ -2760,11 +2858,13 @@
 "posted_at": "2026-11-29T11:07Z",
 "found_at": "2026-11-29T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4470185426",
