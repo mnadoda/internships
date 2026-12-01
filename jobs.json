@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-01T21:11Z",
-"count": 2207,
+"generated_at": "2026-12-01T22:11Z",
+"count": 2209,
 "jobs": [
+{
+"id": "6b0f418cf9455b0083ac0540",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-01T21:52Z",
+"found_at": "2026-12-01T22:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b0f416a1878ab7c820341a8",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Seattle, WA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-01T21:51Z",
+"found_at": "2026-12-01T22:07Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "6b0f32f11878ab7c82033907",
 "source": "Jobright",
