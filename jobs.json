@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-01T07:12Z",
-"count": 2165,
+"generated_at": "2026-12-01T08:11Z",
+"count": 2166,
 "jobs": [
 {
 "id": "4494556744",
@@ -301,6 +301,22 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
+},
+{
+"id": "6b0e0bdef91499900ee5be37",
+"source": "Jobright",
+"title": "Strategy and Research Department Intern",
+"company": "Bank of China USA",
+"location": "New York, NY",
+"url": "https://careers-bocusa.icims.com/jobs/4599/strategy-and-research-department-intern/job?in_iframe=1",
+"posted_at": "2026-12-01T04:00Z",
+"found_at": "2026-12-01T08:07Z",
+"score": 83,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4496565836",
@@ -2990,11 +3006,13 @@
 "posted_at": "2026-11-29T14:07Z",
 "found_at": "2026-11-29T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4463609732",
@@ -3215,11 +3233,14 @@
 "posted_at": "2026-11-29T12:12Z",
 "found_at": "2026-11-29T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4450832803",
