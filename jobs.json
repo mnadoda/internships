@@ -1,7 +1,23 @@
 {
-"generated_at": "2026-12-01T19:11Z",
-"count": 2204,
+"generated_at": "2026-12-01T20:11Z",
+"count": 2205,
 "jobs": [
+{
+"id": "6b0f24bb1878ab7c820329ef",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Dallas, TX",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-01T19:49Z",
+"found_at": "2026-12-01T20:07Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "6b0f0f66b92357529f920631",
 "source": "Jobright",
@@ -3503,11 +3519,13 @@
 "posted_at": "2026-11-29T16:07Z",
 "found_at": "2026-11-29T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4480843662",
@@ -3519,11 +3537,13 @@
 "posted_at": "2026-11-29T16:07Z",
 "found_at": "2026-11-29T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4479625693",
