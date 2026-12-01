@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-01T22:11Z",
-"count": 2209,
+"generated_at": "2026-12-01T23:10Z",
+"count": 2211,
 "jobs": [
+{
+"id": "6b0f4fe91878ab7c82034c99",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Raleigh, NC",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-01T22:53Z",
+"found_at": "2026-12-01T23:07Z",
+"score": 89,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b0f4fcef9455b0083ac1053",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-01T22:53Z",
+"found_at": "2026-12-01T23:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "6b0f418cf9455b0083ac0540",
 "source": "Jobright",
@@ -3308,12 +3340,13 @@
 "found_at": "2026-11-29T18:07Z",
 "score": null,
 "degrees": [
-"Master's"
+"Master's",
+"PhD"
 ],
-"degree": "Master's",
-"work_auth": "Not specified",
+"degree": "Master's or PhD",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4461922814",
@@ -3361,12 +3394,13 @@
 "found_at": "2026-11-29T18:07Z",
 "score": null,
 "degrees": [
-"Master's"
+"Master's",
+"PhD"
 ],
-"degree": "Master's",
-"work_auth": "Not specified",
+"degree": "Master's or PhD",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4460748837",
