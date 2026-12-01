@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-01T20:11Z",
-"count": 2205,
+"generated_at": "2026-12-01T21:11Z",
+"count": 2207,
 "jobs": [
+{
+"id": "6b0f32f11878ab7c82033907",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Denver, CO",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-01T20:49Z",
+"found_at": "2026-12-01T21:07Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b0f32dbf9455b0083abfbfa",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-01T20:49Z",
+"found_at": "2026-12-01T21:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "6b0f24bb1878ab7c820329ef",
 "source": "Jobright",
@@ -3261,11 +3293,14 @@
 "posted_at": "2026-11-29T18:01Z",
 "found_at": "2026-11-29T18:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Temporary"
 },
 {
 "id": "4472222185",
@@ -3555,11 +3590,13 @@
 "posted_at": "2026-11-29T16:07Z",
 "found_at": "2026-11-29T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Temporary"
 },
 {
 "id": "4462792031",
@@ -3571,11 +3608,14 @@
 "posted_at": "2026-11-29T16:07Z",
 "found_at": "2026-11-29T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4462880837",
