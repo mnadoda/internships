@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T00:11Z",
+"generated_at": "2026-12-01T01:10Z",
 "count": 2132,
 "jobs": [
 {
@@ -2725,11 +2725,14 @@
 "posted_at": "2026-11-29T11:07Z",
 "found_at": "2026-11-29T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4470521124",
