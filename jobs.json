@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-01T10:11Z",
-"count": 2175,
+"generated_at": "2026-12-01T11:10Z",
+"count": 2176,
 "jobs": [
 {
 "id": "4487697592",
@@ -733,6 +733,24 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
+},
+{
+"id": "6b0ea7c37e6652edfa94b0a5",
+"source": "Jobright",
+"title": "Corporate Strategy MBA Intern - Summer 2027",
+"company": "Visa",
+"location": "San Francisco, CA",
+"url": "https://visa.wd5.myworkdayjobs.com/visa/job/US---San-Francisco-CA/Corporate-Strategy-MBA-Intern---Summer-2027_REF091130W-1",
+"posted_at": "2026-12-01T00:00Z",
+"found_at": "2026-12-01T11:07Z",
+"score": 75,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "4494591520",
