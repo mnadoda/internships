@@ -1,7 +1,140 @@
 {
-"generated_at": "2026-12-01T06:10Z",
-"count": 2157,
+"generated_at": "2026-12-01T07:12Z",
+"count": 2165,
 "jobs": [
+{
+"id": "4494556744",
+"source": "LinkedIn",
+"title": "Customer Success Intern",
+"company": "Tenvault",
+"location": "Milwaukee, WI",
+"url": "https://www.linkedin.com/jobs/view/customer-success-intern-at-tenvault-4494556744",
+"posted_at": "2026-12-01T07:04Z",
+"found_at": "2026-12-01T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4496265531",
+"source": "LinkedIn",
+"title": "2027 Summer Internship Program - Data Monitoring",
+"company": "CareSource",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-internship-program-data-monitoring-at-caresource-4496265531",
+"posted_at": "2026-12-01T06:12Z",
+"found_at": "2026-12-01T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496592197",
+"source": "LinkedIn",
+"title": "Project Engineer Internship - Summer 2027",
+"company": "Big-D Construction",
+"location": "Salt Lake City, UT",
+"url": "https://www.linkedin.com/jobs/view/project-engineer-internship-summer-2027-at-big-d-construction-4496592197",
+"posted_at": "2026-12-01T06:07Z",
+"found_at": "2026-12-01T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4469046872",
+"source": "LinkedIn",
+"title": "Velera 2027 Summer Internship",
+"company": "Velera",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/velera-2027-summer-internship-at-velera-4469046872",
+"posted_at": "2026-12-01T06:07Z",
+"found_at": "2026-12-01T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Full-time"
+},
+{
+"id": "4496592330",
+"source": "LinkedIn",
+"title": "Podcast Sales & Strategy Intern",
+"company": "iHeartMedia",
+"location": "New York, NY",
+"url": "https://www.linkedin.com/jobs/view/podcast-sales-strategy-intern-at-iheartmedia-4496592330",
+"posted_at": "2026-12-01T06:07Z",
+"found_at": "2026-12-01T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Part-time"
+},
+{
+"id": "4494819332",
+"source": "LinkedIn",
+"title": "Summer Intern - Finance",
+"company": "Crawford Electric Supply",
+"location": "Houston, TX",
+"url": "https://www.linkedin.com/jobs/view/summer-intern-finance-at-crawford-electric-supply-4494819332",
+"posted_at": "2026-12-01T06:07Z",
+"found_at": "2026-12-01T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496250762",
+"source": "LinkedIn",
+"title": "NSMEM Level 1 Automation & Controls Engineering Intern- Summer 2027",
+"company": "Nucor Corporation",
+"location": "Memphis, TN",
+"url": "https://www.linkedin.com/jobs/view/nsmem-level-1-automation-controls-engineering-intern-summer-2027-at-nucor-corporation-4496250762",
+"posted_at": "2026-12-01T06:07Z",
+"found_at": "2026-12-01T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4494304437",
+"source": "LinkedIn",
+"title": "Highway Design Engineering Intern",
+"company": "AECOM",
+"location": "Mechanicsburg, PA",
+"url": "https://www.linkedin.com/jobs/view/highway-design-engineering-intern-at-aecom-4494304437",
+"posted_at": "2026-12-01T06:07Z",
+"found_at": "2026-12-01T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4494822105",
 "source": "LinkedIn",
@@ -3009,11 +3142,13 @@
 "posted_at": "2026-11-29T12:45Z",
 "found_at": "2026-11-29T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4470175165",
@@ -3043,11 +3178,13 @@
 "posted_at": "2026-11-29T12:40Z",
 "found_at": "2026-11-29T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4462328182",
