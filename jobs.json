@@ -1,7 +1,119 @@
 {
-"generated_at": "2026-12-01T15:12Z",
-"count": 2195,
+"generated_at": "2026-12-01T16:11Z",
+"count": 2203,
 "jobs": [
+{
+"id": "4496754806",
+"source": "LinkedIn",
+"title": "Verizon Consumer Group: AI Transformation - Retail Ops & Customer Care Summer 2027 Internship",
+"company": "Verizon",
+"location": "Basking Ridge, NJ",
+"url": "https://www.linkedin.com/jobs/view/verizon-consumer-group-ai-transformation-retail-ops-customer-care-summer-2027-internship-at-verizon-4496754806",
+"posted_at": "2026-12-01T16:00Z",
+"found_at": "2026-12-01T16:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "6b0eec22ee8438c63c0169ce",
+"source": "Jobright",
+"title": "Internal Services - Intern - Internal Strategy - Summer 2027",
+"company": "Deloitte",
+"location": "New York, NY",
+"url": "https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Intern-Internal-Strategy-Summer-2027/376897",
+"posted_at": "2026-12-01T15:47Z",
+"found_at": "2026-12-01T16:07Z",
+"score": 81,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4487438052",
+"source": "LinkedIn",
+"title": "Controls Engineering Intern - Summer 2027",
+"company": "Dematic",
+"location": "Grand Rapids, MI",
+"url": "https://www.linkedin.com/jobs/view/controls-engineering-intern-summer-2027-at-dematic-4487438052",
+"posted_at": "2026-12-01T15:39Z",
+"found_at": "2026-12-01T16:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4489120352",
+"source": "LinkedIn",
+"title": "Summer 2027 Technology & Transformation Internship | Hybrid",
+"company": "Allianz Life",
+"location": "Minneapolis, MN",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-technology-transformation-internship-hybrid-at-allianz-life-4489120352",
+"posted_at": "2026-12-01T15:29Z",
+"found_at": "2026-12-01T16:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": ""
+},
+{
+"id": "4487179432",
+"source": "LinkedIn",
+"title": "Product Design (UX) - Summer 2027 Corporate Internship",
+"company": "DICK'S Sporting Goods",
+"location": "Coraopolis, PA",
+"url": "https://www.linkedin.com/jobs/view/product-design-ux-summer-2027-corporate-internship-at-dick-s-sporting-goods-4487179432",
+"posted_at": "2026-12-01T15:26Z",
+"found_at": "2026-12-01T16:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4494857971",
+"source": "LinkedIn",
+"title": "Security Analyst Intern",
+"company": "Aether Field",
+"location": "Culver City, CA",
+"url": "https://www.linkedin.com/jobs/view/security-analyst-intern-at-aether-field-4494857971",
+"posted_at": "2026-12-01T15:18Z",
+"found_at": "2026-12-01T16:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4481249837",
+"source": "LinkedIn",
+"title": "People Analytics Intern",
+"company": "Fossil Group, Inc.",
+"location": "Richardson, TX",
+"url": "https://www.linkedin.com/jobs/view/people-analytics-intern-at-fossil-group-inc-4481249837",
+"posted_at": "2026-12-01T15:17Z",
+"found_at": "2026-12-01T16:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4487188160",
 "source": "LinkedIn",
@@ -1050,6 +1162,24 @@
 "url": "https://visa.wd5.myworkdayjobs.com/visa/job/US---San-Francisco-CA/Corporate-Strategy-MBA-Intern---Summer-2027_REF091130W-1",
 "posted_at": "2026-12-01T00:00Z",
 "found_at": "2026-12-01T11:07Z",
+"score": 75,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
+},
+{
+"id": "6b0eb2c6bfbd3c7230fb2b60",
+"source": "Jobright",
+"title": "Corporate Strategy MBA Intern - Summer 2027",
+"company": "Visa",
+"location": "San Francisco, CA",
+"url": "https://visa.wd5.myworkdayjobs.com/visa_early_careers/job/US---San-Francisco-CA/Corporate-Strategy-MBA-Intern---Summer-2027_REF091130W",
+"posted_at": "2026-12-01T00:00Z",
+"found_at": "2026-12-01T16:07Z",
 "score": 75,
 "degrees": [
 "Master's"
@@ -3516,7 +3646,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4461405298",
@@ -3528,11 +3658,14 @@
 "posted_at": "2026-11-29T14:07Z",
 "found_at": "2026-11-29T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4463647945",
