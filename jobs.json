@@ -1,7 +1,25 @@
 {
-"generated_at": "2026-12-01T18:11Z",
-"count": 2203,
+"generated_at": "2026-12-01T19:11Z",
+"count": 2204,
 "jobs": [
+{
+"id": "6b0f0f66b92357529f920631",
+"source": "Jobright",
+"title": "Business Solutions Strategy & Operations - Summer 2027 Graduate Student Associate",
+"company": "Madison Square Garden Entertainment Corp.",
+"location": "New York, NY",
+"url": "https://msgentertainment.com/job/5308924007?gh_jid=5308924007",
+"posted_at": "2026-12-01T18:18Z",
+"found_at": "2026-12-01T19:07Z",
+"score": 86,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "4496754806",
 "source": "LinkedIn",
@@ -3448,11 +3466,14 @@
 "posted_at": "2026-11-29T16:07Z",
 "found_at": "2026-11-29T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4463600614",
@@ -3464,11 +3485,13 @@
 "posted_at": "2026-11-29T16:07Z",
 "found_at": "2026-11-29T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4461915804",
