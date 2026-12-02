@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-02T04:11Z",
-"count": 2239,
+"generated_at": "2026-12-02T05:10Z",
+"count": 2241,
 "jobs": [
+{
+"id": "6b0fa3b87f9bce3d56c5bbf0",
+"source": "Jobright",
+"title": "Associate Intern",
+"company": "McKinsey & Company",
+"location": "Denver, CO",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/14918",
+"posted_at": "2026-12-02T04:51Z",
+"found_at": "2026-12-02T05:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b0fa3a630338aab090ac94d",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "St. Louis, MO",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-02T04:50Z",
+"found_at": "2026-12-02T05:07Z",
+"score": 89,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "4488704970",
 "source": "LinkedIn",
