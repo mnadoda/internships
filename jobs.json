@@ -1,7 +1,89 @@
 {
-"generated_at": "2026-12-02T13:11Z",
-"count": 2280,
+"generated_at": "2026-12-02T14:14Z",
+"count": 2285,
 "jobs": [
+{
+"id": "4480497273",
+"source": "LinkedIn",
+"title": "Intern, Global Safety Epidemiology, Infectious Rare Disease",
+"company": "Moderna",
+"location": "Cambridge, MA",
+"url": "https://www.linkedin.com/jobs/view/intern-global-safety-epidemiology-infectious-rare-disease-at-moderna-4480497273",
+"posted_at": "2026-12-02T13:35Z",
+"found_at": "2026-12-02T14:07Z",
+"score": null,
+"degrees": [
+"PhD"
+],
+"degree": "PhD",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4481262127",
+"source": "LinkedIn",
+"title": "Finance Intern",
+"company": "Fossil Group, Inc.",
+"location": "Richardson, TX",
+"url": "https://www.linkedin.com/jobs/view/finance-intern-at-fossil-group-inc-4481262127",
+"posted_at": "2026-12-02T13:29Z",
+"found_at": "2026-12-02T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4480260565",
+"source": "LinkedIn",
+"title": "Client Group Intern",
+"company": "AllianceBernstein",
+"location": "Nashville, TN",
+"url": "https://www.linkedin.com/jobs/view/client-group-intern-at-alliancebernstein-4480260565",
+"posted_at": "2026-12-02T13:22Z",
+"found_at": "2026-12-02T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "6b101b1c4594df9bdec1a37b",
+"source": "Jobright",
+"title": "Associate Intern",
+"company": "McKinsey & Company",
+"location": "Columbus, OH",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/14918",
+"posted_at": "2026-12-02T13:20Z",
+"found_at": "2026-12-02T14:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4460531018",
+"source": "LinkedIn",
+"title": "Technical Intern, Building Technology Summer 2027",
+"company": "Simpson Gumpertz & Heger (SGH)",
+"location": "Oakland, CA",
+"url": "https://www.linkedin.com/jobs/view/technical-intern-building-technology-summer-2027-at-simpson-gumpertz-heger-sgh-4460531018",
+"posted_at": "2026-12-02T13:09Z",
+"found_at": "2026-12-02T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4480253691",
 "source": "LinkedIn",
@@ -3437,11 +3519,13 @@
 "posted_at": "2026-11-30T10:07Z",
 "found_at": "2026-11-30T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4470319953",
@@ -3453,11 +3537,13 @@
 "posted_at": "2026-11-30T10:07Z",
 "found_at": "2026-11-30T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4495920486",
