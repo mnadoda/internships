@@ -1,7 +1,78 @@
 {
-"generated_at": "2026-12-02T18:15Z",
-"count": 2312,
+"generated_at": "2026-12-02T19:12Z",
+"count": 2316,
 "jobs": [
+{
+"id": "4495409938",
+"source": "LinkedIn",
+"title": "Intern - Detailed Engineering & Design",
+"company": "Energy Transfer",
+"location": "Houston, TX",
+"url": "https://www.linkedin.com/jobs/view/intern-detailed-engineering-design-at-energy-transfer-4495409938",
+"posted_at": "2026-12-02T18:44Z",
+"found_at": "2026-12-02T19:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "6b1061fa2359c0f0a54eb385",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-02T18:22Z",
+"found_at": "2026-12-02T19:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4495610759",
+"source": "LinkedIn",
+"title": "Technical Sales & Consulting Intern",
+"company": "Orlin Circle",
+"location": "Eden Prairie, MN",
+"url": "https://www.linkedin.com/jobs/view/technical-sales-consulting-intern-at-orlin-circle-4495610759",
+"posted_at": "2026-12-02T18:07Z",
+"found_at": "2026-12-02T19:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Internship"
+},
+{
+"id": "4471501226",
+"source": "LinkedIn",
+"title": "Graphic Design Intern – Summer 2027",
+"company": "National Life Group",
+"location": "Addison, TX",
+"url": "https://www.linkedin.com/jobs/view/graphic-design-intern-%E2%80%93-summer-2027-at-national-life-group-4471501226",
+"posted_at": "2026-12-02T18:07Z",
+"found_at": "2026-12-02T19:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Volunteer"
+},
 {
 "id": "4495403993",
 "source": "LinkedIn",
@@ -3280,11 +3351,13 @@
 "posted_at": "2026-11-30T20:27Z",
 "found_at": "2026-11-30T21:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4487523975",
@@ -3300,7 +3373,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4496502817",
@@ -3312,11 +3385,14 @@
 "posted_at": "2026-11-30T20:07Z",
 "found_at": "2026-11-30T21:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4496501830",
