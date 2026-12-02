@@ -1,7 +1,206 @@
 {
-"generated_at": "2026-12-02T00:12Z",
-"count": 2211,
+"generated_at": "2026-12-02T01:11Z",
+"count": 2222,
 "jobs": [
+{
+"id": "6b0f6b921878ab7c82035a86",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Pittsburgh, PA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-02T00:51Z",
+"found_at": "2026-12-02T01:07Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4497261419",
+"source": "LinkedIn",
+"title": "Sales Internship - Workplace Benefits (Summer 2027) *Updated Location*",
+"company": "Principal Financial Group",
+"location": "Houston, TX",
+"url": "https://www.linkedin.com/jobs/view/sales-internship-workplace-benefits-summer-2027-updated-location-at-principal-financial-group-4497261419",
+"posted_at": "2026-12-02T00:49Z",
+"found_at": "2026-12-02T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4497255483",
+"source": "LinkedIn",
+"title": "Service Desk Intern",
+"company": "Badger Meter",
+"location": "Milwaukee, WI",
+"url": "https://www.linkedin.com/jobs/view/service-desk-intern-at-badger-meter-4497255483",
+"posted_at": "2026-12-02T00:22Z",
+"found_at": "2026-12-02T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Part-time"
+},
+{
+"id": "4497241955",
+"source": "LinkedIn",
+"title": "2027 Intern - QA, QMS",
+"company": "Catalent",
+"location": "Madison, WI",
+"url": "https://www.linkedin.com/jobs/view/2027-intern-qa-qms-at-catalent-4497241955",
+"posted_at": "2026-12-02T00:16Z",
+"found_at": "2026-12-02T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4497241249",
+"source": "LinkedIn",
+"title": "Quality Assurance (QA) Undergraduate Summer Intern",
+"company": "Centene Corporation",
+"location": "Missouri, United States",
+"url": "https://www.linkedin.com/jobs/view/quality-assurance-qa-undergraduate-summer-intern-at-centene-corporation-4497241249",
+"posted_at": "2026-12-02T00:07Z",
+"found_at": "2026-12-02T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4497240886",
+"source": "LinkedIn",
+"title": "External Marketing Undergraduate Summer Intern",
+"company": "Centene Corporation",
+"location": "Missouri, United States",
+"url": "https://www.linkedin.com/jobs/view/external-marketing-undergraduate-summer-intern-at-centene-corporation-4497240886",
+"posted_at": "2026-12-02T00:07Z",
+"found_at": "2026-12-02T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4496667869",
+"source": "LinkedIn",
+"title": "Intern, Monitoring, Evaluation, Accountability and Learning (MEAL) (Summer 2027)",
+"company": "Southern Poverty Law Center",
+"location": "Jackson, MS",
+"url": "https://www.linkedin.com/jobs/view/intern-monitoring-evaluation-accountability-and-learning-meal-summer-2027-at-southern-poverty-law-center-4496667869",
+"posted_at": "2026-12-02T00:07Z",
+"found_at": "2026-12-02T01:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Full-time"
+},
+{
+"id": "4496682334",
+"source": "LinkedIn",
+"title": "2027 Summer Experience & Creative Design Internship - Cleveland, OH",
+"company": "KeyBank",
+"location": "Brooklyn, OH",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-experience-creative-design-internship-cleveland-oh-at-keybank-4496682334",
+"posted_at": "2026-12-02T00:07Z",
+"found_at": "2026-12-02T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4497241175",
+"source": "LinkedIn",
+"title": "Internship - Community Development & Transit",
+"company": "City of Rochester, MN",
+"location": "Rochester, MN",
+"url": "https://www.linkedin.com/jobs/view/internship-community-development-transit-at-city-of-rochester-mn-4497241175",
+"posted_at": "2026-12-02T00:07Z",
+"found_at": "2026-12-02T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Temporary"
+},
+{
+"id": "4497237879",
+"source": "LinkedIn",
+"title": "Data Science Intern (Summer 2027)",
+"company": "Grainger",
+"location": "Lake Forest, IL",
+"url": "https://www.linkedin.com/jobs/view/data-science-intern-summer-2027-at-grainger-4497237879",
+"posted_at": "2026-12-02T00:07Z",
+"found_at": "2026-12-02T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4496666961",
+"source": "LinkedIn",
+"title": "Intern- Environmental Licensing",
+"company": "Enercon Services, Inc.",
+"location": "Kennesaw, GA",
+"url": "https://www.linkedin.com/jobs/view/intern-environmental-licensing-at-enercon-services-inc-4496666961",
+"posted_at": "2026-12-02T00:07Z",
+"found_at": "2026-12-02T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Internship"
+},
 {
 "id": "6b0f4fe91878ab7c82034c99",
 "source": "Jobright",
@@ -3076,8 +3275,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "4496087684",
@@ -3105,11 +3304,13 @@
 "posted_at": "2026-11-29T21:43Z",
 "found_at": "2026-11-29T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4494291509",
@@ -3121,11 +3322,14 @@
 "posted_at": "2026-11-29T21:14Z",
 "found_at": "2026-11-29T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4495636110",
@@ -3140,8 +3344,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Full-time"
 },
 {
 "id": "4496093388",
@@ -3156,8 +3360,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4495621575",
