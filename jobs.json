@@ -1,7 +1,41 @@
 {
-"generated_at": "2026-12-02T21:14Z",
-"count": 2324,
+"generated_at": "2026-12-02T22:10Z",
+"count": 2326,
 "jobs": [
+{
+"id": "6b109494fb61782b6f9d0d22",
+"source": "Jobright",
+"title": "Growth & Strategy Intern",
+"company": "Advantage Solutions",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/4496955844",
+"posted_at": "2026-12-02T21:58Z",
+"found_at": "2026-12-02T22:07Z",
+"score": 85,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
+},
+{
+"id": "6b108d7bff5c11daedfe3e1d",
+"source": "Jobright",
+"title": "Summer Consultant, MBA (2027)",
+"company": "Keystone",
+"location": "Seattle, WA",
+"url": "https://www.keystone.com/careers?gh_jid=8400450",
+"posted_at": "2026-12-02T21:28Z",
+"found_at": "2026-12-02T22:07Z",
+"score": 84,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "4495427427",
 "source": "LinkedIn",
@@ -3312,7 +3346,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4494570648",
@@ -3358,11 +3392,13 @@
 "posted_at": "2026-11-30T22:08Z",
 "found_at": "2026-11-30T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4496523540",
@@ -3408,11 +3444,14 @@
 "posted_at": "2026-11-30T22:07Z",
 "found_at": "2026-11-30T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "6b0de18139539c788e6dd0bd",
