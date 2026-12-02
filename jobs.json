@@ -1,7 +1,197 @@
 {
-"generated_at": "2026-12-02T02:13Z",
-"count": 2227,
+"generated_at": "2026-12-02T03:12Z",
+"count": 2238,
 "jobs": [
+{
+"id": "4488704970",
+"source": "LinkedIn",
+"title": "2027 Summer Intern - Digital Media",
+"company": "Charles River Laboratories",
+"location": "Wilmington, MA",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-intern-digital-media-at-charles-river-laboratories-4488704970",
+"posted_at": "2026-12-02T02:51Z",
+"found_at": "2026-12-02T03:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "6b0f879530338aab090abe02",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Columbus, OH",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-02T02:51Z",
+"found_at": "2026-12-02T03:08Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b0f87a24b9d4901f11d52e5",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-02T02:51Z",
+"found_at": "2026-12-02T03:08Z",
+"score": 84,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4497250394",
+"source": "LinkedIn",
+"title": "Category Management Intern",
+"company": "PIM Brands",
+"location": "Park Ridge, NJ",
+"url": "https://www.linkedin.com/jobs/view/category-management-intern-at-pim-brands-4497250394",
+"posted_at": "2026-12-02T02:30Z",
+"found_at": "2026-12-02T03:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Volunteer"
+},
+{
+"id": "4496904335",
+"source": "LinkedIn",
+"title": "2027 Summer Intern - Auto Retail Business Process, Data & Technology",
+"company": "Servco Pacific Inc.",
+"location": "Honolulu, HI",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-intern-auto-retail-business-process-data-technology-at-servco-pacific-inc-4496904335",
+"posted_at": "2026-12-02T02:26Z",
+"found_at": "2026-12-02T03:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4496911001",
+"source": "LinkedIn",
+"title": "Water Resources Intern - Summer 2027",
+"company": "Civil & Environmental Consultants, Inc.",
+"location": "Bridgeport, WV",
+"url": "https://www.linkedin.com/jobs/view/water-resources-intern-summer-2027-at-civil-environmental-consultants-inc-4496911001",
+"posted_at": "2026-12-02T02:19Z",
+"found_at": "2026-12-02T03:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4496692777",
+"source": "LinkedIn",
+"title": "Landscape Architecture Intern - Summer 2027",
+"company": "Civil & Environmental Consultants, Inc.",
+"location": "Bridgeport, WV",
+"url": "https://www.linkedin.com/jobs/view/landscape-architecture-intern-summer-2027-at-civil-environmental-consultants-inc-4496692777",
+"posted_at": "2026-12-02T02:19Z",
+"found_at": "2026-12-02T03:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4493230091",
+"source": "LinkedIn",
+"title": "Building Performance Regenerative Design Internship Summer 2027 - Seattle, WA",
+"company": "PAE",
+"location": "Seattle, WA",
+"url": "https://www.linkedin.com/jobs/view/building-performance-regenerative-design-internship-summer-2027-seattle-wa-at-pae-4493230091",
+"posted_at": "2026-12-02T02:07Z",
+"found_at": "2026-12-02T03:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4497260805",
+"source": "LinkedIn",
+"title": "Media Relations and Video Broadcaster Internship",
+"company": "The Global Institute for Health and Human Rights",
+"location": "Willmar, MN",
+"url": "https://www.linkedin.com/jobs/view/media-relations-and-video-broadcaster-internship-at-the-global-institute-for-health-and-human-rights-4497260805",
+"posted_at": "2026-12-02T02:07Z",
+"found_at": "2026-12-02T03:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Volunteer"
+},
+{
+"id": "4474337105",
+"source": "LinkedIn",
+"title": "Premium Audit Intern",
+"company": "Western National Insurance",
+"location": "Edina, MN",
+"url": "https://www.linkedin.com/jobs/view/premium-audit-intern-at-western-national-insurance-4474337105",
+"posted_at": "2026-12-02T02:07Z",
+"found_at": "2026-12-02T03:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4495127070",
+"source": "LinkedIn",
+"title": "Applied Science Intern",
+"company": "Elevare Consulting",
+"location": "Austin, TX",
+"url": "https://www.linkedin.com/jobs/view/applied-science-intern-at-elevare-consulting-4495127070",
+"posted_at": "2026-12-02T02:07Z",
+"found_at": "2026-12-02T03:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
 {
 "id": "4496694508",
 "source": "LinkedIn",
@@ -3260,11 +3450,14 @@
 "posted_at": "2026-11-29T23:07Z",
 "found_at": "2026-11-30T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4495646453",
@@ -3280,7 +3473,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4494289737",
