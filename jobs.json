@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-02T05:10Z",
+"generated_at": "2026-12-02T06:10Z",
 "count": 2241,
 "jobs": [
 {
@@ -3433,9 +3433,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4496095552",
@@ -3463,11 +3463,14 @@
 "posted_at": "2026-11-29T23:20Z",
 "found_at": "2026-11-30T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4476225956",
@@ -3533,11 +3536,13 @@
 "posted_at": "2026-11-29T23:07Z",
 "found_at": "2026-11-30T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4473906175",
