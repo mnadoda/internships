@@ -1,7 +1,107 @@
 {
-"generated_at": "2026-12-02T06:10Z",
-"count": 2241,
+"generated_at": "2026-12-02T07:10Z",
+"count": 2247,
 "jobs": [
+{
+"id": "4495143832",
+"source": "LinkedIn",
+"title": "Intern, General Engineer, Yazaki Innovations Inc. (YII)",
+"company": "Yazaki North America",
+"location": "Canton, MI",
+"url": "https://www.linkedin.com/jobs/view/intern-general-engineer-yazaki-innovations-inc-yii-at-yazaki-north-america-4495143832",
+"posted_at": "2026-12-02T06:39Z",
+"found_at": "2026-12-02T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4495161143",
+"source": "LinkedIn",
+"title": "Water/Wastewater Engineering Intern",
+"company": "Ardurra",
+"location": "Meridian, ID",
+"url": "https://www.linkedin.com/jobs/view/water-wastewater-engineering-intern-at-ardurra-4495161143",
+"posted_at": "2026-12-02T06:34Z",
+"found_at": "2026-12-02T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497282819",
+"source": "LinkedIn",
+"title": "Quality Strategy Undergraduate Summer Intern",
+"company": "Centene Corporation",
+"location": "Missouri, United States",
+"url": "https://www.linkedin.com/jobs/view/quality-strategy-undergraduate-summer-intern-at-centene-corporation-4497282819",
+"posted_at": "2026-12-02T06:07Z",
+"found_at": "2026-12-02T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4497299127",
+"source": "LinkedIn",
+"title": "Undergrad Intern - Commercialization Technology and Decision Support (Summer 2027)",
+"company": "BioSpace",
+"location": "Washington, DC",
+"url": "https://www.linkedin.com/jobs/view/undergrad-intern-commercialization-technology-and-decision-support-summer-2027-at-biospace-4497299127",
+"posted_at": "2026-12-02T06:07Z",
+"found_at": "2026-12-02T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497291625",
+"source": "LinkedIn",
+"title": "Grad Intern  R&D Strategy & Performance Excellence (SPx) (Summer 2027)",
+"company": "BioSpace",
+"location": "Washington, DC",
+"url": "https://www.linkedin.com/jobs/view/grad-intern-r-d-strategy-performance-excellence-spx-summer-2027-at-biospace-4497291625",
+"posted_at": "2026-12-02T06:07Z",
+"found_at": "2026-12-02T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4495153122",
+"source": "LinkedIn",
+"title": "Cyber Security Intern - Summer",
+"company": "Children's Healthcare of Atlanta",
+"location": "Brookhaven, GA",
+"url": "https://www.linkedin.com/jobs/view/cyber-security-intern-summer-at-children-s-healthcare-of-atlanta-4495153122",
+"posted_at": "2026-12-02T06:07Z",
+"found_at": "2026-12-02T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "6b0fa3b87f9bce3d56c5bbf0",
 "source": "Jobright",
@@ -3558,7 +3658,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4496095411",
