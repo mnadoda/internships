@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-02T03:12Z",
-"count": 2238,
+"generated_at": "2026-12-02T04:11Z",
+"count": 2239,
 "jobs": [
 {
 "id": "4488704970",
@@ -1788,6 +1788,22 @@
 "Master's"
 ],
 "degree": "Master's",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
+},
+{
+"id": "6b0f79107f9bce3d56c5a7c0",
+"source": "Jobright",
+"title": "Intern- Business Transformation",
+"company": "MaineHealth",
+"location": "Westbrook, ME",
+"url": "https://www.careersatmainehealth.org/jobs/18530223-intern-business-transformation",
+"posted_at": "2026-12-01T00:00Z",
+"found_at": "2026-12-02T04:07Z",
+"score": 85,
+"degrees": [],
+"degree": "Not specified",
 "work_auth": "Sponsorship available",
 "work_model": "Hybrid",
 "employment": "Internship"
