@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T23:10Z",
+"generated_at": "2026-12-02T00:12Z",
 "count": 2211,
 "jobs": [
 {
@@ -3275,11 +3275,14 @@
 "posted_at": "2026-11-29T19:07Z",
 "found_at": "2026-11-29T20:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4461348097",
@@ -3291,11 +3294,14 @@
 "posted_at": "2026-11-29T19:07Z",
 "found_at": "2026-11-29T20:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Volunteer"
 },
 {
 "id": "4461932711",
@@ -3307,11 +3313,14 @@
 "posted_at": "2026-11-29T19:07Z",
 "found_at": "2026-11-29T20:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Temporary"
 },
 {
 "id": "4449887295",
@@ -3326,8 +3335,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4461195649",
@@ -3377,11 +3386,13 @@
 "posted_at": "2026-11-29T17:59Z",
 "found_at": "2026-11-29T18:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4461400585",
@@ -3412,11 +3423,14 @@
 "posted_at": "2026-11-29T17:56Z",
 "found_at": "2026-11-29T18:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4462863522",
@@ -3428,11 +3442,13 @@
 "posted_at": "2026-11-29T17:53Z",
 "found_at": "2026-11-29T18:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4477742286",
@@ -3444,11 +3460,14 @@
 "posted_at": "2026-11-29T17:52Z",
 "found_at": "2026-11-29T18:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4494037231",
@@ -3460,11 +3479,15 @@
 "posted_at": "2026-11-29T17:46Z",
 "found_at": "2026-11-29T18:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"degree": "Bachelor's or Master's or PhD",
+"work_auth": "Authorization required",
 "work_model": "Onsite",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4494278838",
@@ -3476,11 +3499,13 @@
 "posted_at": "2026-11-29T17:07Z",
 "found_at": "2026-11-29T18:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4469778636",
@@ -3492,11 +3517,14 @@
 "posted_at": "2026-11-29T17:07Z",
 "found_at": "2026-11-29T18:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Part-time"
 },
 {
 "id": "4461938611",
