@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-02T10:10Z",
-"count": 2260,
+"generated_at": "2026-12-02T11:11Z",
+"count": 2263,
 "jobs": [
+{
+"id": "6b0ff7a50e58d1ef57a3e9cb",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Detroit, MI",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-02T10:49Z",
+"found_at": "2026-12-02T11:07Z",
+"score": 89,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b0ff77b2359c0f0a54e7a4a",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-02T10:48Z",
+"found_at": "2026-12-02T11:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "6b0fe96e0e58d1ef57a3e80f",
 "source": "Jobright",
@@ -212,6 +244,22 @@
 "work_auth": "Not specified",
 "work_model": "Remote",
 "employment": ""
+},
+{
+"id": "6b0e67748da39f9dd1b91a49",
+"source": "Jobright",
+"title": "Business Operations Innovation Intern, Software and Services Operations – 2027",
+"company": "NVIDIA",
+"location": "Santa Clara, CA",
+"url": "https://nvidia.eightfold.ai/careers?pid=893398848648",
+"posted_at": "2026-12-02T07:07Z",
+"found_at": "2026-12-02T11:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4495143832",
@@ -3567,8 +3615,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4495653906",
@@ -3633,11 +3681,14 @@
 "posted_at": "2026-11-30T01:07Z",
 "found_at": "2026-11-30T02:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4495656646",
@@ -3652,8 +3703,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4494650373",
