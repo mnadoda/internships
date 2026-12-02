@@ -1,7 +1,162 @@
 {
-"generated_at": "2026-12-02T22:10Z",
-"count": 2326,
+"generated_at": "2026-12-02T23:12Z",
+"count": 2335,
 "jobs": [
+{
+"id": "4496976474",
+"source": "LinkedIn",
+"title": "Summer 2027 Internship",
+"company": "GSI Environmental Inc.",
+"location": "Helena, MT",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-internship-at-gsi-environmental-inc-4496976474",
+"posted_at": "2026-12-02T22:50Z",
+"found_at": "2026-12-02T23:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497848359",
+"source": "LinkedIn",
+"title": "Presales Systems Engineer Intern (Summer 2027 Internship)",
+"company": "Motorola Solutions",
+"location": "San Diego, CA",
+"url": "https://www.linkedin.com/jobs/view/presales-systems-engineer-intern-summer-2027-internship-at-motorola-solutions-4497848359",
+"posted_at": "2026-12-02T22:35Z",
+"found_at": "2026-12-02T23:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4496979298",
+"source": "LinkedIn",
+"title": "IT Help Desk Intern",
+"company": "Peckham Industries, Inc.",
+"location": "Brewster, NY",
+"url": "https://www.linkedin.com/jobs/view/it-help-desk-intern-at-peckham-industries-inc-4496979298",
+"posted_at": "2026-12-02T22:33Z",
+"found_at": "2026-12-02T23:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4497833865",
+"source": "LinkedIn",
+"title": "Intern - Data Science (Summer 2027)",
+"company": "Commerce Bank",
+"location": "Kansas City, MO",
+"url": "https://www.linkedin.com/jobs/view/intern-data-science-summer-2027-at-commerce-bank-4497833865",
+"posted_at": "2026-12-02T22:29Z",
+"found_at": "2026-12-02T23:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4495420951",
+"source": "LinkedIn",
+"title": "AI and Data Analyst Intern",
+"company": "King Technology, Inc.",
+"location": "Minnetonka, MN",
+"url": "https://www.linkedin.com/jobs/view/ai-and-data-analyst-intern-at-king-technology-inc-4495420951",
+"posted_at": "2026-12-02T22:25Z",
+"found_at": "2026-12-02T23:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "6b109a5247161f4e18f5d9ce",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-02T22:23Z",
+"found_at": "2026-12-02T23:08Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4493056164",
+"source": "LinkedIn",
+"title": "Summer Intern - Customer Energy Resources - Oahu",
+"company": "Hawaiian Electric",
+"location": "Honolulu, HI",
+"url": "https://www.linkedin.com/jobs/view/summer-intern-customer-energy-resources-oahu-at-hawaiian-electric-4493056164",
+"posted_at": "2026-12-02T22:20Z",
+"found_at": "2026-12-02T23:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497831667",
+"source": "LinkedIn",
+"title": "2027 Paid Summer Internship – Sales Representative at Premier Roofing",
+"company": "Premier Roofing Company",
+"location": "Kansas City, MO",
+"url": "https://www.linkedin.com/jobs/view/2027-paid-summer-internship-%E2%80%93-sales-representative-at-premier-roofing-at-premier-roofing-company-4497831667",
+"posted_at": "2026-12-02T22:07Z",
+"found_at": "2026-12-02T23:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4497827774",
+"source": "LinkedIn",
+"title": "2027 Paid Summer Internship – Sales Representative at Premier Roofing",
+"company": "Premier Roofing Company",
+"location": "St Louis, MO",
+"url": "https://www.linkedin.com/jobs/view/2027-paid-summer-internship-%E2%80%93-sales-representative-at-premier-roofing-at-premier-roofing-company-4497827774",
+"posted_at": "2026-12-02T22:07Z",
+"found_at": "2026-12-02T23:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
 {
 "id": "6b109494fb61782b6f9d0d22",
 "source": "Jobright",
@@ -3326,11 +3481,15 @@
 "posted_at": "2026-11-30T22:56Z",
 "found_at": "2026-11-30T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"degree": "Bachelor's or Master's or PhD",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Volunteer"
 },
 {
 "id": "4494570639",
@@ -3410,11 +3569,13 @@
 "posted_at": "2026-11-30T22:08Z",
 "found_at": "2026-11-30T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4464241748",
