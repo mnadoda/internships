@@ -1,7 +1,189 @@
 {
-"generated_at": "2026-12-03T12:11Z",
-"count": 2383,
+"generated_at": "2026-12-03T13:12Z",
+"count": 2394,
 "jobs": [
+{
+"id": "4481758461",
+"source": "LinkedIn",
+"title": "Engineering Co-op - Summer 2027",
+"company": "RoviSys",
+"location": "Greater Indianapolis",
+"url": "https://www.linkedin.com/jobs/view/engineering-co-op-summer-2027-at-rovisys-4481758461",
+"posted_at": "2026-12-03T13:06Z",
+"found_at": "2026-12-03T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "6b115f0e1ea92104b5f80e75",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-03T12:22Z",
+"found_at": "2026-12-03T13:08Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b115f202334ce8f253bdad0",
+"source": "Jobright",
+"title": "Associate Intern",
+"company": "McKinsey & Company",
+"location": "Washington, DC",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/14918",
+"posted_at": "2026-12-03T12:22Z",
+"found_at": "2026-12-03T13:08Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4462226812",
+"source": "LinkedIn",
+"title": "Engineering Intern",
+"company": "Bray International, Inc.",
+"location": "Greater Houston",
+"url": "https://www.linkedin.com/jobs/view/engineering-intern-at-bray-international-inc-4462226812",
+"posted_at": "2026-12-03T12:18Z",
+"found_at": "2026-12-03T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4481745907",
+"source": "LinkedIn",
+"title": "User Interface Designer Intern",
+"company": "Garmin",
+"location": "Olathe, KS",
+"url": "https://www.linkedin.com/jobs/view/user-interface-designer-intern-at-garmin-4481745907",
+"posted_at": "2026-12-03T12:17Z",
+"found_at": "2026-12-03T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4482454070",
+"source": "LinkedIn",
+"title": "2027 TFC Summer Internship - Creative Services",
+"company": "Sparks",
+"location": "New York, NY",
+"url": "https://www.linkedin.com/jobs/view/2027-tfc-summer-internship-creative-services-at-sparks-4482454070",
+"posted_at": "2026-12-03T12:14Z",
+"found_at": "2026-12-03T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4471938003",
+"source": "LinkedIn",
+"title": "Technology and AI Intern",
+"company": "Ericsson",
+"location": "Plano, TX",
+"url": "https://www.linkedin.com/jobs/view/technology-and-ai-intern-at-ericsson-4471938003",
+"posted_at": "2026-12-03T12:07Z",
+"found_at": "2026-12-03T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"degree": "Bachelor's or Master's or PhD",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4471917691",
+"source": "LinkedIn",
+"title": "Intern, Infectious Disease Epidemiology",
+"company": "Moderna",
+"location": "Cambridge, MA",
+"url": "https://www.linkedin.com/jobs/view/intern-infectious-disease-epidemiology-at-moderna-4471917691",
+"posted_at": "2026-12-03T12:07Z",
+"found_at": "2026-12-03T13:07Z",
+"score": null,
+"degrees": [
+"PhD"
+],
+"degree": "PhD",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4482176819",
+"source": "LinkedIn",
+"title": "Information Security Intern",
+"company": "DP World",
+"location": "Charlotte, NC",
+"url": "https://www.linkedin.com/jobs/view/information-security-intern-at-dp-world-4482176819",
+"posted_at": "2026-12-03T12:07Z",
+"found_at": "2026-12-03T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4498147523",
+"source": "LinkedIn",
+"title": "Environmental Intern – Industrial Hygiene",
+"company": "Terracon",
+"location": "Cedar Rapids, IA",
+"url": "https://www.linkedin.com/jobs/view/environmental-intern-%E2%80%93-industrial-hygiene-at-terracon-4498147523",
+"posted_at": "2026-12-03T12:07Z",
+"found_at": "2026-12-03T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4487584132",
+"source": "LinkedIn",
+"title": "IT Risk Analyst Internship",
+"company": "Symetra",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/it-risk-analyst-internship-at-symetra-4487584132",
+"posted_at": "2026-12-03T12:07Z",
+"found_at": "2026-12-03T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4489092130",
 "source": "LinkedIn",
@@ -3600,11 +3782,13 @@
 "posted_at": "2026-12-01T06:12Z",
 "found_at": "2026-12-01T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4496592197",
@@ -3673,7 +3857,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4496250762",
@@ -3685,11 +3869,14 @@
 "posted_at": "2026-12-01T06:07Z",
 "found_at": "2026-12-01T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4494304437",
@@ -3717,11 +3904,13 @@
 "posted_at": "2026-12-01T05:03Z",
 "found_at": "2026-12-01T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4496596071",
@@ -3821,11 +4010,13 @@
 "posted_at": "2026-12-01T04:44Z",
 "found_at": "2026-12-01T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4496584292",
