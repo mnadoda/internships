@@ -1,7 +1,129 @@
 {
-"generated_at": "2026-12-03T00:12Z",
-"count": 2335,
+"generated_at": "2026-12-03T01:12Z",
+"count": 2342,
 "jobs": [
+{
+"id": "4496992525",
+"source": "LinkedIn",
+"title": "Technology Innovation Summer Internship 2027",
+"company": "Withum",
+"location": "New York, NY",
+"url": "https://www.linkedin.com/jobs/view/technology-innovation-summer-internship-2027-at-withum-4496992525",
+"posted_at": "2026-12-03T00:46Z",
+"found_at": "2026-12-03T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Volunteer"
+},
+{
+"id": "4496994423",
+"source": "LinkedIn",
+"title": "Technology Innovation Summer Internship 2027",
+"company": "Withum",
+"location": "Whippany, NJ",
+"url": "https://www.linkedin.com/jobs/view/technology-innovation-summer-internship-2027-at-withum-4496994423",
+"posted_at": "2026-12-03T00:46Z",
+"found_at": "2026-12-03T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Volunteer"
+},
+{
+"id": "4495447361",
+"source": "LinkedIn",
+"title": "Data Analyst Intern",
+"company": "Tapestry",
+"location": "Jacksonville, FL",
+"url": "https://www.linkedin.com/jobs/view/data-analyst-intern-at-tapestry-4495447361",
+"posted_at": "2026-12-03T00:28Z",
+"found_at": "2026-12-03T01:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4497868512",
+"source": "LinkedIn",
+"title": "Client Success Analytics Intern",
+"company": "Veradigm®",
+"location": "Raleigh, NC",
+"url": "https://www.linkedin.com/jobs/view/client-success-analytics-intern-at-veradigm%C2%AE-4497868512",
+"posted_at": "2026-12-03T00:23Z",
+"found_at": "2026-12-03T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "6b10b57154b2ba99e32cc567",
+"source": "Jobright",
+"title": "Intern - Business Strategy",
+"company": "Hussmann",
+"location": "Bridgeton, MO",
+"url": "http://careers.na.panasonic.com/jobs/50680?lang=en-us&iis=Job+Board&iisn=jobright",
+"posted_at": "2026-12-03T00:18Z",
+"found_at": "2026-12-03T01:07Z",
+"score": 88,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4496985397",
+"source": "LinkedIn",
+"title": "Intern - Marketing Summer 2027",
+"company": "Kuvare Holdings",
+"location": "Cedar Rapids, IA",
+"url": "https://www.linkedin.com/jobs/view/intern-marketing-summer-2027-at-kuvare-holdings-4496985397",
+"posted_at": "2026-12-03T00:07Z",
+"found_at": "2026-12-03T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4496976780",
+"source": "LinkedIn",
+"title": "Intern - Marketing Summer 2027",
+"company": "Kuvare Holdings",
+"location": "Des Moines, IA",
+"url": "https://www.linkedin.com/jobs/view/intern-marketing-summer-2027-at-kuvare-holdings-4496976780",
+"posted_at": "2026-12-03T00:07Z",
+"found_at": "2026-12-03T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
 {
 "id": "4496976474",
 "source": "LinkedIn",
@@ -3209,7 +3331,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4462179375",
@@ -3269,11 +3391,13 @@
 "posted_at": "2026-12-01T01:07Z",
 "found_at": "2026-12-01T02:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4496253054",
@@ -3285,11 +3409,14 @@
 "posted_at": "2026-12-01T01:07Z",
 "found_at": "2026-12-01T02:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4496564008",
@@ -3349,11 +3476,13 @@
 "posted_at": "2026-12-01T00:06Z",
 "found_at": "2026-12-01T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4494802150",
@@ -3435,11 +3564,13 @@
 "posted_at": "2026-11-30T23:57Z",
 "found_at": "2026-12-01T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "6b0e0c5cf91499900ee5be5f",
