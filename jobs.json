@@ -1,7 +1,41 @@
 {
-"generated_at": "2026-12-03T19:11Z",
-"count": 2441,
+"generated_at": "2026-12-03T20:13Z",
+"count": 2443,
 "jobs": [
+{
+"id": "6b11c9541ea92104b5f859ba",
+"source": "Jobright",
+"title": "Strategy & Market Intelligence Intern (MBA)",
+"company": "OpenArt AI",
+"location": "San Carlos, CA",
+"url": "https://divulgavagas.com.br/us-openings/openart-ai-strategy-market-intelligence-intern-mba-67932?utm_medium=xml&utm_campaign=us-openings",
+"posted_at": "2026-12-03T19:56Z",
+"found_at": "2026-12-03T20:07Z",
+"score": 82,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b11c93effcc4a68edc52675",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Raleigh, NC",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-03T19:55Z",
+"found_at": "2026-12-03T20:07Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "4455488327",
 "source": "LinkedIn",
