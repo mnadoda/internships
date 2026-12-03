@@ -1,7 +1,191 @@
 {
-"generated_at": "2026-12-03T14:12Z",
-"count": 2395,
+"generated_at": "2026-12-03T15:13Z",
+"count": 2406,
 "jobs": [
+{
+"id": "4488248814",
+"source": "LinkedIn",
+"title": "Insights Analyst Intern, League of Legends - Summer 2027",
+"company": "Riot Games",
+"location": "Los Angeles, CA",
+"url": "https://www.linkedin.com/jobs/view/insights-analyst-intern-league-of-legends-summer-2027-at-riot-games-4488248814",
+"posted_at": "2026-12-03T15:06Z",
+"found_at": "2026-12-03T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4481152044",
+"source": "LinkedIn",
+"title": "2027 Business Intern- Centennial, CO",
+"company": "Chatham Financial",
+"location": "Denver, CO",
+"url": "https://www.linkedin.com/jobs/view/2027-business-intern-centennial-co-at-chatham-financial-4481152044",
+"posted_at": "2026-12-03T15:04Z",
+"found_at": "2026-12-03T15:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4489082480",
+"source": "LinkedIn",
+"title": "IT Data Analyst Intern– Summer 2027",
+"company": "Encore",
+"location": "Schiller Park, IL",
+"url": "https://www.linkedin.com/jobs/view/it-data-analyst-intern%E2%80%93-summer-2027-at-encore-4489082480",
+"posted_at": "2026-12-03T15:04Z",
+"found_at": "2026-12-03T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4489094110",
+"source": "LinkedIn",
+"title": "IT Security Intern – Summer 2027",
+"company": "Encore",
+"location": "Coppell, TX",
+"url": "https://www.linkedin.com/jobs/view/it-security-intern-%E2%80%93-summer-2027-at-encore-4489094110",
+"posted_at": "2026-12-03T14:59Z",
+"found_at": "2026-12-03T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4481151057",
+"source": "LinkedIn",
+"title": "2027 Business Intern- Kennett Square, PA",
+"company": "Chatham Financial",
+"location": "Kennett Square, PA",
+"url": "https://www.linkedin.com/jobs/view/2027-business-intern-kennett-square-pa-at-chatham-financial-4481151057",
+"posted_at": "2026-12-03T14:53Z",
+"found_at": "2026-12-03T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "6b1182811ea92104b5f81c72",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-03T14:53Z",
+"found_at": "2026-12-03T15:08Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4463035623",
+"source": "LinkedIn",
+"title": "Water Resources Engineering Intern",
+"company": "Arcadis",
+"location": "Chicago, IL",
+"url": "https://www.linkedin.com/jobs/view/water-resources-engineering-intern-at-arcadis-4463035623",
+"posted_at": "2026-12-03T14:46Z",
+"found_at": "2026-12-03T15:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4473505428",
+"source": "LinkedIn",
+"title": "CyberSecurity SOC Intern",
+"company": "Oceaneering",
+"location": "Houston, TX",
+"url": "https://www.linkedin.com/jobs/view/cybersecurity-soc-intern-at-oceaneering-4473505428",
+"posted_at": "2026-12-03T14:35Z",
+"found_at": "2026-12-03T15:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4471960569",
+"source": "LinkedIn",
+"title": "Intern, Biometrics",
+"company": "Moderna",
+"location": "Cambridge, MA",
+"url": "https://www.linkedin.com/jobs/view/intern-biometrics-at-moderna-4471960569",
+"posted_at": "2026-12-03T14:07Z",
+"found_at": "2026-12-03T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4464963958",
+"source": "LinkedIn",
+"title": "Water/Wastewater Engineering Intern – Summer 2027",
+"company": "Jacobs",
+"location": "Huntsville, AL",
+"url": "https://www.linkedin.com/jobs/view/water-wastewater-engineering-intern-%E2%80%93-summer-2027-at-jacobs-4464963958",
+"posted_at": "2026-12-03T14:07Z",
+"found_at": "2026-12-03T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4464665466",
+"source": "LinkedIn",
+"title": "Graphic Design Intern",
+"company": "Fossil Group, Inc.",
+"location": "Richardson, TX",
+"url": "https://www.linkedin.com/jobs/view/graphic-design-intern-at-fossil-group-inc-4464665466",
+"posted_at": "2026-12-03T14:07Z",
+"found_at": "2026-12-03T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "6b1174541ea92104b5f81558",
 "source": "Jobright",
@@ -3657,11 +3841,14 @@
 "posted_at": "2026-12-01T09:07Z",
 "found_at": "2026-12-01T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4487901348",
@@ -3673,11 +3860,14 @@
 "posted_at": "2026-12-01T09:04Z",
 "found_at": "2026-12-01T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4461413392",
@@ -3712,7 +3902,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4454317589",
