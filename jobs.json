@@ -1,7 +1,23 @@
 {
-"generated_at": "2026-12-03T13:12Z",
-"count": 2394,
+"generated_at": "2026-12-03T14:12Z",
+"count": 2395,
 "jobs": [
+{
+"id": "6b1174541ea92104b5f81558",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-03T13:53Z",
+"found_at": "2026-12-03T14:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "4481758461",
 "source": "LinkedIn",
@@ -3622,11 +3638,14 @@
 "posted_at": "2026-12-01T09:07Z",
 "found_at": "2026-12-01T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4487431697",
@@ -3670,11 +3689,14 @@
 "posted_at": "2026-12-01T09:03Z",
 "found_at": "2026-12-01T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4454874266",
@@ -3734,11 +3756,14 @@
 "posted_at": "2026-12-01T08:07Z",
 "found_at": "2026-12-01T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4473057907",
@@ -3888,11 +3913,13 @@
 "posted_at": "2026-12-01T06:07Z",
 "found_at": "2026-12-01T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "4494822105",
