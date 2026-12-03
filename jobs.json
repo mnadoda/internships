@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T08:12Z",
+"generated_at": "2026-12-03T09:11Z",
 "count": 2375,
 "jobs": [
 {
@@ -3785,11 +3785,13 @@
 "posted_at": "2026-12-01T03:06Z",
 "found_at": "2026-12-01T03:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4496567714",
@@ -3902,11 +3904,13 @@
 "posted_at": "2026-12-01T02:07Z",
 "found_at": "2026-12-01T03:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4496219977",
