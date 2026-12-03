@@ -1,7 +1,143 @@
 {
-"generated_at": "2026-12-03T15:13Z",
-"count": 2406,
+"generated_at": "2026-12-03T16:16Z",
+"count": 2414,
 "jobs": [
+{
+"id": "4498187120",
+"source": "LinkedIn",
+"title": "Engineering Intern (Summer 2027)",
+"company": "Mission Critical Group",
+"location": "Caldwell, ID",
+"url": "https://www.linkedin.com/jobs/view/engineering-intern-summer-2027-at-mission-critical-group-4498187120",
+"posted_at": "2026-12-03T16:07Z",
+"found_at": "2026-12-03T16:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4498192000",
+"source": "LinkedIn",
+"title": "Continuous Improvement Intern (Summer 2027)",
+"company": "Mission Critical Group",
+"location": "Caldwell, ID",
+"url": "https://www.linkedin.com/jobs/view/continuous-improvement-intern-summer-2027-at-mission-critical-group-4498192000",
+"posted_at": "2026-12-03T16:07Z",
+"found_at": "2026-12-03T16:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498178588",
+"source": "LinkedIn",
+"title": "2027 Summer Future of Work Intern – AI & Technology",
+"company": "Maximus",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-future-of-work-intern-%E2%80%93-ai-technology-at-maximus-4498178588",
+"posted_at": "2026-12-03T15:56Z",
+"found_at": "2026-12-03T16:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Full-time"
+},
+{
+"id": "6b1190c1ffcc4a68edc4f226",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "San Francisco, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-03T15:54Z",
+"found_at": "2026-12-03T16:08Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b1190b92334ce8f253bef4a",
+"source": "Jobright",
+"title": "Associate Intern",
+"company": "McKinsey & Company",
+"location": "Pittsburgh, PA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/14918",
+"posted_at": "2026-12-03T15:54Z",
+"found_at": "2026-12-03T16:08Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b1190ac1ea92104b5f82360",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-03T15:54Z",
+"found_at": "2026-12-03T16:08Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4464979596",
+"source": "LinkedIn",
+"title": "Water/Wastewater Engineering Intern – Summer 2027",
+"company": "Jacobs",
+"location": "Birmingham, AL",
+"url": "https://www.linkedin.com/jobs/view/water-wastewater-engineering-intern-%E2%80%93-summer-2027-at-jacobs-4464979596",
+"posted_at": "2026-12-03T15:35Z",
+"found_at": "2026-12-03T16:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4497303208",
+"source": "LinkedIn",
+"title": "Summer 2027 Intern - Land Development",
+"company": "ESP Associates, Inc.",
+"location": "Fayetteville, AR",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-intern-land-development-at-esp-associates-inc-4497303208",
+"posted_at": "2026-12-03T15:08Z",
+"found_at": "2026-12-03T16:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
 {
 "id": "4488248814",
 "source": "LinkedIn",
@@ -3914,11 +4050,14 @@
 "posted_at": "2026-12-01T09:03Z",
 "found_at": "2026-12-01T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4471209754",
