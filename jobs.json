@@ -1,7 +1,105 @@
 {
-"generated_at": "2026-12-03T16:16Z",
-"count": 2414,
+"generated_at": "2026-12-03T17:12Z",
+"count": 2422,
 "jobs": [
+{
+"id": "6b119ef7ffcc4a68edc4fa69",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Seattle, WA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-03T16:55Z",
+"found_at": "2026-12-03T17:08Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b119ef52334ce8f253bf792",
+"source": "Jobright",
+"title": "Associate Intern",
+"company": "McKinsey & Company",
+"location": "Miami, FL",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/14918",
+"posted_at": "2026-12-03T16:55Z",
+"found_at": "2026-12-03T17:08Z",
+"score": 84,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b119e2b2334ce8f253bf722",
+"source": "Jobright",
+"title": "Strategy Analyst Intern",
+"company": "Planview",
+"location": "Austin, TX",
+"url": "https://careers.planview.com/careers-home/jobs/5141",
+"posted_at": "2026-12-03T16:51Z",
+"found_at": "2026-12-03T17:08Z",
+"score": 90,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4495493977",
+"source": "LinkedIn",
+"title": "Loyalty & Payments Strategy Intern",
+"company": "Camping World",
+"location": "Chicago, IL",
+"url": "https://www.linkedin.com/jobs/view/loyalty-payments-strategy-intern-at-camping-world-4495493977",
+"posted_at": "2026-12-03T16:40Z",
+"found_at": "2026-12-03T17:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497195841",
+"source": "LinkedIn",
+"title": "Business Analyst Intern",
+"company": "Future Mode",
+"location": "Austin, TX",
+"url": "https://www.linkedin.com/jobs/view/business-analyst-intern-at-future-mode-4497195841",
+"posted_at": "2026-12-03T16:14Z",
+"found_at": "2026-12-03T17:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4495484993",
+"source": "LinkedIn",
+"title": "Security Analyst Summer Intern",
+"company": "Veltrana Group",
+"location": "Culver City, CA",
+"url": "https://www.linkedin.com/jobs/view/security-analyst-summer-intern-at-veltrana-group-4495484993",
+"posted_at": "2026-12-03T16:12Z",
+"found_at": "2026-12-03T17:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
 {
 "id": "4498187120",
 "source": "LinkedIn",
@@ -36,6 +134,44 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
+},
+{
+"id": "4498174765",
+"source": "LinkedIn",
+"title": "2027 Summer Future of Work Intern – Process & Workflow Design",
+"company": "Maximus",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-future-of-work-intern-%E2%80%93-process-workflow-design-at-maximus-4498174765",
+"posted_at": "2026-12-03T16:07Z",
+"found_at": "2026-12-03T17:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Full-time"
+},
+{
+"id": "4464684775",
+"source": "LinkedIn",
+"title": "Transportation Engineering Internship",
+"company": "Benesch",
+"location": "Pittsburgh, PA",
+"url": "https://www.linkedin.com/jobs/view/transportation-engineering-internship-at-benesch-4464684775",
+"posted_at": "2026-12-03T16:07Z",
+"found_at": "2026-12-03T17:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Volunteer"
 },
 {
 "id": "4498178588",
@@ -3834,7 +3970,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4487420775",
@@ -4073,7 +4209,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4465815152",
@@ -4106,9 +4242,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4494556744",
