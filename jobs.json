@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T06:12Z",
+"generated_at": "2026-12-03T07:10Z",
 "count": 2365,
 "jobs": [
 {
@@ -3613,7 +3613,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4494540651",
@@ -3696,9 +3696,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4462178550",
