@@ -1,7 +1,97 @@
 {
-"generated_at": "2026-12-03T01:12Z",
-"count": 2342,
+"generated_at": "2026-12-03T02:11Z",
+"count": 2347,
 "jobs": [
+{
+"id": "4495447317",
+"source": "LinkedIn",
+"title": "Quality Engineer Intern",
+"company": "Tactile Medical",
+"location": "New Brighton, MN",
+"url": "https://www.linkedin.com/jobs/view/quality-engineer-intern-at-tactile-medical-4495447317",
+"posted_at": "2026-12-03T01:07Z",
+"found_at": "2026-12-03T02:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4497103011",
+"source": "LinkedIn",
+"title": "Hospitality & Tenant Experience Intern",
+"company": "Empire State Realty Trust",
+"location": "New York, NY",
+"url": "https://www.linkedin.com/jobs/view/hospitality-tenant-experience-intern-at-empire-state-realty-trust-4497103011",
+"posted_at": "2026-12-03T01:07Z",
+"found_at": "2026-12-03T02:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4496987645",
+"source": "LinkedIn",
+"title": "Network & Infrastructure Intern",
+"company": "Empire State Realty Trust",
+"location": "New York, NY",
+"url": "https://www.linkedin.com/jobs/view/network-infrastructure-intern-at-empire-state-realty-trust-4496987645",
+"posted_at": "2026-12-03T01:07Z",
+"found_at": "2026-12-03T02:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4497864622",
+"source": "LinkedIn",
+"title": "2027 Technology Intern",
+"company": "Texas Capital",
+"location": "Richardson, TX",
+"url": "https://www.linkedin.com/jobs/view/2027-technology-intern-at-texas-capital-4497864622",
+"posted_at": "2026-12-03T01:07Z",
+"found_at": "2026-12-03T02:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4497867561",
+"source": "LinkedIn",
+"title": "Systems and Reliability Engineering Intern",
+"company": "Oceaneering",
+"location": "Houston, TX",
+"url": "https://www.linkedin.com/jobs/view/systems-and-reliability-engineering-intern-at-oceaneering-4497867561",
+"posted_at": "2026-12-03T01:07Z",
+"found_at": "2026-12-03T02:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
 {
 "id": "4496992525",
 "source": "LinkedIn",
