@@ -1,7 +1,105 @@
 {
-"generated_at": "2026-12-04T16:10Z",
-"count": 2517,
+"generated_at": "2026-12-04T17:14Z",
+"count": 2518,
 "jobs": [
+{
+"id": "4498568319",
+"source": "LinkedIn",
+"title": "Verification Engineer Summer Intern",
+"company": "Ambiq",
+"location": "Austin, TX",
+"url": "https://www.linkedin.com/jobs/view/verification-engineer-summer-intern-at-ambiq-4498568319",
+"posted_at": "2026-12-04T17:03Z",
+"found_at": "2026-12-04T17:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496138030",
+"source": "LinkedIn",
+"title": "Consumer Insights Intern",
+"company": "Boll & Branch",
+"location": "New York, NY",
+"url": "https://www.linkedin.com/jobs/view/consumer-insights-intern-at-boll-branch-4496138030",
+"posted_at": "2026-12-04T16:56Z",
+"found_at": "2026-12-04T17:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498555387",
+"source": "LinkedIn",
+"title": "Cybersecurity Intern",
+"company": "Americo Financial Life and Annuity",
+"location": "Kansas City, MO",
+"url": "https://www.linkedin.com/jobs/view/cybersecurity-intern-at-americo-financial-life-and-annuity-4498555387",
+"posted_at": "2026-12-04T16:14Z",
+"found_at": "2026-12-04T17:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498552389",
+"source": "LinkedIn",
+"title": "Design Engineering Intern",
+"company": "Marmon Industrial Energy & Infrastructure",
+"location": "Mount Pleasant, TX",
+"url": "https://www.linkedin.com/jobs/view/design-engineering-intern-at-marmon-industrial-energy-infrastructure-4498552389",
+"posted_at": "2026-12-04T16:12Z",
+"found_at": "2026-12-04T17:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4498561095",
+"source": "LinkedIn",
+"title": "Transformation Intern-Summer",
+"company": "Cushman & Wakefield",
+"location": "St Louis, MO",
+"url": "https://www.linkedin.com/jobs/view/transformation-intern-summer-at-cushman-wakefield-4498561095",
+"posted_at": "2026-12-04T16:07Z",
+"found_at": "2026-12-04T17:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497530603",
+"source": "LinkedIn",
+"title": "2027 Summer Internships",
+"company": "Signal Theory Inc.",
+"location": "Kansas City, MO",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-internships-at-signal-theory-inc-4497530603",
+"posted_at": "2026-12-04T16:07Z",
+"found_at": "2026-12-04T17:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4472329156",
 "source": "LinkedIn",
@@ -4710,9 +4808,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Volunteer"
 },
 {
 "id": "4481504168",
@@ -4743,11 +4841,14 @@
 "posted_at": "2026-12-02T09:05Z",
 "found_at": "2026-12-02T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "4488367533",
@@ -4874,11 +4975,13 @@
 "posted_at": "2026-12-02T08:07Z",
 "found_at": "2026-12-02T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4497613216",
@@ -43618,92 +43721,6 @@
 "work_auth": "Sponsorship available",
 "work_model": "Hybrid",
 "employment": "Internship"
-},
-{
-"id": "4465058821",
-"source": "LinkedIn",
-"title": "Summer Intern - Claims",
-"company": "Reinsurance Group of America, Incorporated",
-"location": "Chesterfield, MO",
-"url": "https://www.linkedin.com/jobs/view/summer-intern-claims-at-reinsurance-group-of-america-incorporated-4465058821",
-"posted_at": "2026-11-13T17:07Z",
-"found_at": "2026-11-13T17:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4490743823",
-"source": "LinkedIn",
-"title": "Quality Engineer Intern- Summer 2027",
-"company": "Shape Corp.",
-"location": "Trenton, OH",
-"url": "https://www.linkedin.com/jobs/view/quality-engineer-intern-summer-2027-at-shape-corp-4490743823",
-"posted_at": "2026-11-13T17:07Z",
-"found_at": "2026-11-13T17:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4488026174",
-"source": "LinkedIn",
-"title": "Customer Success Intern",
-"company": "Deltek",
-"location": "Herndon, VA",
-"url": "https://www.linkedin.com/jobs/view/customer-success-intern-at-deltek-4488026174",
-"posted_at": "2026-11-13T17:07Z",
-"found_at": "2026-11-13T17:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "4473997939",
-"source": "LinkedIn",
-"title": "Infrastructure Intern",
-"company": "Cboe Global Markets",
-"location": "New York, NY",
-"url": "https://www.linkedin.com/jobs/view/infrastructure-intern-at-cboe-global-markets-4473997939",
-"posted_at": "2026-11-13T17:07Z",
-"found_at": "2026-11-13T17:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4464689235",
-"source": "LinkedIn",
-"title": "Transportation Engineering Internship",
-"company": "Benesch",
-"location": "King of Prussia, PA",
-"url": "https://www.linkedin.com/jobs/view/transportation-engineering-internship-at-benesch-4464689235",
-"posted_at": "2026-11-13T17:07Z",
-"found_at": "2026-11-13T17:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Volunteer"
 },
 {
 "id": "6af711e1e3d8d612bf41fdb3",
