@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-04T15:11Z",
-"count": 2525,
+"generated_at": "2026-12-04T16:10Z",
+"count": 2517,
 "jobs": [
 {
 "id": "4472329156",
@@ -4791,11 +4791,14 @@
 "posted_at": "2026-12-02T09:01Z",
 "found_at": "2026-12-02T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Volunteer"
 },
 {
 "id": "4487802602",
@@ -5011,11 +5014,14 @@
 "posted_at": "2026-12-02T06:07Z",
 "found_at": "2026-12-02T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "6b0fa3b87f9bce3d56c5bbf0",
@@ -43698,146 +43704,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Volunteer"
-},
-{
-"id": "4474322616",
-"source": "LinkedIn",
-"title": "Client Services Internship - Insurance",
-"company": "Hotchkiss Insurance",
-"location": "Houston, TX",
-"url": "https://www.linkedin.com/jobs/view/client-services-internship-insurance-at-hotchkiss-insurance-4474322616",
-"posted_at": "2026-11-13T16:07Z",
-"found_at": "2026-11-13T16:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4474310976",
-"source": "LinkedIn",
-"title": "Client Services Internship - Insurance",
-"company": "Hotchkiss Insurance",
-"location": "Carrollton, TX",
-"url": "https://www.linkedin.com/jobs/view/client-services-internship-insurance-at-hotchkiss-insurance-4474310976",
-"posted_at": "2026-11-13T16:07Z",
-"found_at": "2026-11-13T16:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4490726963",
-"source": "LinkedIn",
-"title": "Finance Summer Intern",
-"company": "Brown & Brown",
-"location": "Houston, TX",
-"url": "https://www.linkedin.com/jobs/view/finance-summer-intern-at-brown-brown-4490726963",
-"posted_at": "2026-11-13T15:53Z",
-"found_at": "2026-11-13T15:53Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4456450614",
-"source": "LinkedIn",
-"title": "Summer 2027 Internship Program",
-"company": "Bath & Body Works",
-"location": "Columbus, OH",
-"url": "https://www.linkedin.com/jobs/view/summer-2027-internship-program-at-bath-body-works-4456450614",
-"posted_at": "2026-11-13T15:53Z",
-"found_at": "2026-11-13T15:53Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4465328315",
-"source": "LinkedIn",
-"title": "Summer Associate Internship (Risk Analyst)",
-"company": "Navy Federal Credit Union",
-"location": "Vienna, VA",
-"url": "https://www.linkedin.com/jobs/view/summer-associate-internship-risk-analyst-at-navy-federal-credit-union-4465328315",
-"posted_at": "2026-11-13T15:53Z",
-"found_at": "2026-11-13T15:53Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4472611818",
-"source": "LinkedIn",
-"title": "Summer 2027 Digital Banking Intern (Remote)",
-"company": "SouthState Bank",
-"location": "Winter Haven, FL",
-"url": "https://www.linkedin.com/jobs/view/summer-2027-digital-banking-intern-remote-at-southstate-bank-4472611818",
-"posted_at": "2026-11-13T15:53Z",
-"found_at": "2026-11-13T15:53Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Full-time"
-},
-{
-"id": "4490724909",
-"source": "LinkedIn",
-"title": "Capabilities & Innovation Intern",
-"company": "Mechronix",
-"location": "Milwaukee, WI",
-"url": "https://www.linkedin.com/jobs/view/capabilities-innovation-intern-at-mechronix-4490724909",
-"posted_at": "2026-11-13T15:53Z",
-"found_at": "2026-11-13T15:53Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4462541974",
-"source": "LinkedIn",
-"title": "Underwriting Assistant Intern - Healthcare - Summer 2027",
-"company": "Core Specialty Insurance Holdings, Inc.",
-"location": "Atlanta, GA",
-"url": "https://www.linkedin.com/jobs/view/underwriting-assistant-intern-healthcare-summer-2027-at-core-specialty-insurance-holdings-inc-4462541974",
-"posted_at": "2026-11-13T15:53Z",
-"found_at": "2026-11-13T15:53Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
 },
 {
 "id": "6af711e1e3d8d612bf41fdb3",
