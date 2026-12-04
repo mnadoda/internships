@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-04T05:11Z",
-"count": 2502,
+"generated_at": "2026-12-04T06:11Z",
+"count": 2494,
 "jobs": [
 {
 "id": "4495779346",
@@ -5141,11 +5141,14 @@
 "posted_at": "2026-12-01T14:54Z",
 "found_at": "2026-12-01T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Volunteer"
 },
 {
 "id": "4464332472",
@@ -43386,152 +43389,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
-},
-{
-"id": "4486009751",
-"source": "LinkedIn",
-"title": "Design Verification Engineer Intern (Summer 2027)",
-"company": "GlobalFoundries",
-"location": "Richardson, TX",
-"url": "https://www.linkedin.com/jobs/view/design-verification-engineer-intern-summer-2027-at-globalfoundries-4486009751",
-"posted_at": "2026-11-13T05:26Z",
-"found_at": "2026-11-13T05:26Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4485245395",
-"source": "LinkedIn",
-"title": "Lean Challenge Intern Senatobia - Summer 2027",
-"company": "ABB",
-"location": "Senatobia, MS",
-"url": "https://www.linkedin.com/jobs/view/lean-challenge-intern-senatobia-summer-2027-at-abb-4485245395",
-"posted_at": "2026-11-13T05:26Z",
-"found_at": "2026-11-13T05:26Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4489069762",
-"source": "LinkedIn",
-"title": "Planning Intern",
-"company": "AECOM",
-"location": "Philadelphia, PA",
-"url": "https://www.linkedin.com/jobs/view/planning-intern-at-aecom-4489069762",
-"posted_at": "2026-11-13T05:26Z",
-"found_at": "2026-11-13T05:26Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Volunteer"
-},
-{
-"id": "4490572306",
-"source": "LinkedIn",
-"title": "Intern - Architectural Engineering / Landscaping",
-"company": "General Atomics",
-"location": "San Diego, CA",
-"url": "https://www.linkedin.com/jobs/view/intern-architectural-engineering-landscaping-at-general-atomics-4490572306",
-"posted_at": "2026-11-13T05:26Z",
-"found_at": "2026-11-13T05:26Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4489522781",
-"source": "LinkedIn",
-"title": "Intern I (Convention & Event Services [CCT] Dept., Unclassified Position) *Multiple Vacancies, Summer 2027 Term*",
-"company": "City of Dallas",
-"location": "Dallas, TX",
-"url": "https://www.linkedin.com/jobs/view/intern-i-convention-event-services-cct-dept-unclassified-position-multiple-vacancies-summer-2027-term-at-city-of-dallas-4489522781",
-"posted_at": "2026-11-13T05:26Z",
-"found_at": "2026-11-13T05:26Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4489531172",
-"source": "LinkedIn",
-"title": "Power Platform / Copilot Studio Intern – AI - Summer Intern",
-"company": "Entegris",
-"location": "Aurora, IL",
-"url": "https://www.linkedin.com/jobs/view/power-platform-copilot-studio-intern-%E2%80%93-ai-summer-intern-at-entegris-4489531172",
-"posted_at": "2026-11-13T05:26Z",
-"found_at": "2026-11-13T05:26Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4490571110",
-"source": "LinkedIn",
-"title": "IT and Technology Intern",
-"company": "SUZANNE AND WALTER SCOTT FOUNDATION",
-"location": "Omaha, NE",
-"url": "https://www.linkedin.com/jobs/view/it-and-technology-intern-at-suzanne-and-walter-scott-foundation-4490571110",
-"posted_at": "2026-11-13T05:26Z",
-"found_at": "2026-11-13T05:26Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Volunteer"
-},
-{
-"id": "4490582107",
-"source": "LinkedIn",
-"title": "Paid Summer Sales Internship - No Experience + Training",
-"company": "Lotus Sales",
-"location": "Cerritos, CA",
-"url": "https://www.linkedin.com/jobs/view/paid-summer-sales-internship-no-experience-%2B-training-at-lotus-sales-4490582107",
-"posted_at": "2026-11-13T05:26Z",
-"found_at": "2026-11-13T05:26Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Volunteer"
 },
 {
 "id": "6af69d398a9bd36b08993e6c",
