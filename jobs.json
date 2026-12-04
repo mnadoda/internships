@@ -1,7 +1,95 @@
 {
-"generated_at": "2026-12-04T01:12Z",
-"count": 2478,
+"generated_at": "2026-12-04T02:12Z",
+"count": 2483,
 "jobs": [
+{
+"id": "4498275526",
+"source": "LinkedIn",
+"title": "Summer Internship Program, Media Network, Summer 2027",
+"company": "Havas Media Network",
+"location": "Boston, MA",
+"url": "https://www.linkedin.com/jobs/view/summer-internship-program-media-network-summer-2027-at-havas-media-network-4498275526",
+"posted_at": "2026-12-04T01:07Z",
+"found_at": "2026-12-04T02:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4463139346",
+"source": "LinkedIn",
+"title": "Strategy & Operations Intern",
+"company": "Impact Advisors",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/strategy-operations-intern-at-impact-advisors-4463139346",
+"posted_at": "2026-12-04T01:07Z",
+"found_at": "2026-12-04T02:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4495747717",
+"source": "LinkedIn",
+"title": "Terrain Design Services Intern - Delaware Valley University",
+"company": "Terrain",
+"location": "Doylestown, PA",
+"url": "https://www.linkedin.com/jobs/view/terrain-design-services-intern-delaware-valley-university-at-terrain-4495747717",
+"posted_at": "2026-12-04T01:07Z",
+"found_at": "2026-12-04T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Temporary"
+},
+{
+"id": "4497358722",
+"source": "LinkedIn",
+"title": "Transformation & Consumer Insights Intern",
+"company": "Atlantic Health",
+"location": "Morristown, NJ",
+"url": "https://www.linkedin.com/jobs/view/transformation-consumer-insights-intern-at-atlantic-health-4497358722",
+"posted_at": "2026-12-04T01:07Z",
+"found_at": "2026-12-04T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Volunteer"
+},
+{
+"id": "4497363197",
+"source": "LinkedIn",
+"title": "Design Evaluation Engineer Intern - Summer 2027",
+"company": "Analog Devices",
+"location": "Wilmington, MA",
+"url": "https://www.linkedin.com/jobs/view/design-evaluation-engineer-intern-summer-2027-at-analog-devices-4497363197",
+"posted_at": "2026-12-04T01:07Z",
+"found_at": "2026-12-04T02:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
 {
 "id": "4497377177",
 "source": "LinkedIn",
@@ -4794,8 +4882,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "4472600224",
@@ -4807,11 +4895,13 @@
 "posted_at": "2026-12-01T14:07Z",
 "found_at": "2026-12-01T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4487977167",
