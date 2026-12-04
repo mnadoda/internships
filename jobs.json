@@ -1,7 +1,80 @@
 {
-"generated_at": "2026-12-04T12:12Z",
-"count": 2527,
+"generated_at": "2026-12-04T13:13Z",
+"count": 2531,
 "jobs": [
+{
+"id": "4498541446",
+"source": "LinkedIn",
+"title": "Technical Account Manager Co-op",
+"company": "Proofpoint",
+"location": "Pittsburgh, PA",
+"url": "https://www.linkedin.com/jobs/view/technical-account-manager-co-op-at-proofpoint-4498541446",
+"posted_at": "2026-12-04T13:05Z",
+"found_at": "2026-12-04T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4463881873",
+"source": "LinkedIn",
+"title": "Systems Engineer Co-op - Summer 2027",
+"company": "RoviSys Building Technologies",
+"location": "Charlotte, NC",
+"url": "https://www.linkedin.com/jobs/view/systems-engineer-co-op-summer-2027-at-rovisys-building-technologies-4463881873",
+"posted_at": "2026-12-04T12:46Z",
+"found_at": "2026-12-04T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4498524718",
+"source": "LinkedIn",
+"title": "Electrical Engineering Internship - 2027",
+"company": "Mott MacDonald",
+"location": "The Woodlands, TX",
+"url": "https://www.linkedin.com/jobs/view/electrical-engineering-internship-2027-at-mott-macdonald-4498524718",
+"posted_at": "2026-12-04T12:31Z",
+"found_at": "2026-12-04T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4464625598",
+"source": "LinkedIn",
+"title": "Associate Engineering Intern - ECAD (Graduate Level/MBA) (Summer 2027)",
+"company": "Vertiv",
+"location": "Westerville, OH",
+"url": "https://www.linkedin.com/jobs/view/associate-engineering-intern-ecad-graduate-level-mba-summer-2027-at-vertiv-4464625598",
+"posted_at": "2026-12-04T12:24Z",
+"found_at": "2026-12-04T13:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "6b12aacb085aa0770a934fc0",
 "source": "Jobright",
@@ -5158,11 +5231,13 @@
 "posted_at": "2026-12-02T01:07Z",
 "found_at": "2026-12-02T02:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4497267000",
@@ -5174,11 +5249,13 @@
 "posted_at": "2026-12-02T01:07Z",
 "found_at": "2026-12-02T02:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "6b0f6b921878ab7c82035a86",
