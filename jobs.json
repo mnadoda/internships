@@ -1,7 +1,71 @@
 {
-"generated_at": "2026-12-04T13:13Z",
-"count": 2531,
+"generated_at": "2026-12-04T14:12Z",
+"count": 2535,
 "jobs": [
+{
+"id": "4472329156",
+"source": "LinkedIn",
+"title": "Electrical Engineering Intern - Summer 2027",
+"company": "Farnsworth Group, Inc.",
+"location": "Colorado Springs, CO",
+"url": "https://www.linkedin.com/jobs/view/electrical-engineering-intern-summer-2027-at-farnsworth-group-inc-4472329156",
+"posted_at": "2026-12-04T14:05Z",
+"found_at": "2026-12-04T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4490531014",
+"source": "LinkedIn",
+"title": "Engineering Co-op - Summer 2027",
+"company": "RoviSys",
+"location": "Charlotte, NC",
+"url": "https://www.linkedin.com/jobs/view/engineering-co-op-summer-2027-at-rovisys-4490531014",
+"posted_at": "2026-12-04T13:17Z",
+"found_at": "2026-12-04T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4482124852",
+"source": "LinkedIn",
+"title": "Network Engineering Intern",
+"company": "DP World",
+"location": "Charlotte, NC",
+"url": "https://www.linkedin.com/jobs/view/network-engineering-intern-at-dp-world-4482124852",
+"posted_at": "2026-12-04T13:07Z",
+"found_at": "2026-12-04T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4489282309",
+"source": "LinkedIn",
+"title": "Clean Energy Engineering Intern (Summer 2027)",
+"company": "KCI",
+"location": "Clearwater, FL",
+"url": "https://www.linkedin.com/jobs/view/clean-energy-engineering-intern-summer-2027-at-kci-4489282309",
+"posted_at": "2026-12-04T13:07Z",
+"found_at": "2026-12-04T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4498541446",
 "source": "LinkedIn",
@@ -4909,9 +4973,9 @@
 "Bachelor's"
 ],
 "degree": "Bachelor's",
-"work_auth": "Not specified",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4497291625",
