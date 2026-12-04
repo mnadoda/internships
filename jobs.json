@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T02:12Z",
+"generated_at": "2026-12-04T03:11Z",
 "count": 2483,
 "jobs": [
 {
@@ -4796,11 +4796,13 @@
 "posted_at": "2026-12-01T15:02Z",
 "found_at": "2026-12-01T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4464326546",
