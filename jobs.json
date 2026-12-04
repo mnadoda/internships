@@ -1,7 +1,185 @@
 {
-"generated_at": "2026-12-03T23:11Z",
-"count": 2464,
+"generated_at": "2026-12-04T00:11Z",
+"count": 2475,
 "jobs": [
+{
+"id": "4495756065",
+"source": "LinkedIn",
+"title": "Market Access Intern",
+"company": "Tactile Medical",
+"location": "Minneapolis, MN",
+"url": "https://www.linkedin.com/jobs/view/market-access-intern-at-tactile-medical-4495756065",
+"posted_at": "2026-12-04T00:02Z",
+"found_at": "2026-12-04T00:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "6b120201cb4e76ecee63d67f",
+"source": "Jobright",
+"title": "Technology and AI Strategy Intern- San Jose",
+"company": "Sage",
+"location": "San Jose, CA",
+"url": "https://sagehr.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN44717&source=jobright",
+"posted_at": "2026-12-03T23:57Z",
+"found_at": "2026-12-04T00:07Z",
+"score": 82,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
+},
+{
+"id": "6b1201ff59467c9f3c098cc0",
+"source": "Jobright",
+"title": "Technology and AI Strategy Intern- Atlanta",
+"company": "Sage",
+"location": "Atlanta, GA",
+"url": "https://sagehr.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN44720&source=jobright",
+"posted_at": "2026-12-03T23:57Z",
+"found_at": "2026-12-04T00:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
+},
+{
+"id": "6b120197085aa0770a931b15",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Boston, MA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-03T23:56Z",
+"found_at": "2026-12-04T00:07Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b1201b4d9699dd7c0d913c7",
+"source": "Jobright",
+"title": "Associate Intern",
+"company": "McKinsey & Company",
+"location": "Denver, CO",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/14918",
+"posted_at": "2026-12-03T23:56Z",
+"found_at": "2026-12-04T00:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4497343924",
+"source": "LinkedIn",
+"title": "GE Vernova SCS Functional Advisory AVR Analyst Intern",
+"company": "GE Vernova",
+"location": "Atlanta, GA",
+"url": "https://www.linkedin.com/jobs/view/ge-vernova-scs-functional-advisory-avr-analyst-intern-at-ge-vernova-4497343924",
+"posted_at": "2026-12-03T23:51Z",
+"found_at": "2026-12-04T00:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498259869",
+"source": "LinkedIn",
+"title": "Summer 2027 Data Science Internship",
+"company": "T-Mobile",
+"location": "Overland Park, KS",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-data-science-internship-at-t-mobile-4498259869",
+"posted_at": "2026-12-03T23:31Z",
+"found_at": "2026-12-04T00:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498277083",
+"source": "LinkedIn",
+"title": "Summer 2027 Data Science Internship",
+"company": "T-Mobile",
+"location": "Frisco, TX",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-data-science-internship-at-t-mobile-4498277083",
+"posted_at": "2026-12-03T23:28Z",
+"found_at": "2026-12-04T00:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498265668",
+"source": "LinkedIn",
+"title": "Health Plan Operations Intern (Undergraduate - Summer)",
+"company": "Centene Corporation",
+"location": "Mississippi, United States",
+"url": "https://www.linkedin.com/jobs/view/health-plan-operations-intern-undergraduate-summer-at-centene-corporation-4498265668",
+"posted_at": "2026-12-03T23:25Z",
+"found_at": "2026-12-04T00:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498268514",
+"source": "LinkedIn",
+"title": "Enterprise Risk Management & Corporate Sustainability Intern (Graduate - Summer)",
+"company": "Centene Corporation",
+"location": "Missouri, United States",
+"url": "https://www.linkedin.com/jobs/view/enterprise-risk-management-corporate-sustainability-intern-graduate-summer-at-centene-corporation-4498268514",
+"posted_at": "2026-12-03T23:23Z",
+"found_at": "2026-12-04T00:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498259713",
+"source": "LinkedIn",
+"title": "Student Intern- Healthcare Strategy & Clinical Program Development",
+"company": "Blue Cross Blue Shield of Massachusetts",
+"location": "Hingham, MA",
+"url": "https://www.linkedin.com/jobs/view/student-intern-healthcare-strategy-clinical-program-development-at-blue-cross-blue-shield-of-massachusetts-4498259713",
+"posted_at": "2026-12-03T23:13Z",
+"found_at": "2026-12-04T00:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4496281761",
 "source": "LinkedIn",
@@ -4677,11 +4855,14 @@
 "posted_at": "2026-12-01T13:02Z",
 "found_at": "2026-12-01T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4487180316",
@@ -4696,8 +4877,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4487489081",
@@ -4728,11 +4909,14 @@
 "posted_at": "2026-12-01T12:42Z",
 "found_at": "2026-12-01T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4496620090",
@@ -4762,11 +4946,13 @@
 "posted_at": "2026-12-01T12:39Z",
 "found_at": "2026-12-01T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4496734057",
@@ -4778,11 +4964,13 @@
 "posted_at": "2026-12-01T12:07Z",
 "found_at": "2026-12-01T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Temporary"
 },
 {
 "id": "4487697592",
