@@ -1,7 +1,89 @@
 {
-"generated_at": "2026-12-04T11:12Z",
-"count": 2522,
+"generated_at": "2026-12-04T12:12Z",
+"count": 2527,
 "jobs": [
+{
+"id": "6b12aacb085aa0770a934fc0",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Cleveland, OH",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-04T11:58Z",
+"found_at": "2026-12-04T12:07Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b12aab016fb26a9adf31ff6",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-04T11:57Z",
+"found_at": "2026-12-04T12:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4463881874",
+"source": "LinkedIn",
+"title": "Systems Engineer Co-op - Summer 2027",
+"company": "RoviSys Building Technologies",
+"location": "Tempe, AZ",
+"url": "https://www.linkedin.com/jobs/view/systems-engineer-co-op-summer-2027-at-rovisys-building-technologies-4463881874",
+"posted_at": "2026-12-04T11:41Z",
+"found_at": "2026-12-04T12:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4482452125",
+"source": "LinkedIn",
+"title": "2027 TFC Summer Internship - Creative Services",
+"company": "Sparks",
+"location": "Philadelphia, PA",
+"url": "https://www.linkedin.com/jobs/view/2027-tfc-summer-internship-creative-services-at-sparks-4482452125",
+"posted_at": "2026-12-04T11:11Z",
+"found_at": "2026-12-04T12:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4464821518",
+"source": "LinkedIn",
+"title": "Traffic Internship - Summer 2027",
+"company": "DOWL",
+"location": "Helena, MT",
+"url": "https://www.linkedin.com/jobs/view/traffic-internship-summer-2027-at-dowl-4464821518",
+"posted_at": "2026-12-04T11:10Z",
+"found_at": "2026-12-04T12:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4490552169",
 "source": "LinkedIn",
@@ -5044,9 +5126,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4497263094",
@@ -5058,11 +5140,13 @@
 "posted_at": "2026-12-02T01:07Z",
 "found_at": "2026-12-02T02:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4497251802",
@@ -5451,11 +5535,13 @@
 "posted_at": "2026-12-01T16:00Z",
 "found_at": "2026-12-01T16:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "6b0eec22ee8438c63c0169ce",
@@ -5502,11 +5588,13 @@
 "posted_at": "2026-12-01T15:29Z",
 "found_at": "2026-12-01T16:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Hybrid",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4487179432",
@@ -5521,8 +5609,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4494857971",
