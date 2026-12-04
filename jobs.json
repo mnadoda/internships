@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T21:13Z",
+"generated_at": "2026-12-04T22:10Z",
 "count": 2521,
 "jobs": [
 {
@@ -5200,11 +5200,14 @@
 "posted_at": "2026-12-02T09:05Z",
 "found_at": "2026-12-02T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4398621951",
@@ -5216,11 +5219,14 @@
 "posted_at": "2026-12-02T09:03Z",
 "found_at": "2026-12-02T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4472775065",
@@ -5302,11 +5308,13 @@
 "posted_at": "2026-12-02T08:41Z",
 "found_at": "2026-12-02T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4476846764",
