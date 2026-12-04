@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-04T19:11Z",
-"count": 2519,
+"generated_at": "2026-12-04T20:11Z",
+"count": 2521,
 "jobs": [
+{
+"id": "6b131cc68871bada0e27f8c1",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-04T20:04Z",
+"found_at": "2026-12-04T20:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b131b4c8871bada0e27f6e5",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Cleveland, OH",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-04T19:58Z",
+"found_at": "2026-12-04T20:07Z",
+"score": 89,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "4473998968",
 "source": "LinkedIn",
@@ -5059,11 +5091,14 @@
 "posted_at": "2026-12-02T09:01Z",
 "found_at": "2026-12-02T09:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "6b0fdb610e58d1ef57a3e5cb",
