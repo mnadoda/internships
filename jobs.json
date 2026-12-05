@@ -1,7 +1,103 @@
 {
-"generated_at": "2026-12-05T04:11Z",
-"count": 2528,
+"generated_at": "2026-12-05T05:11Z",
+"count": 2535,
 "jobs": [
+{
+"id": "4498870476",
+"source": "LinkedIn",
+"title": "Entry-Level Summer Sales Internship - Make Up to $20k - No Experience",
+"company": "Lotus Sales",
+"location": "Meridian, ID",
+"url": "https://www.linkedin.com/jobs/view/entry-level-summer-sales-internship-make-up-to-%2420k-no-experience-at-lotus-sales-4498870476",
+"posted_at": "2026-12-05T04:47Z",
+"found_at": "2026-12-05T05:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Volunteer"
+},
+{
+"id": "4498867550",
+"source": "LinkedIn",
+"title": "Entry-Level Summer Sales Internship - Make Up to $20k - No Experience",
+"company": "Lotus Sales",
+"location": "Boise, ID",
+"url": "https://www.linkedin.com/jobs/view/entry-level-summer-sales-internship-make-up-to-%2420k-no-experience-at-lotus-sales-4498867550",
+"posted_at": "2026-12-05T04:47Z",
+"found_at": "2026-12-05T05:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498856567",
+"source": "LinkedIn",
+"title": "Corporate Purchasing - Summer Internship 2027",
+"company": "PACCAR",
+"location": "Bellevue, WA",
+"url": "https://www.linkedin.com/jobs/view/corporate-purchasing-summer-internship-2027-at-paccar-4498856567",
+"posted_at": "2026-12-05T04:30Z",
+"found_at": "2026-12-05T05:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497713312",
+"source": "LinkedIn",
+"title": "Summer Intern – Children’s Design, Sourcebooks Kids",
+"company": "Sourcebooks",
+"location": "Naperville, IL",
+"url": "https://www.linkedin.com/jobs/view/summer-intern-%E2%80%93-children%E2%80%99s-design-sourcebooks-kids-at-sourcebooks-4497713312",
+"posted_at": "2026-12-05T04:24Z",
+"found_at": "2026-12-05T05:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497703842",
+"source": "LinkedIn",
+"title": "Summer Intern - Retail Marketing & Creative Services",
+"company": "Sourcebooks",
+"location": "Naperville, IL",
+"url": "https://www.linkedin.com/jobs/view/summer-intern-retail-marketing-creative-services-at-sourcebooks-4497703842",
+"posted_at": "2026-12-05T04:24Z",
+"found_at": "2026-12-05T05:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4476238655",
+"source": "LinkedIn",
+"title": "UPS Digital Summer 2027 Internship - Alpharetta, GA",
+"company": "UPS",
+"location": "Alpharetta, GA",
+"url": "https://www.linkedin.com/jobs/view/ups-digital-summer-2027-internship-alpharetta-ga-at-ups-4476238655",
+"posted_at": "2026-12-05T04:23Z",
+"found_at": "2026-12-05T05:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4498858455",
 "source": "LinkedIn",
@@ -2255,6 +2351,22 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
+},
+{
+"id": "6b1361c88871bada0e2824db",
+"source": "Jobright",
+"title": "Intern, Advisory",
+"company": "Corcentric",
+"location": "United States",
+"url": "https://apply.workable.com/corcentric/j/413CE225F9/",
+"posted_at": "2026-12-04T00:00Z",
+"found_at": "2026-12-05T05:07Z",
+"score": 83,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "6b120201cb4e76ecee63d67f",
@@ -5445,11 +5557,13 @@
 "posted_at": "2026-12-02T13:22Z",
 "found_at": "2026-12-02T14:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "6b101b1c4594df9bdec1a37b",
@@ -5477,11 +5591,14 @@
 "posted_at": "2026-12-02T13:09Z",
 "found_at": "2026-12-02T14:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"PhD"
+],
+"degree": "Bachelor's or PhD",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4480253691",
@@ -5683,11 +5800,14 @@
 "posted_at": "2026-12-02T11:25Z",
 "found_at": "2026-12-02T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4497626554",
@@ -5773,11 +5893,13 @@
 "posted_at": "2026-12-02T11:07Z",
 "found_at": "2026-12-02T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "6b0ff7a50e58d1ef57a3e9cb",
