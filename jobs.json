@@ -1,7 +1,77 @@
 {
-"generated_at": "2026-12-05T12:11Z",
-"count": 2529,
+"generated_at": "2026-12-05T13:13Z",
+"count": 2530,
 "jobs": [
+{
+"id": "4465326345",
+"source": "LinkedIn",
+"title": "Summer 2027 Internship - RVi",
+"company": "Atwell, LLC",
+"location": "Scottsdale, AZ",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-internship-rvi-at-atwell-llc-4465326345",
+"posted_at": "2026-12-05T12:39Z",
+"found_at": "2026-12-05T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4489287255",
+"source": "LinkedIn",
+"title": "Clean Energy Engineering Intern (Summer 2027)",
+"company": "KCI",
+"location": "Maitland, FL",
+"url": "https://www.linkedin.com/jobs/view/clean-energy-engineering-intern-summer-2027-at-kci-4489287255",
+"posted_at": "2026-12-05T12:16Z",
+"found_at": "2026-12-05T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4489814084",
+"source": "LinkedIn",
+"title": "GE Vernova- Grid Engineering Internship - Summer 2027",
+"company": "GE Vernova",
+"location": "Bellevue, WA",
+"url": "https://www.linkedin.com/jobs/view/ge-vernova-grid-engineering-internship-summer-2027-at-ge-vernova-4489814084",
+"posted_at": "2026-12-05T12:08Z",
+"found_at": "2026-12-05T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4464809552",
+"source": "LinkedIn",
+"title": "Water and Wastewater Internship - Summer 2027",
+"company": "DOWL",
+"location": "Reno, NV",
+"url": "https://www.linkedin.com/jobs/view/water-and-wastewater-internship-summer-2027-at-dowl-4464809552",
+"posted_at": "2026-12-05T12:07Z",
+"found_at": "2026-12-05T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
 {
 "id": "6b13fc3f94d171c12f0e39ee",
 "source": "Jobright",
@@ -5920,11 +5990,13 @@
 "posted_at": "2026-12-02T16:00Z",
 "found_at": "2026-12-02T16:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4464664473",
@@ -5952,11 +6024,13 @@
 "posted_at": "2026-12-02T15:23Z",
 "found_at": "2026-12-02T16:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4488649231",
@@ -6005,11 +6079,14 @@
 "posted_at": "2026-12-02T14:57Z",
 "found_at": "2026-12-02T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4471972018",
@@ -43564,61 +43641,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Internship"
-},
-{
-"id": "4481156948",
-"source": "LinkedIn",
-"title": "Networks NPI Intern",
-"company": "Ericsson",
-"location": "Bellevue, WA",
-"url": "https://www.linkedin.com/jobs/view/networks-npi-intern-at-ericsson-4481156948",
-"posted_at": "2026-11-14T13:07Z",
-"found_at": "2026-11-14T13:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4491069669",
-"source": "LinkedIn",
-"title": "Intern, Marine and Port Operation Waste & Sustainability Analytics",
-"company": "Holland America Line",
-"location": "Seattle, WA",
-"url": "https://www.linkedin.com/jobs/view/intern-marine-and-port-operation-waste-sustainability-analytics-at-holland-america-line-4491069669",
-"posted_at": "2026-11-14T13:07Z",
-"found_at": "2026-11-14T13:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4491083054",
-"source": "LinkedIn",
-"title": "Intern, Commercial Marketing",
-"company": "Princess Cruises",
-"location": "Miami, FL",
-"url": "https://www.linkedin.com/jobs/view/intern-commercial-marketing-at-princess-cruises-4491083054",
-"posted_at": "2026-11-14T13:07Z",
-"found_at": "2026-11-14T13:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
 },
 {
 "id": "6ac40b9e4ac55253f5d708e6",
