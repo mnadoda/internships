@@ -1,7 +1,73 @@
 {
-"generated_at": "2026-12-05T18:10Z",
-"count": 2514,
+"generated_at": "2026-12-05T19:11Z",
+"count": 2513,
 "jobs": [
+{
+"id": "4485291727",
+"source": "LinkedIn",
+"title": "Healthcare Quality Analytics Internship (Massachusetts)  – Summer 2027 (Undergraduate)",
+"company": "Molina Healthcare",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/healthcare-quality-analytics-internship-massachusetts-%E2%80%93-summer-2027-undergraduate-at-molina-healthcare-4485291727",
+"posted_at": "2026-12-05T18:24Z",
+"found_at": "2026-12-05T19:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497756407",
+"source": "LinkedIn",
+"title": "Summer Internships in Newark, DE",
+"company": "AstraZeneca",
+"location": "Newark, DE",
+"url": "https://www.linkedin.com/jobs/view/summer-internships-in-newark-de-at-astrazeneca-4497756407",
+"posted_at": "2026-12-05T18:07Z",
+"found_at": "2026-12-05T19:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498899928",
+"source": "LinkedIn",
+"title": "Account Executive Intern",
+"company": "C.H. Robinson",
+"location": "Scottsdale, AZ",
+"url": "https://www.linkedin.com/jobs/view/account-executive-intern-at-c-h-robinson-4498899928",
+"posted_at": "2026-12-05T18:07Z",
+"found_at": "2026-12-05T19:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4463945332",
+"source": "LinkedIn",
+"title": "Environmental Engineering Intern",
+"company": "Koch",
+"location": "Duncombe, IA",
+"url": "https://www.linkedin.com/jobs/view/environmental-engineering-intern-at-koch-4463945332",
+"posted_at": "2026-12-05T18:07Z",
+"found_at": "2026-12-05T19:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4497764006",
 "source": "LinkedIn",
@@ -5503,9 +5569,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4495420951",
@@ -5746,11 +5812,13 @@
 "posted_at": "2026-12-02T20:07Z",
 "found_at": "2026-12-02T21:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4497811934",
@@ -5762,11 +5830,13 @@
 "posted_at": "2026-12-02T20:07Z",
 "found_at": "2026-12-02T21:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4495409938",
@@ -43134,94 +43204,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Volunteer"
-},
-{
-"id": "4466420600",
-"source": "LinkedIn",
-"title": "Operations Leadership Development Program Internship - Miami, FL",
-"company": "Restaurant Brands International",
-"location": "Miami, FL",
-"url": "https://www.linkedin.com/jobs/view/operations-leadership-development-program-internship-miami-fl-at-restaurant-brands-international-4466420600",
-"posted_at": "2026-11-14T19:07Z",
-"found_at": "2026-11-14T19:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4465309400",
-"source": "LinkedIn",
-"title": "Summer Associate Internship (Technical Risk Analyst)",
-"company": "Navy Federal Credit Union",
-"location": "Pensacola, FL",
-"url": "https://www.linkedin.com/jobs/view/summer-associate-internship-technical-risk-analyst-at-navy-federal-credit-union-4465309400",
-"posted_at": "2026-11-14T19:07Z",
-"found_at": "2026-11-14T19:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4483314287",
-"source": "LinkedIn",
-"title": "AUKUS Program Intern (Technical) - Summer 2027",
-"company": "Systems Planning & Analysis",
-"location": "Alexandria, VA",
-"url": "https://www.linkedin.com/jobs/view/aukus-program-intern-technical-summer-2027-at-systems-planning-analysis-4483314287",
-"posted_at": "2026-11-14T19:07Z",
-"found_at": "2026-11-14T19:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4491097210",
-"source": "LinkedIn",
-"title": "Consumer Insights Intern",
-"company": "Little Caesars Pizza",
-"location": "Detroit, MI",
-"url": "https://www.linkedin.com/jobs/view/consumer-insights-intern-at-little-caesars-pizza-4491097210",
-"posted_at": "2026-11-14T19:07Z",
-"found_at": "2026-11-14T19:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Part-time"
-},
-{
-"id": "4491091490",
-"source": "LinkedIn",
-"title": "Graphic Design Intern",
-"company": "Little Caesars Pizza",
-"location": "Detroit, MI",
-"url": "https://www.linkedin.com/jobs/view/graphic-design-intern-at-little-caesars-pizza-4491091490",
-"posted_at": "2026-11-14T19:07Z",
-"found_at": "2026-11-14T19:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Part-time"
 },
 {
 "id": "6aa163283272060a8e3ef875",
