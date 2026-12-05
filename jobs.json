@@ -1,7 +1,105 @@
 {
-"generated_at": "2026-12-05T08:12Z",
-"count": 2535,
+"generated_at": "2026-12-05T09:11Z",
+"count": 2532,
 "jobs": [
+{
+"id": "4481000451",
+"source": "LinkedIn",
+"title": "Marketing Analyst Intern (M/F/D)*",
+"company": "TGW North America",
+"location": "Grand Rapids, MI",
+"url": "https://www.linkedin.com/jobs/view/marketing-analyst-intern-m-f-d-at-tgw-north-america-4481000451",
+"posted_at": "2026-12-05T09:07Z",
+"found_at": "2026-12-05T09:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4489551907",
+"source": "LinkedIn",
+"title": "Customer Experience Intern - Summer 2027",
+"company": "Veeam Software",
+"location": "Georgia, United States",
+"url": "https://www.linkedin.com/jobs/view/customer-experience-intern-summer-2027-at-veeam-software-4489551907",
+"posted_at": "2026-12-05T09:02Z",
+"found_at": "2026-12-05T09:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4489846078",
+"source": "LinkedIn",
+"title": "Intern, Design (Summer 2027)",
+"company": "Southern Poverty Law Center",
+"location": "Atlanta, GA",
+"url": "https://www.linkedin.com/jobs/view/intern-design-summer-2027-at-southern-poverty-law-center-4489846078",
+"posted_at": "2026-12-05T09:01Z",
+"found_at": "2026-12-05T09:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Full-time"
+},
+{
+"id": "4465044490",
+"source": "LinkedIn",
+"title": "AI Engineer Intern",
+"company": "CNH",
+"location": "Tempe, AZ",
+"url": "https://www.linkedin.com/jobs/view/ai-engineer-intern-at-cnh-4465044490",
+"posted_at": "2026-12-05T09:01Z",
+"found_at": "2026-12-05T09:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4489322065",
+"source": "LinkedIn",
+"title": "Mixed Signal EMIR Intern",
+"company": "Rambus",
+"location": "Morrisville, NC",
+"url": "https://www.linkedin.com/jobs/view/mixed-signal-emir-intern-at-rambus-4489322065",
+"posted_at": "2026-12-05T09:01Z",
+"found_at": "2026-12-05T09:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497715949",
+"source": "LinkedIn",
+"title": "Geospatial Data Intern",
+"company": "Zentriq Technologies Inc.",
+"location": "California, United States",
+"url": "https://www.linkedin.com/jobs/view/geospatial-data-intern-at-zentriq-technologies-inc-4497715949",
+"posted_at": "2026-12-05T08:25Z",
+"found_at": "2026-12-05T09:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4497718897",
 "source": "LinkedIn",
@@ -5670,11 +5768,14 @@
 "posted_at": "2026-12-02T14:59Z",
 "found_at": "2026-12-02T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4488632084",
@@ -5702,11 +5803,13 @@
 "posted_at": "2026-12-02T14:43Z",
 "found_at": "2026-12-02T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4487834685",
@@ -43611,161 +43714,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
-},
-{
-"id": "4489311995",
-"source": "LinkedIn",
-"title": "General Engineering Intern - Summer",
-"company": "Carrier",
-"location": "Palm Beach Gardens, FL",
-"url": "https://www.linkedin.com/jobs/view/general-engineering-intern-summer-at-carrier-4489311995",
-"posted_at": "2026-11-14T09:07Z",
-"found_at": "2026-11-14T09:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4489313749",
-"source": "LinkedIn",
-"title": "Customer Support Intern: Summer 2027",
-"company": "Viaflex",
-"location": "Sioux Falls, SD",
-"url": "https://www.linkedin.com/jobs/view/customer-support-intern-summer-2027-at-viaflex-4489313749",
-"posted_at": "2026-11-14T09:07Z",
-"found_at": "2026-11-14T09:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Volunteer"
-},
-{
-"id": "4475065500",
-"source": "LinkedIn",
-"title": "Quality Engineer Intern",
-"company": "CNH",
-"location": "Sioux Falls, SD",
-"url": "https://www.linkedin.com/jobs/view/quality-engineer-intern-at-cnh-4475065500",
-"posted_at": "2026-11-14T09:07Z",
-"found_at": "2026-11-14T09:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4472562403",
-"source": "LinkedIn",
-"title": "Undergraduate Summer Internships in Frederick, MD",
-"company": "AstraZeneca",
-"location": "Frederick, MD",
-"url": "https://www.linkedin.com/jobs/view/undergraduate-summer-internships-in-frederick-md-at-astrazeneca-4472562403",
-"posted_at": "2026-11-14T09:07Z",
-"found_at": "2026-11-14T09:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4474328424",
-"source": "LinkedIn",
-"title": "University - 2027 Summer Games Systems Engineer Intern - Colorado Springs, CO",
-"company": "Booz Allen Hamilton",
-"location": "Colorado Springs, CO",
-"url": "https://www.linkedin.com/jobs/view/university-2027-summer-games-systems-engineer-intern-colorado-springs-co-at-booz-allen-hamilton-4474328424",
-"posted_at": "2026-11-14T09:07Z",
-"found_at": "2026-11-14T09:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Internship"
-},
-{
-"id": "4474328396",
-"source": "LinkedIn",
-"title": "University - 2027 Summer Games, Data Scientist Intern - Honolulu, HI",
-"company": "Booz Allen Hamilton",
-"location": "Honolulu, HI",
-"url": "https://www.linkedin.com/jobs/view/university-2027-summer-games-data-scientist-intern-honolulu-hi-at-booz-allen-hamilton-4474328396",
-"posted_at": "2026-11-14T09:07Z",
-"found_at": "2026-11-14T09:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Internship"
-},
-{
-"id": "4475059659",
-"source": "LinkedIn",
-"title": "Software Engineer Intern",
-"company": "CNH",
-"location": "Sioux Falls, SD",
-"url": "https://www.linkedin.com/jobs/view/software-engineer-intern-at-cnh-4475059659",
-"posted_at": "2026-11-14T09:07Z",
-"found_at": "2026-11-14T09:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4489854899",
-"source": "LinkedIn",
-"title": "Creative Intern – Art Director",
-"company": "Chernoff Newman",
-"location": "Charlotte, NC",
-"url": "https://www.linkedin.com/jobs/view/creative-intern-%E2%80%93-art-director-at-chernoff-newman-4489854899",
-"posted_at": "2026-11-14T09:07Z",
-"found_at": "2026-11-14T09:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4489307965",
-"source": "LinkedIn",
-"title": "Project Management & Innovation Internship",
-"company": "Culver Franchising System, LLC",
-"location": "Prairie du Sac, WI",
-"url": "https://www.linkedin.com/jobs/view/project-management-innovation-internship-at-culver-franchising-system-llc-4489307965",
-"posted_at": "2026-11-14T09:07Z",
-"found_at": "2026-11-14T09:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Volunteer"
 },
 {
 "id": "6af7957d8242286400646f92",
