@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-05T17:12Z",
-"count": 2517,
+"generated_at": "2026-12-05T18:10Z",
+"count": 2514,
 "jobs": [
 {
 "id": "4497764006",
@@ -43254,63 +43254,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
-},
-{
-"id": "4465305912",
-"source": "LinkedIn",
-"title": "Summer Associate Internship (Technical Risk Analyst - Security Regulatory Compliance)",
-"company": "Navy Federal Credit Union",
-"location": "Pensacola, FL",
-"url": "https://www.linkedin.com/jobs/view/summer-associate-internship-technical-risk-analyst-security-regulatory-compliance-at-navy-federal-credit-union-4465305912",
-"posted_at": "2026-11-14T18:07Z",
-"found_at": "2026-11-14T18:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4464108386",
-"source": "LinkedIn",
-"title": "Electrical Engineering Intern (Summer 2027)",
-"company": "Salas O'Brien",
-"location": "Eau Claire, WI",
-"url": "https://www.linkedin.com/jobs/view/electrical-engineering-intern-summer-2027-at-salas-o-brien-4464108386",
-"posted_at": "2026-11-14T18:07Z",
-"found_at": "2026-11-14T18:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4464260681",
-"source": "LinkedIn",
-"title": "Commercial Excellence, Training and Enablement Summer Intern",
-"company": "Regal Rexnord",
-"location": "Milwaukee, WI",
-"url": "https://www.linkedin.com/jobs/view/commercial-excellence-training-and-enablement-summer-intern-at-regal-rexnord-4464260681",
-"posted_at": "2026-11-14T18:07Z",
-"found_at": "2026-11-14T18:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Hybrid",
-"employment": "Full-time"
 },
 {
 "id": "6aa1632eef23570cae2439e0",
