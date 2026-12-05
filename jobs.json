@@ -1,7 +1,129 @@
 {
-"generated_at": "2026-12-05T07:11Z",
-"count": 2528,
+"generated_at": "2026-12-05T08:12Z",
+"count": 2535,
 "jobs": [
+{
+"id": "4497718897",
+"source": "LinkedIn",
+"title": "Technical Sales Intern - Tampa",
+"company": "Captiveaire - Region 114 Western PA",
+"location": "Tampa, FL",
+"url": "https://www.linkedin.com/jobs/view/technical-sales-intern-tampa-at-captiveaire-region-114-western-pa-4497718897",
+"posted_at": "2026-12-05T07:49Z",
+"found_at": "2026-12-05T08:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498887381",
+"source": "LinkedIn",
+"title": "Marketing Research Analyst Intern (Summer 2027)",
+"company": "Avery Weigh-Tronix",
+"location": "Glenview, IL",
+"url": "https://www.linkedin.com/jobs/view/marketing-research-analyst-intern-summer-2027-at-avery-weigh-tronix-4498887381",
+"posted_at": "2026-12-05T07:41Z",
+"found_at": "2026-12-05T08:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4498894062",
+"source": "LinkedIn",
+"title": "IT Intern - End User Computing",
+"company": "CITGO",
+"location": "Houston, TX",
+"url": "https://www.linkedin.com/jobs/view/it-intern-end-user-computing-at-citgo-4498894062",
+"posted_at": "2026-12-05T07:07Z",
+"found_at": "2026-12-05T08:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Full-time"
+},
+{
+"id": "4497729384",
+"source": "LinkedIn",
+"title": "Media and Entertainment Product Marketing Intern – Summer 2027",
+"company": "NVIDIA",
+"location": "Santa Clara, CA",
+"url": "https://www.linkedin.com/jobs/view/media-and-entertainment-product-marketing-intern-%E2%80%93-summer-2027-at-nvidia-4497729384",
+"posted_at": "2026-12-05T07:07Z",
+"found_at": "2026-12-05T08:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4498870962",
+"source": "LinkedIn",
+"title": "Civil Engineering Intern",
+"company": "Delve Underground",
+"location": "Los Angeles, CA",
+"url": "https://www.linkedin.com/jobs/view/civil-engineering-intern-at-delve-underground-4498870962",
+"posted_at": "2026-12-05T07:07Z",
+"found_at": "2026-12-05T08:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4498875451",
+"source": "LinkedIn",
+"title": "Intern, Performance Reporting",
+"company": "ENGIE North America Inc.",
+"location": "Houston, TX",
+"url": "https://www.linkedin.com/jobs/view/intern-performance-reporting-at-engie-north-america-inc-4498875451",
+"posted_at": "2026-12-05T07:07Z",
+"found_at": "2026-12-05T08:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497734018",
+"source": "LinkedIn",
+"title": "Financial Planning & Analysis (FP&A) Intern - 2027",
+"company": "Louis Vuitton",
+"location": "New York, NY",
+"url": "https://www.linkedin.com/jobs/view/financial-planning-analysis-fp-a-intern-2027-at-louis-vuitton-4497734018",
+"posted_at": "2026-12-05T07:07Z",
+"found_at": "2026-12-05T08:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4498890109",
 "source": "LinkedIn",
@@ -5596,11 +5718,14 @@
 "posted_at": "2026-12-02T14:41Z",
 "found_at": "2026-12-02T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4464316600",
