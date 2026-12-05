@@ -1,7 +1,77 @@
 {
-"generated_at": "2026-12-05T16:11Z",
-"count": 2521,
+"generated_at": "2026-12-05T17:12Z",
+"count": 2517,
 "jobs": [
+{
+"id": "4497764006",
+"source": "LinkedIn",
+"title": "Undergraduate Summer Internships in Coppell, TX",
+"company": "AstraZeneca",
+"location": "Coppell, TX",
+"url": "https://www.linkedin.com/jobs/view/undergraduate-summer-internships-in-coppell-tx-at-astrazeneca-4497764006",
+"posted_at": "2026-12-05T16:22Z",
+"found_at": "2026-12-05T17:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4497742918",
+"source": "LinkedIn",
+"title": "Intern - Capacity Portfolio Representative Starting Summer 2027",
+"company": "C.H. Robinson",
+"location": "Scottsdale, AZ",
+"url": "https://www.linkedin.com/jobs/view/intern-capacity-portfolio-representative-starting-summer-2027-at-c-h-robinson-4497742918",
+"posted_at": "2026-12-05T16:17Z",
+"found_at": "2026-12-05T17:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4465376939",
+"source": "LinkedIn",
+"title": "Summer Associate Internship (Data Scientist)",
+"company": "Navy Federal Credit Union",
+"location": "Vienna, VA",
+"url": "https://www.linkedin.com/jobs/view/summer-associate-internship-data-scientist-at-navy-federal-credit-union-4465376939",
+"posted_at": "2026-12-05T16:07Z",
+"found_at": "2026-12-05T17:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4465332310",
+"source": "LinkedIn",
+"title": "Municipal Engineering Internship",
+"company": "Benesch",
+"location": "Detroit, MI",
+"url": "https://www.linkedin.com/jobs/view/municipal-engineering-internship-at-benesch-4465332310",
+"posted_at": "2026-12-05T16:07Z",
+"found_at": "2026-12-05T17:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4455978411",
 "source": "LinkedIn",
@@ -4578,6 +4648,22 @@
 "employment": ""
 },
 {
+"id": "6b13d449de6c72603b5135af",
+"source": "Jobright",
+"title": "Intern, Operations as a Service (OPaaS)",
+"company": "BetaNXT",
+"location": "New York, NY",
+"url": "https://www.ziprecruiter.com/kn/AALQ8YCQCorofKNQv-AGNXuxfG8rY2_g9wQGkJWJtz7lEkI0R5rVngtLC6499xe6_N_vGb9iTP5kmevTWEPk6CYDnd0DDAKNn8z_3dUeTckViq1Ug2At6Rb5IPjpYxCUH_2n_v8mynaC2gaxSCzb7ITJ4uGhy4G5bd7ibTkv_e9CN_gQ1WxNIVF-GGLAkuBtPpAygElzX0E1AMyvh8_mz2kaFCvdi9xfqaCVo-N5sJbmo5TLM-2917yhA7gt5B5_dvVrv7JsBQxNTzvKxOI-LjOCFZAjCk3eFTuK0dJWD-IYuFYRyKPU38JjssQauz3iTD6beNWn5YYqMJacoA8JUOF-A1f8aupwxvTIPzvhFx9uCwwE2jz4n104CLCHKPuCmhDGrQhjOVCjTkHB7dWkfB4S5exA1eySnexCJgOPy9FXkJpRh6SgrT6uvbB2NT5rtursxhmvJf2E-Yh_FZUPQG8vDIUU1CVA-B3kltT60qtHggdt-SD3Sw2i1kofoGCew8Xo?tsid=123468825",
+"posted_at": "2026-12-03T10:17Z",
+"found_at": "2026-12-05T17:08Z",
+"score": 91,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
+},
+{
 "id": "4488269324",
 "source": "LinkedIn",
 "title": "Field Services Intern",
@@ -5551,11 +5637,13 @@
 "posted_at": "2026-12-02T21:06Z",
 "found_at": "2026-12-02T21:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4496955844",
@@ -5622,11 +5710,13 @@
 "posted_at": "2026-12-02T20:07Z",
 "found_at": "2026-12-02T21:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Volunteer"
 },
 {
 "id": "4497816434",
@@ -5638,11 +5728,13 @@
 "posted_at": "2026-12-02T20:07Z",
 "found_at": "2026-12-02T21:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4496383190",
@@ -43283,171 +43375,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
-},
-{
-"id": "4473361470",
-"source": "LinkedIn",
-"title": "Summer 2027 Urban Planning Intern",
-"company": "Progressive Companies",
-"location": "Grand Rapids Metropolitan Area",
-"url": "https://www.linkedin.com/jobs/view/summer-2027-urban-planning-intern-at-progressive-companies-4473361470",
-"posted_at": "2026-11-14T17:07Z",
-"found_at": "2026-11-14T17:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Volunteer"
-},
-{
-"id": "4490315644",
-"source": "LinkedIn",
-"title": "Grad Intern - Global Patient Safety (Summer 2027)",
-"company": "Amgen",
-"location": "United States",
-"url": "https://www.linkedin.com/jobs/view/grad-intern-global-patient-safety-summer-2027-at-amgen-4490315644",
-"posted_at": "2026-11-14T17:07Z",
-"found_at": "2026-11-14T17:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"degree": "Bachelor's or Master's or PhD",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4465324331",
-"source": "LinkedIn",
-"title": "Summer Associate Internship (Technical Risk Analyst - Security Regulatory Compliance)",
-"company": "Navy Federal Credit Union",
-"location": "Vienna, VA",
-"url": "https://www.linkedin.com/jobs/view/summer-associate-internship-technical-risk-analyst-security-regulatory-compliance-at-navy-federal-credit-union-4465324331",
-"posted_at": "2026-11-14T17:07Z",
-"found_at": "2026-11-14T17:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4465312386",
-"source": "LinkedIn",
-"title": "Summer Associate Internship (Experience Analyst)",
-"company": "Navy Federal Credit Union",
-"location": "Vienna, VA",
-"url": "https://www.linkedin.com/jobs/view/summer-associate-internship-experience-analyst-at-navy-federal-credit-union-4465312386",
-"posted_at": "2026-11-14T17:07Z",
-"found_at": "2026-11-14T17:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4491082721",
-"source": "LinkedIn",
-"title": "Grad Intern - Knowledge Graph Applications (Summer 2027)",
-"company": "Amgen",
-"location": "United States",
-"url": "https://www.linkedin.com/jobs/view/grad-intern-knowledge-graph-applications-summer-2027-at-amgen-4491082721",
-"posted_at": "2026-11-14T17:07Z",
-"found_at": "2026-11-14T17:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"degree": "Bachelor's or Master's or PhD",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4489338822",
-"source": "LinkedIn",
-"title": "Data Analyst Intern",
-"company": "Camping World",
-"location": "Chicago, IL",
-"url": "https://www.linkedin.com/jobs/view/data-analyst-intern-at-camping-world-4489338822",
-"posted_at": "2026-11-14T17:07Z",
-"found_at": "2026-11-14T17:07Z",
-"score": null,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4489342858",
-"source": "LinkedIn",
-"title": "Customer Experience Intern",
-"company": "Daimler Truck North America",
-"location": "Detroit, MI",
-"url": "https://www.linkedin.com/jobs/view/customer-experience-intern-at-daimler-truck-north-america-4489342858",
-"posted_at": "2026-11-14T17:07Z",
-"found_at": "2026-11-14T17:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4489350412",
-"source": "LinkedIn",
-"title": "IT Support Intern",
-"company": "Camping World",
-"location": "Chicago, IL",
-"url": "https://www.linkedin.com/jobs/view/it-support-intern-at-camping-world-4489350412",
-"posted_at": "2026-11-14T17:07Z",
-"found_at": "2026-11-14T17:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4363822518",
-"source": "LinkedIn",
-"title": "HR Intern- Summer 2026",
-"company": "Magna International",
-"location": "Troy, MI",
-"url": "https://www.linkedin.com/jobs/view/hr-intern-summer-2026-at-magna-international-4363822518",
-"posted_at": "2026-11-14T17:07Z",
-"found_at": "2026-11-14T17:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
 },
 {
 "id": "6adbc32e9e3e874dbfba1971",
