@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-05T13:13Z",
-"count": 2530,
+"generated_at": "2026-12-05T14:10Z",
+"count": 2524,
 "jobs": [
 {
 "id": "4465326345",
@@ -43537,110 +43537,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
-},
-{
-"id": "4464560772",
-"source": "LinkedIn",
-"title": "Internship – Graphic Design (Year-Round)",
-"company": "Baird",
-"location": "Milwaukee, WI",
-"url": "https://www.linkedin.com/jobs/view/internship-%E2%80%93-graphic-design-year-round-at-baird-4464560772",
-"posted_at": "2026-11-14T14:07Z",
-"found_at": "2026-11-14T14:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Part-time"
-},
-{
-"id": "4464822358",
-"source": "LinkedIn",
-"title": "Internship – Compliance (Year-Round)",
-"company": "Baird",
-"location": "Milwaukee, WI",
-"url": "https://www.linkedin.com/jobs/view/internship-%E2%80%93-compliance-year-round-at-baird-4464822358",
-"posted_at": "2026-11-14T14:07Z",
-"found_at": "2026-11-14T14:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Part-time"
-},
-{
-"id": "4489340589",
-"source": "LinkedIn",
-"title": "Capabilities and Innovation Intern",
-"company": "Avynera Studios",
-"location": "Mayfield Heights, OH",
-"url": "https://www.linkedin.com/jobs/view/capabilities-and-innovation-intern-at-avynera-studios-4489340589",
-"posted_at": "2026-11-14T14:07Z",
-"found_at": "2026-11-14T14:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4465098432",
-"source": "LinkedIn",
-"title": "Water/Wastewater Engineering Intern – Summer 2027",
-"company": "Jacobs",
-"location": "Montgomery, AL",
-"url": "https://www.linkedin.com/jobs/view/water-wastewater-engineering-intern-%E2%80%93-summer-2027-at-jacobs-4465098432",
-"posted_at": "2026-11-14T14:07Z",
-"found_at": "2026-11-14T14:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4463921397",
-"source": "LinkedIn",
-"title": "2027 Summer Intern: Global Capabilities and Life Science",
-"company": "PepsiCo",
-"location": "Valhalla, NY",
-"url": "https://www.linkedin.com/jobs/view/2027-summer-intern-global-capabilities-and-life-science-at-pepsico-4463921397",
-"posted_at": "2026-11-14T14:07Z",
-"found_at": "2026-11-14T14:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"degree": "Bachelor's or Master's or PhD",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4464569287",
-"source": "LinkedIn",
-"title": "Client Platforms Engineer Intern - Summer 2027",
-"company": "DV Trading LLC",
-"location": "New York, NY",
-"url": "https://www.linkedin.com/jobs/view/client-platforms-engineer-intern-summer-2027-at-dv-trading-llc-4464569287",
-"posted_at": "2026-11-14T14:07Z",
-"found_at": "2026-11-14T14:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
 },
 {
 "id": "6ac40b9e4ac55253f5d708e6",
