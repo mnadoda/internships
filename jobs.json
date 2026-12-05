@@ -1,7 +1,23 @@
 {
-"generated_at": "2026-12-04T23:12Z",
-"count": 2520,
+"generated_at": "2026-12-05T00:10Z",
+"count": 2519,
 "jobs": [
+{
+"id": "6b134f2e94d171c12f0e1329",
+"source": "Jobright",
+"title": "Intern, Advisory",
+"company": "Corcentric",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/4497582638",
+"posted_at": "2026-12-04T23:39Z",
+"found_at": "2026-12-05T00:07Z",
+"score": 85,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Remote",
+"employment": "Internship"
+},
 {
 "id": "4498805977",
 "source": "LinkedIn",
@@ -5193,11 +5209,13 @@
 "posted_at": "2026-12-02T11:07Z",
 "found_at": "2026-12-02T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Full-time"
 },
 {
 "id": "4393818437",
@@ -43533,43 +43551,6 @@
 "Master's"
 ],
 "degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4482781344",
-"source": "LinkedIn",
-"title": "2027 Internships",
-"company": "NuScale Power",
-"location": "Portland, Oregon Metropolitan Area",
-"url": "https://www.linkedin.com/jobs/view/2027-internships-at-nuscale-power-4482781344",
-"posted_at": "2026-11-14T00:07Z",
-"found_at": "2026-11-14T00:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "4490311991",
-"source": "LinkedIn",
-"title": "Marketing Intern-Minneapolis, MN (Starting Summer 2027)",
-"company": "Target",
-"location": "Minneapolis, MN",
-"url": "https://www.linkedin.com/jobs/view/marketing-intern-minneapolis-mn-starting-summer-2027-at-target-4490311991",
-"posted_at": "2026-11-14T00:07Z",
-"found_at": "2026-11-14T00:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Full-time"
