@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-05T21:11Z",
-"count": 2501,
+"generated_at": "2026-12-05T22:11Z",
+"count": 2480,
 "jobs": [
 {
 "id": "4496187067",
@@ -5387,11 +5387,13 @@
 "posted_at": "2026-12-03T03:50Z",
 "found_at": "2026-12-03T04:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Other"
 },
 {
 "id": "4495455275",
@@ -5435,11 +5437,13 @@
 "posted_at": "2026-12-03T03:07Z",
 "found_at": "2026-12-03T04:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4489121031",
@@ -43139,132 +43143,6 @@
 "employment": "Full-time"
 },
 {
-"id": "4489359289",
-"source": "LinkedIn",
-"title": "Supply Chain Intern",
-"company": "Zyric Grid",
-"location": "El Segundo, CA",
-"url": "https://www.linkedin.com/jobs/view/supply-chain-intern-at-zyric-grid-4489359289",
-"posted_at": "2026-11-14T22:07Z",
-"found_at": "2026-11-14T22:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "4489366228",
-"source": "LinkedIn",
-"title": "Sales Intern-Remote",
-"company": "Brilyon Ventures",
-"location": "Dallas, TX",
-"url": "https://www.linkedin.com/jobs/view/sales-intern-remote-at-brilyon-ventures-4489366228",
-"posted_at": "2026-11-14T22:07Z",
-"found_at": "2026-11-14T22:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "4491093655",
-"source": "LinkedIn",
-"title": "Intern - Loan Services",
-"company": "Gulf Coast Bank and Trust Company",
-"location": "Metairie, LA",
-"url": "https://www.linkedin.com/jobs/view/intern-loan-services-at-gulf-coast-bank-and-trust-company-4491093655",
-"posted_at": "2026-11-14T22:07Z",
-"found_at": "2026-11-14T22:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Volunteer"
-},
-{
-"id": "4489358151",
-"source": "LinkedIn",
-"title": "Software Engineer Intern -.NET - Summer 2027",
-"company": "RouteOne",
-"location": "Farmington Hills, MI",
-"url": "https://www.linkedin.com/jobs/view/software-engineer-intern-net-summer-2027-at-routeone-4489358151",
-"posted_at": "2026-11-14T22:07Z",
-"found_at": "2026-11-14T22:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Volunteer"
-},
-{
-"id": "4489355476",
-"source": "LinkedIn",
-"title": "Business Analyst Intern",
-"company": "Turtle Line",
-"location": "Austin, Texas Metropolitan Area",
-"url": "https://www.linkedin.com/jobs/view/business-analyst-intern-at-turtle-line-4489355476",
-"posted_at": "2026-11-14T22:07Z",
-"found_at": "2026-11-14T22:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4489365245",
-"source": "LinkedIn",
-"title": "Quality Engineer Intern",
-"company": "Blue Ventis",
-"location": "El Segundo, CA",
-"url": "https://www.linkedin.com/jobs/view/quality-engineer-intern-at-blue-ventis-4489365245",
-"posted_at": "2026-11-14T22:07Z",
-"found_at": "2026-11-14T22:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4491206043",
-"source": "LinkedIn",
-"title": "Human Resources Intern Summer 2027",
-"company": "Waterford Bank, N.A.",
-"location": "Toledo, OH",
-"url": "https://www.linkedin.com/jobs/view/human-resources-intern-summer-2027-at-waterford-bank-n-a-4491206043",
-"posted_at": "2026-11-14T22:07Z",
-"found_at": "2026-11-14T22:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
 "id": "6aad516d3dbb1f8967cecd37",
 "source": "Jobright",
 "title": "Summer Consultant, M&A, 2027",
@@ -43295,24 +43173,6 @@
 "work_auth": "Sponsorship available",
 "work_model": "Hybrid",
 "employment": "Internship"
-},
-{
-"id": "6af66769323c531f31e329ba",
-"source": "Jobright",
-"title": "Consulting Bachelor's Intern",
-"company": "Kaiser Permanente",
-"location": "Pasadena, CA",
-"url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=3429850&tz=UTC-05%3A00&tzname=America%2FNew_York",
-"posted_at": "2026-11-13T18:36Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 77,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
 },
 {
 "id": "6af6676a80054650a5e7ebb8",
@@ -43399,22 +43259,6 @@
 "employment": "Internship"
 },
 {
-"id": "6a73f27ce55c73319eb19c7c",
-"source": "Jobright",
-"title": "Business Analysis and Strategy Intern (TikTok Shop - Operations Center) - 2027 Summer",
-"company": "TikTok",
-"location": "Los Angeles, CA",
-"url": "https://lifeattiktok.com/search/7670399654568200453",
-"posted_at": "2026-11-13T10:18Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 92,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
-},
-{
 "id": "6af69d398a9bd36b08993e6c",
 "source": "Jobright",
 "title": "2027 Summer Intern, MBA, Operations Planning",
@@ -43487,72 +43331,6 @@
 "employment": "Internship"
 },
 {
-"id": "6af48c19cbd2ee75d155aa5c",
-"source": "Jobright",
-"title": "2027 Summer Internship - Consulting Intern, Spend Insights & Services",
-"company": "Vizient",
-"location": "Irving, TX",
-"url": "https://careers.vizientinc.com/careers/job/446722062159",
-"posted_at": "2026-11-12T23:09Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 87,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
-},
-{
-"id": "6af6018980054650a5e7b07b",
-"source": "Jobright",
-"title": "Strategy MBA Internship, Summer 2027",
-"company": "Netflix",
-"location": "Los Angeles, CA",
-"url": "https://explore.jobs.netflix.net/careers/job/790319427586?microsite=netflix.com",
-"posted_at": "2026-11-12T21:23Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 85,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
-},
-{
-"id": "6af612b88cc703bba47af96f",
-"source": "Jobright",
-"title": "Workplace Strategy & Project Management Intern",
-"company": "Astera Labs",
-"location": "San Jose, CA",
-"url": "https://job-boards.greenhouse.io/embed/job_app?for=asteraearlycareer2027&token=4732446005",
-"posted_at": "2026-11-12T19:25Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 87,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
-},
-{
-"id": "6aa16336dbc0e60e37e110f9",
-"source": "Jobright",
-"title": "Summer Associate Internship (Product Strategist/Business Analyst)",
-"company": "Navy Federal Credit Union",
-"location": "Pensacola, FL",
-"url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32453",
-"posted_at": "2026-11-12T19:03Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 89,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
-},
-{
 "id": "6aa168470ffb3d4fea6b4906",
 "source": "Jobright",
 "title": "Summer Associate Internship (Product Strategist/Business Analyst)",
@@ -43567,22 +43345,6 @@
 "work_auth": "Sponsorship available",
 "work_model": "Hybrid",
 "employment": "Internship"
-},
-{
-"id": "6af4c18e3a9a26aee70a0465",
-"source": "Jobright",
-"title": "2027 Summer Internship Program - M&A Strategy & Transformation Intern",
-"company": "CareSource",
-"location": "United States",
-"url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---M-A-Strategy---Transformation-Intern_R14410",
-"posted_at": "2026-11-12T18:10Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 91,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
 },
 {
 "id": "6af4b1351b2c5dcbbcd635bd",
@@ -43617,22 +43379,6 @@
 "employment": "Internship"
 },
 {
-"id": "6af4f3bf9144106c56a230d0",
-"source": "Jobright",
-"title": "Summer 2027 Intern - Business Operations",
-"company": "Federal Express Corporation",
-"location": "Guaynabo, PR",
-"url": "https://careers.fedex.com/summer-2027-intern-business-operations/job/P25-394642-1",
-"posted_at": "2026-11-11T23:01Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 86,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
-},
-{
 "id": "6af4e6142278454e18c394ce",
 "source": "Jobright",
 "title": "Marketing Strategy MBA Intern (Summer 2027)",
@@ -43651,38 +43397,6 @@
 "employment": "Internship"
 },
 {
-"id": "6acea29b4391691a335addea",
-"source": "Jobright",
-"title": "Corporate Strategy Intern",
-"company": "Arcesium",
-"location": "United States",
-"url": "https://job-boards.greenhouse.io/embed/job_app?for=arcesiumllc&token=5262605007",
-"posted_at": "2026-11-11T18:18Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 83,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
-},
-{
-"id": "6ae20bd11f9d9308370ad802",
-"source": "Jobright",
-"title": "Strategy & Portfolio Intern",
-"company": "Lennox",
-"location": "Richardson, TX",
-"url": "https://uscareers-lennox.icims.com/jobs/56246/strategy-%26-portfolio-intern/job?in_iframe=1",
-"posted_at": "2026-11-11T17:01Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 86,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
-},
-{
 "id": "6abbee43d6acfd3dd29facce",
 "source": "Jobright",
 "title": "Summer 2027: MBA Business Operations Intern, Consumer Group",
@@ -43699,38 +43413,6 @@
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
 "employment": "Internship"
-},
-{
-"id": "6a9f404868f82b403673c840",
-"source": "Jobright",
-"title": "Strategy Intern",
-"company": "La-Z-Boy Incorporated",
-"location": "Monroe, MI",
-"url": "https://lazboy.wd1.myworkdayjobs.com/lzbcareers/job/Monroe-MI/Strategy-Intern_JR134420",
-"posted_at": "2026-11-11T10:29Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 82,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
-},
-{
-"id": "6af3a0fa769e9374033c8a2c",
-"source": "Jobright",
-"title": "Summer 2027 Intern - Applied AI Strategy & Research",
-"company": "Salesforce",
-"location": "San Francisco, CA",
-"url": "https://salesforce.wd12.myworkdayjobs.com/futureforce_newgradroles/job/California---San-Francisco/Summer-2027-Intern---Applied-AI-Strategy---Research_JR367516-3",
-"posted_at": "2026-11-11T05:49Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 89,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
 },
 {
 "id": "6af3ab8910c7aed77861d199",
@@ -43767,22 +43449,6 @@
 "employment": "Internship"
 },
 {
-"id": "6ad6764b67bec1d0d9c6f1a0",
-"source": "Jobright",
-"title": "Corporate Strategy Intern (2027)",
-"company": "Motorola Solutions",
-"location": "Chicago, IL",
-"url": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Chicago-IL/Corporate-Strategy-Intern--2027-_R68875",
-"posted_at": "2026-11-10T15:28Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 87,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
-},
-{
 "id": "6af63429f10ae27369e17abf",
 "source": "Jobright",
 "title": "Strategy MBA Internship, Summer 2027",
@@ -43815,22 +43481,6 @@
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
 "employment": "Internship"
-},
-{
-"id": "6aa3dfeff7baf881567cbcbb",
-"source": "Jobright",
-"title": "2027 Intern - Digital Strategy Analyst, Strategic Advisory",
-"company": "Adobe",
-"location": "New York, NY",
-"url": "https://careers.adobe.com/us/en/job/R171828/2027-Intern-Digital-Strategy-Analyst-Strategic-Advisory",
-"posted_at": "2026-11-09T11:08Z",
-"found_at": "2026-11-14T22:07Z",
-"score": 91,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
 },
 {
 "id": "6abb0a051acb8fc6f09c2a52",
