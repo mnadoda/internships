@@ -1,7 +1,149 @@
 {
-"generated_at": "2026-12-05T06:10Z",
-"count": 2527,
+"generated_at": "2026-12-05T07:11Z",
+"count": 2528,
 "jobs": [
+{
+"id": "4498890109",
+"source": "LinkedIn",
+"title": "Intern, Manufacturing Engineer",
+"company": "Grain & Protein Technologies",
+"location": "Assumption, IL",
+"url": "https://www.linkedin.com/jobs/view/intern-manufacturing-engineer-at-grain-protein-technologies-4498890109",
+"posted_at": "2026-12-05T06:28Z",
+"found_at": "2026-12-05T07:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4498267543",
+"source": "LinkedIn",
+"title": "Summer 2027 Finance Internship",
+"company": "T-Mobile",
+"location": "Frisco, TX",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-finance-internship-at-t-mobile-4498267543",
+"posted_at": "2026-12-05T06:07Z",
+"found_at": "2026-12-05T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4497707913",
+"source": "LinkedIn",
+"title": "Business Operations & Process Improvement Undergraduate Summer Intern",
+"company": "Centene Corporation",
+"location": "Missouri, United States",
+"url": "https://www.linkedin.com/jobs/view/business-operations-process-improvement-undergraduate-summer-intern-at-centene-corporation-4497707913",
+"posted_at": "2026-12-05T06:07Z",
+"found_at": "2026-12-05T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4497711675",
+"source": "LinkedIn",
+"title": "Strategic Provider Partnerships Undergraduate Summer Intern",
+"company": "Centene Corporation",
+"location": "Missouri, United States",
+"url": "https://www.linkedin.com/jobs/view/strategic-provider-partnerships-undergraduate-summer-intern-at-centene-corporation-4497711675",
+"posted_at": "2026-12-05T06:07Z",
+"found_at": "2026-12-05T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4498273330",
+"source": "LinkedIn",
+"title": "Summer 2027 Finance Internship",
+"company": "T-Mobile",
+"location": "Overland Park, KS",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-finance-internship-at-t-mobile-4498273330",
+"posted_at": "2026-12-05T06:07Z",
+"found_at": "2026-12-05T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4498874208",
+"source": "LinkedIn",
+"title": "Finance Intern",
+"company": "Hamilton Company",
+"location": "Reno, NV",
+"url": "https://www.linkedin.com/jobs/view/finance-intern-at-hamilton-company-4498874208",
+"posted_at": "2026-12-05T06:07Z",
+"found_at": "2026-12-05T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4497719572",
+"source": "LinkedIn",
+"title": "Operations Intern",
+"company": "Beacon Bay Operations",
+"location": "Greater Boston",
+"url": "https://www.linkedin.com/jobs/view/operations-intern-at-beacon-bay-operations-4497719572",
+"posted_at": "2026-12-05T06:07Z",
+"found_at": "2026-12-05T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4497715556",
+"source": "LinkedIn",
+"title": "2027 Summer Intern - Roche Diagnostic Solution (RDS), Computational Science and Informatics (CSI),  Pathology Lab Solution",
+"company": "Roche",
+"location": "Santa Clara, CA",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-intern-roche-diagnostic-solution-rds-computational-science-and-informatics-csi-pathology-lab-solution-at-roche-4497715556",
+"posted_at": "2026-12-05T06:07Z",
+"found_at": "2026-12-05T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4498870476",
 "source": "LinkedIn",
@@ -43498,132 +43640,6 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": "Volunteer"
-},
-{
-"id": "4489865573",
-"source": "LinkedIn",
-"title": "Data Science/AI Intern | 2027 Summer Internship Program",
-"company": "Archer",
-"location": "Lehi, UT",
-"url": "https://www.linkedin.com/jobs/view/data-science-ai-intern-2027-summer-internship-program-at-archer-4489865573",
-"posted_at": "2026-11-14T07:07Z",
-"found_at": "2026-11-14T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Internship"
-},
-{
-"id": "4489872355",
-"source": "LinkedIn",
-"title": "Intern, Information Technology",
-"company": "Kalmar",
-"location": "Ottawa, KS",
-"url": "https://www.linkedin.com/jobs/view/intern-information-technology-at-kalmar-4489872355",
-"posted_at": "2026-11-14T07:07Z",
-"found_at": "2026-11-14T07:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Volunteer"
-},
-{
-"id": "4489321288",
-"source": "LinkedIn",
-"title": "Intern, IT Helpdesk",
-"company": "Grain & Protein Technologies",
-"location": "Assumption, IL",
-"url": "https://www.linkedin.com/jobs/view/intern-it-helpdesk-at-grain-protein-technologies-4489321288",
-"posted_at": "2026-11-14T07:07Z",
-"found_at": "2026-11-14T07:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4489859644",
-"source": "LinkedIn",
-"title": "Industrial Engineer Intern",
-"company": "Kalmar",
-"location": "Ottawa, KS",
-"url": "https://www.linkedin.com/jobs/view/industrial-engineer-intern-at-kalmar-4489859644",
-"posted_at": "2026-11-14T07:07Z",
-"found_at": "2026-11-14T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Volunteer"
-},
-{
-"id": "4489870411",
-"source": "LinkedIn",
-"title": "Intern - Product Application & Marketing Engineer (Summer 2027)",
-"company": "Epiroc",
-"location": "Garland, TX",
-"url": "https://www.linkedin.com/jobs/view/intern-product-application-marketing-engineer-summer-2027-at-epiroc-4489870411",
-"posted_at": "2026-11-14T07:07Z",
-"found_at": "2026-11-14T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4489856679",
-"source": "LinkedIn",
-"title": "2027 Summer:  Grid Operations Technology Intern",
-"company": "Eversource Energy",
-"location": "Windsor, CT",
-"url": "https://www.linkedin.com/jobs/view/2027-summer-grid-operations-technology-intern-at-eversource-energy-4489856679",
-"posted_at": "2026-11-14T07:07Z",
-"found_at": "2026-11-14T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4489874134",
-"source": "LinkedIn",
-"title": "2027 Summer: Distribution Engineering Intern (Hooksett, NH-Hybrid Schedule)",
-"company": "Eversource Energy",
-"location": "South Hooksett, NH",
-"url": "https://www.linkedin.com/jobs/view/2027-summer-distribution-engineering-intern-hooksett-nh-hybrid-schedule-at-eversource-energy-4489874134",
-"posted_at": "2026-11-14T07:07Z",
-"found_at": "2026-11-14T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
 "employment": "Volunteer"
 },
 {
