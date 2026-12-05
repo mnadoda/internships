@@ -1,7 +1,73 @@
 {
-"generated_at": "2026-12-05T01:11Z",
-"count": 2521,
+"generated_at": "2026-12-05T02:11Z",
+"count": 2525,
 "jobs": [
+{
+"id": "4498825930",
+"source": "LinkedIn",
+"title": "Natural Minerals Internship",
+"company": "Imerys",
+"location": "Johns Creek, GA",
+"url": "https://www.linkedin.com/jobs/view/natural-minerals-internship-at-imerys-4498825930",
+"posted_at": "2026-12-05T01:07Z",
+"found_at": "2026-12-05T02:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4496146779",
+"source": "LinkedIn",
+"title": "Customer Success Launch Intern - Ops (Summer 2027)",
+"company": "CrowdStrike",
+"location": "Sunnyvale, CA",
+"url": "https://www.linkedin.com/jobs/view/customer-success-launch-intern-ops-summer-2027-at-crowdstrike-4496146779",
+"posted_at": "2026-12-05T01:07Z",
+"found_at": "2026-12-05T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4491966874",
+"source": "LinkedIn",
+"title": "Summer 2027 Internship - Continuous Improvement Engineer",
+"company": "Callaway Golf",
+"location": "Fort Worth, TX",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-internship-continuous-improvement-engineer-at-callaway-golf-4491966874",
+"posted_at": "2026-12-05T01:07Z",
+"found_at": "2026-12-05T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497701348",
+"source": "LinkedIn",
+"title": "2027 Corporate Intern - Risk (BSA/AML)",
+"company": "Associated Bank",
+"location": "Greater Milwaukee",
+"url": "https://www.linkedin.com/jobs/view/2027-corporate-intern-risk-bsa-aml-at-associated-bank-4497701348",
+"posted_at": "2026-12-05T01:07Z",
+"found_at": "2026-12-05T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4498849187",
 "source": "LinkedIn",
@@ -5223,11 +5289,13 @@
 "posted_at": "2026-12-02T12:00Z",
 "found_at": "2026-12-02T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4496916121",
@@ -5319,11 +5387,14 @@
 "posted_at": "2026-12-02T11:13Z",
 "found_at": "2026-12-02T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4495292185",
@@ -5378,7 +5449,7 @@
 "degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4487890215",
