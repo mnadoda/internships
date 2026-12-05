@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T15:11Z",
+"generated_at": "2026-12-05T16:11Z",
 "count": 2521,
 "jobs": [
 {
@@ -6040,11 +6040,14 @@
 "posted_at": "2026-12-02T15:42Z",
 "found_at": "2026-12-02T16:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Volunteer"
 },
 {
 "id": "4487834630",
