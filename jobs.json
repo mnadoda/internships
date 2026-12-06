@@ -1,7 +1,58 @@
 {
-"generated_at": "2026-12-05T23:11Z",
+"generated_at": "2026-12-06T00:12Z",
 "count": 2477,
 "jobs": [
+{
+"id": "4498943221",
+"source": "LinkedIn",
+"title": "2027 PC Network Support Tech Intern - Roy UT",
+"company": "Northrop Grumman",
+"location": "Roy, UT",
+"url": "https://www.linkedin.com/jobs/view/2027-pc-network-support-tech-intern-roy-ut-at-northrop-grumman-4498943221",
+"posted_at": "2026-12-05T23:28Z",
+"found_at": "2026-12-06T00:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Internship"
+},
+{
+"id": "4496189065",
+"source": "LinkedIn",
+"title": "Summer 2027 Learning and Engagement Internship",
+"company": "Collections That Care",
+"location": "Bentonville, AR",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-learning-and-engagement-internship-at-collections-that-care-4496189065",
+"posted_at": "2026-12-05T23:16Z",
+"found_at": "2026-12-06T00:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498938356",
+"source": "LinkedIn",
+"title": "UnitedHealth Group Leadership Experience (ULE) Internship, MN",
+"company": "Optum",
+"location": "Eden Prairie, MN",
+"url": "https://www.linkedin.com/jobs/view/unitedhealth-group-leadership-experience-ule-internship-mn-at-optum-4498938356",
+"posted_at": "2026-12-05T23:15Z",
+"found_at": "2026-12-06T00:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4460650003",
 "source": "LinkedIn",
@@ -5567,11 +5618,14 @@
 "posted_at": "2026-12-03T03:07Z",
 "found_at": "2026-12-03T04:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4494184645",
@@ -5583,11 +5637,14 @@
 "posted_at": "2026-12-03T03:07Z",
 "found_at": "2026-12-03T04:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4496997616",
@@ -43190,24 +43247,6 @@
 "employment": "Internship"
 },
 {
-"id": "6af69d398a9bd36b08993e6c",
-"source": "Jobright",
-"title": "2027 Summer Intern, MBA, Operations Planning",
-"company": "Waymo",
-"location": "San Francisco, CA",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8165014",
-"posted_at": "2026-11-13T05:16Z",
-"found_at": "2026-11-15T00:07Z",
-"score": 89,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Sponsorship available",
-"work_model": "Hybrid",
-"employment": "Internship"
-},
-{
 "id": "6a560d73e9b77f668bd61080",
 "source": "Jobright",
 "title": "Business Analyst Project Intern(TikTok- Operations) - 2026 Start (BS/MS)",
@@ -43310,24 +43349,6 @@
 "employment": "Internship"
 },
 {
-"id": "6af4e6142278454e18c394ce",
-"source": "Jobright",
-"title": "Marketing Strategy MBA Intern (Summer 2027)",
-"company": "Formlabs",
-"location": "Somerville, MA",
-"url": "https://job-boards.greenhouse.io/embed/job_app?for=formlabsinternships&token=8381609",
-"posted_at": "2026-11-11T22:03Z",
-"found_at": "2026-11-15T00:07Z",
-"score": 81,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
 "id": "6abbee43d6acfd3dd29facce",
 "source": "Jobright",
 "title": "Summer 2027: MBA Business Operations Intern, Consumer Group",
@@ -43393,22 +43414,6 @@
 "Master's"
 ],
 "degree": "Master's",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6af1df5c1116f6f0a076317c",
-"source": "Jobright",
-"title": "Intern - Operations Analyst",
-"company": "PODS",
-"location": "Clearwater, FL",
-"url": "https://recruiting.ultipro.com/pod1000podse/JobBoard/d300b658-b60b-4afb-80d8-14aadcca57bf/OpportunityDetail?opportunityId=1ea7ad60-ae90-4e38-9ebd-4abd928fe750",
-"posted_at": "2026-11-09T16:29Z",
-"found_at": "2026-11-15T00:07Z",
-"score": 85,
-"degrees": [],
-"degree": "Not specified",
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
 "employment": "Internship"
