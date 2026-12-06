@@ -1,7 +1,73 @@
 {
-"generated_at": "2026-12-06T05:11Z",
-"count": 2468,
+"generated_at": "2026-12-06T06:12Z",
+"count": 2471,
 "jobs": [
+{
+"id": "4493491558",
+"source": "LinkedIn",
+"title": "Agriculture Intern",
+"company": "Lamb Weston",
+"location": "Kennewick, WA",
+"url": "https://www.linkedin.com/jobs/view/agriculture-intern-at-lamb-weston-4493491558",
+"posted_at": "2026-12-06T05:42Z",
+"found_at": "2026-12-06T06:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498892131",
+"source": "LinkedIn",
+"title": "Automation Engineering Internship",
+"company": "RoboNex 88 Technologies",
+"location": "El Segundo, CA",
+"url": "https://www.linkedin.com/jobs/view/automation-engineering-internship-at-robonex-88-technologies-4498892131",
+"posted_at": "2026-12-06T05:37Z",
+"found_at": "2026-12-06T06:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4481811660",
+"source": "LinkedIn",
+"title": "Legal Intern",
+"company": "Federal Home Loan Bank of Indianapolis (FHLBI)",
+"location": "Indianapolis, IN",
+"url": "https://www.linkedin.com/jobs/view/legal-intern-at-federal-home-loan-bank-of-indianapolis-fhlbi-4481811660",
+"posted_at": "2026-12-06T05:28Z",
+"found_at": "2026-12-06T06:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498953005",
+"source": "LinkedIn",
+"title": "2027 Summer Internship - Construction Management (Texas)",
+"company": "Rosendin",
+"location": "Pearland, TX",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-internship-construction-management-texas-at-rosendin-4498953005",
+"posted_at": "2026-12-06T05:07Z",
+"found_at": "2026-12-06T06:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4498958060",
 "source": "LinkedIn",
@@ -5824,11 +5890,13 @@
 "posted_at": "2026-12-03T04:07Z",
 "found_at": "2026-12-03T04:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4497856879",
@@ -5965,8 +6033,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Volunteer"
 },
 {
 "id": "4495447317",
@@ -43144,22 +43212,6 @@
 "degree": "Bachelor's or Master's",
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6aa168470ffb3d4fea6b4906",
-"source": "Jobright",
-"title": "Summer Associate Internship (Product Strategist/Business Analyst)",
-"company": "Navy Federal Credit Union",
-"location": "Pensacola, FL",
-"url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32453",
-"posted_at": "2026-11-12T19:03Z",
-"found_at": "2026-11-15T06:07Z",
-"score": 79,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Hybrid",
 "employment": "Internship"
 },
 {
