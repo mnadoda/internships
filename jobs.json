@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-06T13:11Z",
-"count": 2442,
+"generated_at": "2026-12-06T14:11Z",
+"count": 2441,
 "jobs": [
 {
 "id": "4496411276",
@@ -6131,11 +6131,14 @@
 "posted_at": "2026-12-03T05:45Z",
 "found_at": "2026-12-03T06:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4463058448",
@@ -42661,24 +42664,6 @@
 "score": 78,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Hybrid",
-"employment": "Internship"
-},
-{
-"id": "6af6676a80054650a5e7ebb8",
-"source": "Jobright",
-"title": "Consulting Master's Intern",
-"company": "Kaiser Permanente",
-"location": "Pasadena, CA",
-"url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=3429845&tz=UTC-05%3A00&tzname=America%2FNew_York",
-"posted_at": "2026-11-13T18:36Z",
-"found_at": "2026-11-15T14:07Z",
-"score": 78,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
 "work_auth": "Sponsorship available",
 "work_model": "Hybrid",
 "employment": "Internship"
