@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-07T15:12Z",
-"count": 2398,
+"generated_at": "2026-12-07T16:10Z",
+"count": 2389,
 "jobs": [
 {
 "id": "4499261802",
@@ -7080,11 +7080,14 @@
 "posted_at": "2026-12-03T13:06Z",
 "found_at": "2026-12-03T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "6b115f0e1ea92104b5f80e75",
@@ -7131,8 +7134,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4481745907",
@@ -7246,11 +7249,13 @@
 "posted_at": "2026-12-03T12:07Z",
 "found_at": "2026-12-03T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Volunteer"
 },
 {
 "id": "4489092130",
@@ -41708,169 +41713,6 @@
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
 "employment": "Internship"
-},
-{
-"id": "4490677538",
-"source": "LinkedIn",
-"title": "Space & Strategic Navigation Intern (Summer 2027)",
-"company": "Draper",
-"location": "Greater Boston",
-"url": "https://www.linkedin.com/jobs/view/space-strategic-navigation-intern-summer-2027-at-draper-4490677538",
-"posted_at": "2026-11-16T16:07Z",
-"found_at": "2026-11-16T16:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4489763764",
-"source": "LinkedIn",
-"title": "Application Engineering Intern",
-"company": "Ferrovias",
-"location": "Milwaukee, WI",
-"url": "https://www.linkedin.com/jobs/view/application-engineering-intern-at-ferrovias-4489763764",
-"posted_at": "2026-11-16T16:07Z",
-"found_at": "2026-11-16T16:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4467045277",
-"source": "LinkedIn",
-"title": "Intern/Co-op - HES&S Environmental (Summer 2027)",
-"company": "Marathon Petroleum Corporation",
-"location": "El Paso, TX",
-"url": "https://www.linkedin.com/jobs/view/intern-co-op-hes-s-environmental-summer-2027-at-marathon-petroleum-corporation-4467045277",
-"posted_at": "2026-11-16T16:07Z",
-"found_at": "2026-11-16T16:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4467041393",
-"source": "LinkedIn",
-"title": "Intern/Co-op - HES&S Environmental (Summer 2027)",
-"company": "Marathon Petroleum Corporation",
-"location": "Dickinson, ND",
-"url": "https://www.linkedin.com/jobs/view/intern-co-op-hes-s-environmental-summer-2027-at-marathon-petroleum-corporation-4467041393",
-"posted_at": "2026-11-16T16:07Z",
-"found_at": "2026-11-16T16:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4483512382",
-"source": "LinkedIn",
-"title": "Water Engineering Intern - Summer 2027",
-"company": "Jacobs",
-"location": "Oklahoma City, OK",
-"url": "https://www.linkedin.com/jobs/view/water-engineering-intern-summer-2027-at-jacobs-4483512382",
-"posted_at": "2026-11-16T16:07Z",
-"found_at": "2026-11-16T16:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4489776527",
-"source": "LinkedIn",
-"title": "Technical Sales & Consulting, Intern",
-"company": "Linden Harbor",
-"location": "Philadelphia, PA",
-"url": "https://www.linkedin.com/jobs/view/technical-sales-consulting-intern-at-linden-harbor-4489776527",
-"posted_at": "2026-11-16T16:07Z",
-"found_at": "2026-11-16T16:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "4489757457",
-"source": "LinkedIn",
-"title": "Technical Sales & Consulting Intern",
-"company": "Work Thread",
-"location": "Mayfield Heights, OH",
-"url": "https://www.linkedin.com/jobs/view/technical-sales-consulting-intern-at-work-thread-4489757457",
-"posted_at": "2026-11-16T16:07Z",
-"found_at": "2026-11-16T16:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "4489780324",
-"source": "LinkedIn",
-"title": "Grid Integration and Analysis Intern",
-"company": "Aether Field",
-"location": "Houston, TX",
-"url": "https://www.linkedin.com/jobs/view/grid-integration-and-analysis-intern-at-aether-field-4489780324",
-"posted_at": "2026-11-16T16:07Z",
-"found_at": "2026-11-16T16:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4473880931",
-"source": "LinkedIn",
-"title": "High-Tech Sales Development Representative INTERNSHIP (Summer 2027)",
-"company": "memoryBlue",
-"location": "Tysons Corner, VA",
-"url": "https://www.linkedin.com/jobs/view/high-tech-sales-development-representative-internship-summer-2027-at-memoryblue-4473880931",
-"posted_at": "2026-11-16T16:07Z",
-"found_at": "2026-11-16T16:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
 },
 {
 "id": "6afd2c89c9f7ca2bdfb20dd0",
