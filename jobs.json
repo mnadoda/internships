@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-07T14:11Z",
-"count": 2399,
+"generated_at": "2026-12-07T15:12Z",
+"count": 2398,
 "jobs": [
 {
 "id": "4499261802",
@@ -7234,7 +7234,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4487584132",
@@ -7297,11 +7297,13 @@
 "posted_at": "2026-12-03T10:12Z",
 "found_at": "2026-12-03T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4487715227",
@@ -41886,24 +41888,6 @@
 "degree": "Bachelor's",
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6afb16505305ed998d919afc",
-"source": "Jobright",
-"title": "Undergrad Intern – R&D Execution, Operations & Strategy (Summer 2027)",
-"company": "Amgen",
-"location": "United States",
-"url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Execution--Operations---Strategy--Summer-2027-_R-259964",
-"posted_at": "2026-11-16T00:00Z",
-"found_at": "2026-11-16T15:07Z",
-"score": 90,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Sponsorship available",
-"work_model": "Remote",
 "employment": "Internship"
 },
 {
