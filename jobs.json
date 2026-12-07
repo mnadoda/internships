@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-07T01:12Z",
-"count": 2417,
+"generated_at": "2026-12-07T02:10Z",
+"count": 2416,
 "jobs": [
 {
 "id": "4498032369",
@@ -6642,11 +6642,13 @@
 "posted_at": "2026-12-03T07:07Z",
 "found_at": "2026-12-03T08:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4497288646",
@@ -6658,11 +6660,14 @@
 "posted_at": "2026-12-03T07:07Z",
 "found_at": "2026-12-03T08:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4497105645",
@@ -42287,25 +42292,6 @@
 "degree": "Not specified",
 "work_auth": "Sponsorship available",
 "work_model": "Hybrid",
-"employment": "Internship"
-},
-{
-"id": "6a3c0978d261407de97fc079",
-"source": "Jobright",
-"title": "Strategy Analysis Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)",
-"company": "TikTok",
-"location": "Los Angeles, CA",
-"url": "https://lifeattiktok.com/search/7632085581813827845",
-"posted_at": "2026-11-13T02:19Z",
-"found_at": "2026-11-16T02:07Z",
-"score": 91,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
 "employment": "Internship"
 }
 ]
