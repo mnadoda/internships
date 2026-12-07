@@ -1,7 +1,122 @@
 {
-"generated_at": "2026-12-07T12:10Z",
-"count": 2402,
+"generated_at": "2026-12-07T13:12Z",
+"count": 2409,
 "jobs": [
+{
+"id": "4446943470",
+"source": "LinkedIn",
+"title": "Buildings Architecture Intern",
+"company": "Garver",
+"location": "North Little Rock, AR",
+"url": "https://www.linkedin.com/jobs/view/buildings-architecture-intern-at-garver-4446943470",
+"posted_at": "2026-12-07T12:50Z",
+"found_at": "2026-12-07T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4466457222",
+"source": "LinkedIn",
+"title": "Technical Intern, Civil Engineering Summer 2027",
+"company": "Simpson Gumpertz & Heger (SGH)",
+"location": "Waltham, MA",
+"url": "https://www.linkedin.com/jobs/view/technical-intern-civil-engineering-summer-2027-at-simpson-gumpertz-heger-sgh-4466457222",
+"posted_at": "2026-12-07T12:31Z",
+"found_at": "2026-12-07T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498430927",
+"source": "LinkedIn",
+"title": "Application Engineer Intern (Fall/Winter 2026)",
+"company": "Crosslinked",
+"location": "Troy, MI",
+"url": "https://www.linkedin.com/jobs/view/application-engineer-intern-fall-winter-2026-at-crosslinked-4498430927",
+"posted_at": "2026-12-07T12:19Z",
+"found_at": "2026-12-07T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Volunteer"
+},
+{
+"id": "4498446306",
+"source": "LinkedIn",
+"title": "Quality Assurance Engineering Intern",
+"company": "Crosslinked",
+"location": "Apple Valley, MN",
+"url": "https://www.linkedin.com/jobs/view/quality-assurance-engineering-intern-at-crosslinked-4498446306",
+"posted_at": "2026-12-07T12:19Z",
+"found_at": "2026-12-07T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4496199949",
+"source": "LinkedIn",
+"title": "Technical Sales & Consulting Intern",
+"company": "Plentor",
+"location": "Denver, CO",
+"url": "https://www.linkedin.com/jobs/view/technical-sales-consulting-intern-at-plentor-4496199949",
+"posted_at": "2026-12-07T12:07Z",
+"found_at": "2026-12-07T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4468821973",
+"source": "LinkedIn",
+"title": "AI & Analytics 2027 Intern",
+"company": "Lennox",
+"location": "Richardson, TX",
+"url": "https://www.linkedin.com/jobs/view/ai-analytics-2027-intern-at-lennox-4468821973",
+"posted_at": "2026-12-07T12:07Z",
+"found_at": "2026-12-07T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4463926181",
+"source": "LinkedIn",
+"title": "2027 Summer Internship - Growers",
+"company": "Costa Farms",
+"location": "Miami, FL",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-internship-growers-at-costa-farms-4463926181",
+"posted_at": "2026-12-07T12:07Z",
+"found_at": "2026-12-07T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "6b169f5b6bbb371406ba9778",
 "source": "Jobright",
@@ -7238,11 +7353,14 @@
 "posted_at": "2026-12-03T10:07Z",
 "found_at": "2026-12-03T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4488230968",
@@ -7254,11 +7372,14 @@
 "posted_at": "2026-12-03T10:07Z",
 "found_at": "2026-12-03T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4495461633",
