@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T09:10Z",
+"generated_at": "2026-12-07T10:10Z",
 "count": 2412,
 "jobs": [
 {
@@ -7089,11 +7089,13 @@
 "posted_at": "2026-12-03T10:07Z",
 "found_at": "2026-12-03T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4480707854",
