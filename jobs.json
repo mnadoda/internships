@@ -1,7 +1,105 @@
 {
-"generated_at": "2026-12-08T14:13Z",
-"count": 2363,
+"generated_at": "2026-12-08T15:12Z",
+"count": 2359,
 "jobs": [
+{
+"id": "4490101781",
+"source": "LinkedIn",
+"title": "Publicis Media Summer 2027 Internship - Los Angeles",
+"company": "Publicis Media",
+"location": "El Segundo, CA",
+"url": "https://www.linkedin.com/jobs/view/publicis-media-summer-2027-internship-los-angeles-at-publicis-media-4490101781",
+"posted_at": "2026-12-08T15:01Z",
+"found_at": "2026-12-08T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Temporary"
+},
+{
+"id": "4500000065",
+"source": "LinkedIn",
+"title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
+"company": "Langan Engineering & Environmental Services",
+"location": "Cincinnati, OH",
+"url": "https://www.linkedin.com/jobs/view/intern-co-op-%E2%80%93-site-civil-engineering-summer-2027-at-langan-engineering-environmental-services-4500000065",
+"posted_at": "2026-12-08T14:56Z",
+"found_at": "2026-12-08T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4499884495",
+"source": "LinkedIn",
+"title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
+"company": "Langan Engineering & Environmental Services",
+"location": "Columbus, OH",
+"url": "https://www.linkedin.com/jobs/view/intern-co-op-%E2%80%93-site-civil-engineering-summer-2027-at-langan-engineering-environmental-services-4499884495",
+"posted_at": "2026-12-08T14:54Z",
+"found_at": "2026-12-08T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4492930858",
+"source": "LinkedIn",
+"title": "Human Resources/Benefits Intern - Summer 2027",
+"company": "Marquette Transportation Company, LLC",
+"location": "Paducah, KY",
+"url": "https://www.linkedin.com/jobs/view/human-resources-benefits-intern-summer-2027-at-marquette-transportation-company-llc-4492930858",
+"posted_at": "2026-12-08T14:54Z",
+"found_at": "2026-12-08T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4470211196",
+"source": "LinkedIn",
+"title": "2027 Group Benefit Solutions (GBS) - Service Operations Strategy & Planning Intern",
+"company": "New York Life",
+"location": "Philadelphia, PA",
+"url": "https://www.linkedin.com/jobs/view/2027-group-benefit-solutions-gbs-service-operations-strategy-planning-intern-at-new-york-life-4470211196",
+"posted_at": "2026-12-08T14:28Z",
+"found_at": "2026-12-08T15:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "6b16e20f9f42096f7bd8fef1",
+"source": "Jobright",
+"title": "2027 Group Benefit Solutions (GBS) - Service Operations Strategy & Planning Intern",
+"company": "New York Life",
+"location": "Philadelphia, PA",
+"url": "https://jobs.newyorklife.com/job/Philadelphia-2027-Group-Benefit-Solutions-%28GBS%29-Service-Operations-Strategy-&-Planning-Intern-PA-19019/1432180900/",
+"posted_at": "2026-12-08T14:28Z",
+"found_at": "2026-12-08T15:08Z",
+"score": 85,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
+},
 {
 "id": "6b180dcdf28a70c909494e5d",
 "source": "Jobright",
@@ -7581,8 +7679,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Volunteer"
 },
 {
 "id": "4495729666",
@@ -40966,184 +41064,6 @@
 "degree": "Master's",
 "work_auth": "Sponsorship available",
 "work_model": "Hybrid",
-"employment": "Internship"
-},
-{
-"id": "4474632192",
-"source": "LinkedIn",
-"title": "Risk Consultant Intern - Summer 2027 - Sacramento, California/Bay Area",
-"company": "Federated Insurance",
-"location": "Greater Sacramento",
-"url": "https://www.linkedin.com/jobs/view/risk-consultant-intern-summer-2027-sacramento-california-bay-area-at-federated-insurance-4474632192",
-"posted_at": "2026-11-17T15:07Z",
-"found_at": "2026-11-17T15:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4474646946",
-"source": "LinkedIn",
-"title": "Risk Consultant Intern - Summer 2027 - Dallas - Fort Worth Metroplex, Texas",
-"company": "Federated Insurance",
-"location": "Dallas, TX",
-"url": "https://www.linkedin.com/jobs/view/risk-consultant-intern-summer-2027-dallas-fort-worth-metroplex-texas-at-federated-insurance-4474646946",
-"posted_at": "2026-11-17T15:07Z",
-"found_at": "2026-11-17T15:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4483742701",
-"source": "LinkedIn",
-"title": "Presales Engineering Intern- Summer 2027 Internship",
-"company": "Motorola Solutions",
-"location": "Chicago, IL",
-"url": "https://www.linkedin.com/jobs/view/presales-engineering-intern-summer-2027-internship-at-motorola-solutions-4483742701",
-"posted_at": "2026-11-17T15:07Z",
-"found_at": "2026-11-17T15:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4467042240",
-"source": "LinkedIn",
-"title": "Intern/Co-op - HES&S Environmental (Summer 2027)",
-"company": "Marathon Petroleum Corporation",
-"location": "Garyville, LA",
-"url": "https://www.linkedin.com/jobs/view/intern-co-op-hes-s-environmental-summer-2027-at-marathon-petroleum-corporation-4467042240",
-"posted_at": "2026-11-17T15:07Z",
-"found_at": "2026-11-17T15:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4490446814",
-"source": "LinkedIn",
-"title": "Business Analyst Intern",
-"company": "Future Mode",
-"location": "Richmond, VA",
-"url": "https://www.linkedin.com/jobs/view/business-analyst-intern-at-future-mode-4490446814",
-"posted_at": "2026-11-17T15:07Z",
-"found_at": "2026-11-17T15:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4490454700",
-"source": "LinkedIn",
-"title": "Security Analyst Intern",
-"company": "TechMore",
-"location": "Chicago, IL",
-"url": "https://www.linkedin.com/jobs/view/security-analyst-intern-at-techmore-4490454700",
-"posted_at": "2026-11-17T15:07Z",
-"found_at": "2026-11-17T15:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4490434355",
-"source": "LinkedIn",
-"title": "Marketing Graduate Internship",
-"company": "VoltEdge Pro Systems",
-"location": "Dallas, TX",
-"url": "https://www.linkedin.com/jobs/view/marketing-graduate-internship-at-voltedge-pro-systems-4490434355",
-"posted_at": "2026-11-17T15:07Z",
-"found_at": "2026-11-17T15:07Z",
-"score": null,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4467045275",
-"source": "LinkedIn",
-"title": "Intern/Co-op - HES&S Environmental (Summer 2027)",
-"company": "Marathon Petroleum Corporation",
-"location": "Findlay, OH",
-"url": "https://www.linkedin.com/jobs/view/intern-co-op-hes-s-environmental-summer-2027-at-marathon-petroleum-corporation-4467045275",
-"posted_at": "2026-11-17T15:07Z",
-"found_at": "2026-11-17T15:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4483580719",
-"source": "LinkedIn",
-"title": "Public Affairs Intern",
-"company": "Gift of Life Donor Program",
-"location": "Pennsylvania, United States",
-"url": "https://www.linkedin.com/jobs/view/public-affairs-intern-at-gift-of-life-donor-program-4483580719",
-"posted_at": "2026-11-17T15:07Z",
-"found_at": "2026-11-17T15:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Internship"
-},
-{
-"id": "4490450644",
-"source": "LinkedIn",
-"title": "Capabilities and Innovation Intern",
-"company": "Avynera Studios",
-"location": "Mayfield, NY",
-"url": "https://www.linkedin.com/jobs/view/capabilities-and-innovation-intern-at-avynera-studios-4490450644",
-"posted_at": "2026-11-17T15:07Z",
-"found_at": "2026-11-17T15:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
 "employment": "Internship"
 },
 {
