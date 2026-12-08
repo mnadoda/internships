@@ -1,7 +1,23 @@
 {
-"generated_at": "2026-12-08T21:12Z",
-"count": 2353,
+"generated_at": "2026-12-08T22:11Z",
+"count": 2354,
 "jobs": [
+{
+"id": "6b18753d125a56f8b6ca3a35",
+"source": "Jobright",
+"title": "Strategic Integration Intern",
+"company": "Ascension",
+"location": "United States",
+"url": "https://jobs.ascension.org/us/en/job/AHEAHUUS17584EXTERNALENUS/strategic-integration-intern",
+"posted_at": "2026-12-08T21:23Z",
+"found_at": "2026-12-08T22:07Z",
+"score": 88,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Remote",
+"employment": "Internship"
+},
 {
 "id": "4497416041",
 "source": "LinkedIn",
@@ -7840,11 +7856,14 @@
 "posted_at": "2026-12-03T23:06Z",
 "found_at": "2026-12-03T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4497356065",
@@ -7962,11 +7981,13 @@
 "posted_at": "2026-12-03T22:15Z",
 "found_at": "2026-12-03T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "6b11e92c59467c9f3c0979e0",
