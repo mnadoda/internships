@@ -1,7 +1,90 @@
 {
-"generated_at": "2026-12-08T19:15Z",
-"count": 2349,
+"generated_at": "2026-12-08T20:12Z",
+"count": 2351,
 "jobs": [
+{
+"id": "4500000544",
+"source": "LinkedIn",
+"title": "HSE Summer Intern (Dallas, TX)",
+"company": "SevenGen",
+"location": "Dallas, TX",
+"url": "https://www.linkedin.com/jobs/view/hse-summer-intern-dallas-tx-at-sevengen-4500000544",
+"posted_at": "2026-12-08T19:58Z",
+"found_at": "2026-12-08T20:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4497477509",
+"source": "LinkedIn",
+"title": "Customer Success Intern",
+"company": "Elevare Consulting",
+"location": "Milwaukee, WI",
+"url": "https://www.linkedin.com/jobs/view/customer-success-intern-at-elevare-consulting-4497477509",
+"posted_at": "2026-12-08T19:36Z",
+"found_at": "2026-12-08T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4500051241",
+"source": "LinkedIn",
+"title": "Industrial Sales Intern | Summer 2027",
+"company": "Van Meter Inc.",
+"location": "Cottage Grove, MN",
+"url": "https://www.linkedin.com/jobs/view/industrial-sales-intern-summer-2027-at-van-meter-inc-4500051241",
+"posted_at": "2026-12-08T19:19Z",
+"found_at": "2026-12-08T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4499030178",
+"source": "LinkedIn",
+"title": "Software Development Co-Op - Summer 2027",
+"company": "Medpace",
+"location": "Cincinnati, OH",
+"url": "https://www.linkedin.com/jobs/view/software-development-co-op-summer-2027-at-medpace-4499030178",
+"posted_at": "2026-12-08T19:07Z",
+"found_at": "2026-12-08T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4499032494",
+"source": "LinkedIn",
+"title": "Summer 2027 Intern, Epidemiology (Remote)",
+"company": "Vertex Pharmaceuticals",
+"location": "Boston, MA",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-intern-epidemiology-remote-at-vertex-pharmaceuticals-4499032494",
+"posted_at": "2026-12-08T19:07Z",
+"found_at": "2026-12-08T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": ""
+},
 {
 "id": "4500030921",
 "source": "LinkedIn",
@@ -40842,61 +40925,6 @@
 "work_auth": "Not specified",
 "work_model": "Remote",
 "employment": "Part-time"
-},
-{
-"id": "4483735928",
-"source": "LinkedIn",
-"title": "Summer Internship - Aftersales Process Analytics",
-"company": "PACCAR Parts",
-"location": "Lewisville, TX",
-"url": "https://www.linkedin.com/jobs/view/summer-internship-aftersales-process-analytics-at-paccar-parts-4483735928",
-"posted_at": "2026-11-17T20:07Z",
-"found_at": "2026-11-17T20:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4483734971",
-"source": "LinkedIn",
-"title": "Presales Systems Engineer - Summer 2027 Internship",
-"company": "Motorola Solutions",
-"location": "Brentwood, TN",
-"url": "https://www.linkedin.com/jobs/view/presales-systems-engineer-summer-2027-internship-at-motorola-solutions-4483734971",
-"posted_at": "2026-11-17T20:07Z",
-"found_at": "2026-11-17T20:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4465239801",
-"source": "LinkedIn",
-"title": "Human Resources Intern",
-"company": "Greenheck Group",
-"location": "Minneapolis, MN",
-"url": "https://www.linkedin.com/jobs/view/human-resources-intern-at-greenheck-group-4465239801",
-"posted_at": "2026-11-17T20:07Z",
-"found_at": "2026-11-17T20:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
 },
 {
 "id": "6afcea0994232f5ac42d330a",
