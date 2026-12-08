@@ -1,7 +1,141 @@
 {
-"generated_at": "2026-12-08T13:10Z",
-"count": 2355,
+"generated_at": "2026-12-08T14:13Z",
+"count": 2363,
 "jobs": [
+{
+"id": "6b180dcdf28a70c909494e5d",
+"source": "Jobright",
+"title": "2027 - AI and People Transformation Intern, NYC",
+"company": "MongoDB",
+"location": "New York, NY",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+"posted_at": "2026-12-08T14:01Z",
+"found_at": "2026-12-08T14:08Z",
+"score": 76,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
+},
+{
+"id": "4457374185",
+"source": "LinkedIn",
+"title": "Electrical Engineering (ESSP) Intern - Summer 2027",
+"company": "WSP in the U.S.",
+"location": "Freeport, ME",
+"url": "https://www.linkedin.com/jobs/view/electrical-engineering-essp-intern-summer-2027-at-wsp-in-the-u-s-4457374185",
+"posted_at": "2026-12-08T14:00Z",
+"found_at": "2026-12-08T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4473697077",
+"source": "LinkedIn",
+"title": "Intern - Field Engineer",
+"company": "MasTec Clean Energy & Infrastructure",
+"location": "Terre Haute, IN",
+"url": "https://www.linkedin.com/jobs/view/intern-field-engineer-at-mastec-clean-energy-infrastructure-4473697077",
+"posted_at": "2026-12-08T13:18Z",
+"found_at": "2026-12-08T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4490139939",
+"source": "LinkedIn",
+"title": "New Product Introduction (NPI) Specialist Summer Intern",
+"company": "Nokia",
+"location": "Coppell, TX",
+"url": "https://www.linkedin.com/jobs/view/new-product-introduction-npi-specialist-summer-intern-at-nokia-4490139939",
+"posted_at": "2026-12-08T13:07Z",
+"found_at": "2026-12-08T14:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"PhD"
+],
+"degree": "Bachelor's or PhD",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4490164098",
+"source": "LinkedIn",
+"title": "Treasury Intern, Summer 2027",
+"company": "Inspire",
+"location": "Atlanta, GA",
+"url": "https://www.linkedin.com/jobs/view/treasury-intern-summer-2027-at-inspire-4490164098",
+"posted_at": "2026-12-08T13:07Z",
+"found_at": "2026-12-08T14:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Volunteer"
+},
+{
+"id": "4483571886",
+"source": "LinkedIn",
+"title": "2027 TFC Summer Internship - Event & Exhibit Services",
+"company": "Freeman Company",
+"location": "Las Vegas, NV",
+"url": "https://www.linkedin.com/jobs/view/2027-tfc-summer-internship-event-exhibit-services-at-freeman-company-4483571886",
+"posted_at": "2026-12-08T13:07Z",
+"found_at": "2026-12-08T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4466495977",
+"source": "LinkedIn",
+"title": "Agronomy Sales Intern",
+"company": "CHS Inc.",
+"location": "Bridgewater, SD",
+"url": "https://www.linkedin.com/jobs/view/agronomy-sales-intern-at-chs-inc-4466495977",
+"posted_at": "2026-12-08T13:07Z",
+"found_at": "2026-12-08T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4490163672",
+"source": "LinkedIn",
+"title": "Intern - Enterprise Risk Management",
+"company": "Bread Financial",
+"location": "Columbus, OH",
+"url": "https://www.linkedin.com/jobs/view/intern-enterprise-risk-management-at-bread-financial-4490163672",
+"posted_at": "2026-12-08T13:07Z",
+"found_at": "2026-12-08T14:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "6b17f111f28a70c909494709",
 "source": "Jobright",
@@ -7341,11 +7475,13 @@
 "posted_at": "2026-12-03T22:03Z",
 "found_at": "2026-12-03T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4497344382",
@@ -7423,11 +7559,14 @@
 "posted_at": "2026-12-03T21:55Z",
 "found_at": "2026-12-03T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4495726765",
@@ -7455,11 +7594,13 @@
 "posted_at": "2026-12-03T21:17Z",
 "found_at": "2026-12-03T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4498246446",
