@@ -1,7 +1,109 @@
 {
-"generated_at": "2026-12-08T17:11Z",
-"count": 2350,
+"generated_at": "2026-12-08T18:12Z",
+"count": 2356,
 "jobs": [
+{
+"id": "4500025729",
+"source": "LinkedIn",
+"title": "AI & Employee Experience Internship",
+"company": "Heaven Hill Brands",
+"location": "Louisville, KY",
+"url": "https://www.linkedin.com/jobs/view/ai-employee-experience-internship-at-heaven-hill-brands-4500025729",
+"posted_at": "2026-12-08T18:06Z",
+"found_at": "2026-12-08T18:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Volunteer"
+},
+{
+"id": "4500033186",
+"source": "LinkedIn",
+"title": "AI Ecosystem Sales Associate Intern",
+"company": "Bloom Energy",
+"location": "San Jose, CA",
+"url": "https://www.linkedin.com/jobs/view/ai-ecosystem-sales-associate-intern-at-bloom-energy-4500033186",
+"posted_at": "2026-12-08T18:05Z",
+"found_at": "2026-12-08T18:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Sponsorship available",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4497481014",
+"source": "LinkedIn",
+"title": "2027 Summer Internship Program: Trial Equity & Representation Intern",
+"company": "Takeda",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-internship-program-trial-equity-representation-intern-at-takeda-4497481014",
+"posted_at": "2026-12-08T18:04Z",
+"found_at": "2026-12-08T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4497462635",
+"source": "LinkedIn",
+"title": "2027 Summer Internship Program: Trial Equity & Representation Intern",
+"company": "Takeda",
+"location": "Boston, MA",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-internship-program-trial-equity-representation-intern-at-takeda-4497462635",
+"posted_at": "2026-12-08T18:04Z",
+"found_at": "2026-12-08T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4483773060",
+"source": "LinkedIn",
+"title": "HR Undergraduate Intern - People Org",
+"company": "Zillow",
+"location": "Seattle, WA",
+"url": "https://www.linkedin.com/jobs/view/hr-undergraduate-intern-people-org-at-zillow-4483773060",
+"posted_at": "2026-12-08T17:28Z",
+"found_at": "2026-12-08T18:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4490172044",
+"source": "LinkedIn",
+"title": "Intern II (Creative Services)",
+"company": "Erie Insurance Group",
+"location": "Erie, PA",
+"url": "https://www.linkedin.com/jobs/view/intern-ii-creative-services-at-erie-insurance-group-4490172044",
+"posted_at": "2026-12-08T17:14Z",
+"found_at": "2026-12-08T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4491545144",
 "source": "LinkedIn",
@@ -7496,7 +7598,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4498260610",
@@ -7540,11 +7642,14 @@
 "posted_at": "2026-12-03T22:42Z",
 "found_at": "2026-12-03T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Remote",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4497346529",
@@ -7556,11 +7661,13 @@
 "posted_at": "2026-12-03T22:42Z",
 "found_at": "2026-12-03T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4498264031",
@@ -7607,11 +7714,13 @@
 "posted_at": "2026-12-03T22:15Z",
 "found_at": "2026-12-03T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4498246855",
@@ -7673,11 +7782,13 @@
 "posted_at": "2026-12-03T22:05Z",
 "found_at": "2026-12-03T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4498236896",
