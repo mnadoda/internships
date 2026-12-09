@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-09T01:11Z",
-"count": 2357,
+"generated_at": "2026-12-09T02:10Z",
+"count": 2347,
 "jobs": [
 {
 "id": "4497902561",
@@ -7969,11 +7969,13 @@
 "posted_at": "2026-12-04T00:02Z",
 "found_at": "2026-12-04T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "6b1361c88871bada0e2824db",
@@ -40803,168 +40805,6 @@
 "employment": "Internship"
 },
 {
-"id": "4491780832",
-"source": "LinkedIn",
-"title": "Process Engineering Intern",
-"company": "TTM Technologies",
-"location": "Stafford, CT",
-"url": "https://www.linkedin.com/jobs/view/process-engineering-intern-at-ttm-technologies-4491780832",
-"posted_at": "2026-11-18T01:13Z",
-"found_at": "2026-11-18T02:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4491774734",
-"source": "LinkedIn",
-"title": "Summer 2027 Graduate Internship - Consumer Affairs Examiner",
-"company": "Federal Reserve Bank of Minneapolis",
-"location": "Minneapolis, MN",
-"url": "https://www.linkedin.com/jobs/view/summer-2027-graduate-internship-consumer-affairs-examiner-at-federal-reserve-bank-of-minneapolis-4491774734",
-"posted_at": "2026-11-18T01:07Z",
-"found_at": "2026-11-18T02:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4483674744",
-"source": "LinkedIn",
-"title": "Spring & Summer 2027 Cybersecurity Engineer Co-op",
-"company": "Peraton",
-"location": "San Diego, CA",
-"url": "https://www.linkedin.com/jobs/view/spring-summer-2027-cybersecurity-engineer-co-op-at-peraton-4483674744",
-"posted_at": "2026-11-18T01:07Z",
-"found_at": "2026-11-18T02:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4491768781",
-"source": "LinkedIn",
-"title": "Intern, Marine Asset Management (CCL)",
-"company": "Carnival Cruise Line",
-"location": "Miami, FL",
-"url": "https://www.linkedin.com/jobs/view/intern-marine-asset-management-ccl-at-carnival-cruise-line-4491768781",
-"posted_at": "2026-11-18T01:07Z",
-"found_at": "2026-11-18T02:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4491789459",
-"source": "LinkedIn",
-"title": "Summer Biotechnology Internship 2027",
-"company": "Cresilon",
-"location": "Brooklyn, NY",
-"url": "https://www.linkedin.com/jobs/view/summer-biotechnology-internship-2027-at-cresilon-4491789459",
-"posted_at": "2026-11-18T01:07Z",
-"found_at": "2026-11-18T02:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Temporary"
-},
-{
-"id": "4491775393",
-"source": "LinkedIn",
-"title": "Intern, Data Analytics (CCL)",
-"company": "Carnival Cruise Line",
-"location": "Miami, FL",
-"url": "https://www.linkedin.com/jobs/view/intern-data-analytics-ccl-at-carnival-cruise-line-4491775393",
-"posted_at": "2026-11-18T01:07Z",
-"found_at": "2026-11-18T02:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4491780576",
-"source": "LinkedIn",
-"title": "Internship - Field Service Engineer",
-"company": "ASML",
-"location": "Albany, NY",
-"url": "https://www.linkedin.com/jobs/view/internship-field-service-engineer-at-asml-4491780576",
-"posted_at": "2026-11-18T01:07Z",
-"found_at": "2026-11-18T02:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4491778301",
-"source": "LinkedIn",
-"title": "Intern, Global Travel Sourcing",
-"company": "Carnival Corporation",
-"location": "Miami, FL",
-"url": "https://www.linkedin.com/jobs/view/intern-global-travel-sourcing-at-carnival-corporation-4491778301",
-"posted_at": "2026-11-18T01:07Z",
-"found_at": "2026-11-18T02:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4490835001",
-"source": "LinkedIn",
-"title": "AI Research Launch Intern",
-"company": "CrowdStrike",
-"location": "Austin, TX",
-"url": "https://www.linkedin.com/jobs/view/ai-research-launch-intern-at-crowdstrike-4490835001",
-"posted_at": "2026-11-18T01:07Z",
-"found_at": "2026-11-18T02:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
 "id": "6afde3a38cffea7c97c8de71",
 "source": "Jobright",
 "title": "Summer NetSuite Implementation Intern",
@@ -40978,22 +40818,6 @@
 "degree": "Not specified",
 "work_auth": "Sponsorship available",
 "work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "6afce4e7e8a9612f4e0dcc8c",
-"source": "Jobright",
-"title": "Newmark Management Consulting Intern",
-"company": "Newmark",
-"location": "Cleveland, OH",
-"url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/250561",
-"posted_at": "2026-11-18T00:55Z",
-"found_at": "2026-11-18T02:07Z",
-"score": 80,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
 "employment": "Internship"
 },
 {
