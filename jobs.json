@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-09T15:11Z",
-"count": 2315,
+"generated_at": "2026-12-09T16:11Z",
+"count": 2314,
 "jobs": [
 {
 "id": "4490814565",
@@ -8010,12 +8010,13 @@
 "found_at": "2026-12-04T07:07Z",
 "score": null,
 "degrees": [
-"Bachelor's"
+"Bachelor's",
+"Master's"
 ],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4498286773",
@@ -8091,11 +8092,13 @@
 "posted_at": "2026-12-04T05:02Z",
 "found_at": "2026-12-04T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4495767913",
@@ -8175,11 +8178,13 @@
 "posted_at": "2026-12-04T04:46Z",
 "found_at": "2026-12-04T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4498292259",
@@ -40196,24 +40201,6 @@
 "degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "6afdc07af3e7976cc6108450",
-"source": "Jobright",
-"title": "Corporate Strategy Undergraduate Intern",
-"company": "Dell Technologies",
-"location": "Austin, TX",
-"url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300226",
-"posted_at": "2026-11-18T15:12Z",
-"found_at": "2026-11-18T16:07Z",
-"score": 92,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
 "employment": "Internship"
 },
 {
