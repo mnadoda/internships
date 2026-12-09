@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-09T19:11Z",
-"count": 2301,
+"generated_at": "2026-12-09T20:11Z",
+"count": 2300,
 "jobs": [
 {
 "id": "4483752478",
@@ -7780,7 +7780,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4498519412",
@@ -7874,11 +7874,13 @@
 "posted_at": "2026-12-04T10:45Z",
 "found_at": "2026-12-04T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4464119095",
@@ -40015,22 +40017,6 @@
 "degree": "Not specified",
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6afe014b758942b6422b6737",
-"source": "Jobright",
-"title": "Product & Strategy Intern",
-"company": "American Tower",
-"location": "Woburn, MA",
-"url": "https://hdsn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3035",
-"posted_at": "2026-11-18T19:49Z",
-"found_at": "2026-11-18T20:07Z",
-"score": 79,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Hybrid",
 "employment": "Internship"
 },
 {
