@@ -1,7 +1,143 @@
 {
-"generated_at": "2026-12-09T20:11Z",
-"count": 2300,
+"generated_at": "2026-12-09T21:13Z",
+"count": 2307,
 "jobs": [
+{
+"id": "4498323289",
+"source": "LinkedIn",
+"title": "2027 IT / Cybersecurity Engineer Intern - Chicago, IL",
+"company": "Wealthspire",
+"location": "Chicago, IL",
+"url": "https://www.linkedin.com/jobs/view/2027-it-cybersecurity-engineer-intern-chicago-il-at-wealthspire-4498323289",
+"posted_at": "2026-12-09T20:47Z",
+"found_at": "2026-12-09T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498316482",
+"source": "LinkedIn",
+"title": "2027 Wealthspire IT Innovation Intern - Chicago, IL",
+"company": "Wealthspire",
+"location": "Chicago, IL",
+"url": "https://www.linkedin.com/jobs/view/2027-wealthspire-it-innovation-intern-chicago-il-at-wealthspire-4498316482",
+"posted_at": "2026-12-09T20:31Z",
+"found_at": "2026-12-09T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4499604665",
+"source": "LinkedIn",
+"title": "Reliability Engineering Intern",
+"company": "Ingredion Incorporated",
+"location": "Winston-Salem, NC",
+"url": "https://www.linkedin.com/jobs/view/reliability-engineering-intern-at-ingredion-incorporated-4499604665",
+"posted_at": "2026-12-09T20:21Z",
+"found_at": "2026-12-09T21:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Sponsorship available",
+"work_model": "Not specified",
+"employment": "Volunteer"
+},
+{
+"id": "4499398754",
+"source": "LinkedIn",
+"title": "Logistics & Distribution Intern",
+"company": "Ingredion Incorporated",
+"location": "Westchester, IL",
+"url": "https://www.linkedin.com/jobs/view/logistics-distribution-intern-at-ingredion-incorporated-4499398754",
+"posted_at": "2026-12-09T20:21Z",
+"found_at": "2026-12-09T21:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Volunteer"
+},
+{
+"id": "4499615049",
+"source": "LinkedIn",
+"title": "Claims Accident & Health and Risk Solutions Intern",
+"company": "QBE Insurance",
+"location": "Marblehead, MA",
+"url": "https://www.linkedin.com/jobs/view/claims-accident-health-and-risk-solutions-intern-at-qbe-insurance-4499615049",
+"posted_at": "2026-12-09T20:21Z",
+"found_at": "2026-12-09T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4499397809",
+"source": "LinkedIn",
+"title": "Crop Marketing Intern",
+"company": "QBE Insurance",
+"location": "Council Bluffs, IA",
+"url": "https://www.linkedin.com/jobs/view/crop-marketing-intern-at-qbe-insurance-4499397809",
+"posted_at": "2026-12-09T20:20Z",
+"found_at": "2026-12-09T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4478490734",
+"source": "LinkedIn",
+"title": "Sustainability Intern",
+"company": "DUAL North America",
+"location": "San Diego, CA",
+"url": "https://www.linkedin.com/jobs/view/sustainability-intern-at-dual-north-america-4478490734",
+"posted_at": "2026-12-09T20:07Z",
+"found_at": "2026-12-09T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4431271765",
+"source": "LinkedIn",
+"title": "General Engineering Internship",
+"company": "Hazen and Sawyer",
+"location": "Raleigh, NC",
+"url": "https://www.linkedin.com/jobs/view/general-engineering-internship-at-hazen-and-sawyer-4431271765",
+"posted_at": "2026-12-09T20:07Z",
+"found_at": "2026-12-09T21:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
 {
 "id": "4483752478",
 "source": "LinkedIn",
@@ -7792,11 +7928,14 @@
 "posted_at": "2026-12-04T10:53Z",
 "found_at": "2026-12-04T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4498514605",
@@ -7892,11 +8031,13 @@
 "posted_at": "2026-12-04T10:11Z",
 "found_at": "2026-12-04T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4464108212",
@@ -40001,22 +40142,6 @@
 "degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "6afe0a760324c008a17e3bcf",
-"source": "Jobright",
-"title": "CI Operations Intern - 2027",
-"company": "Orion Services Group",
-"location": "Boulder, CO",
-"url": "https://job-boards.greenhouse.io/embed/job_app?for=oriongroup&token=4730308006",
-"posted_at": "2026-11-18T20:28Z",
-"found_at": "2026-11-18T21:07Z",
-"score": 84,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
 "employment": "Internship"
 },
 {
