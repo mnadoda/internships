@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-08T23:13Z",
-"count": 2352,
+"generated_at": "2026-12-09T00:11Z",
+"count": 2349,
 "jobs": [
+{
+"id": "6b1899f8a54f2b9c74e68d15",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Houston, TX",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-08T23:59Z",
+"found_at": "2026-12-09T00:07Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b1899f9a54f2b9c74e68d16",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-08T23:59Z",
+"found_at": "2026-12-09T00:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "4497491651",
 "source": "LinkedIn",
@@ -40833,83 +40865,6 @@
 "employment": "Internship"
 },
 {
-"id": "4489291995",
-"source": "LinkedIn",
-"title": "2027 Summer Internship - Consulting Intern, Spend Insights & Services",
-"company": "Vizient",
-"location": "Irving, TX",
-"url": "https://www.linkedin.com/jobs/view/2027-summer-internship-consulting-intern-spend-insights-services-at-vizient-4489291995",
-"posted_at": "2026-11-18T00:07Z",
-"found_at": "2026-11-18T00:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"degree": "Bachelor's or Master's or PhD",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4491768275",
-"source": "LinkedIn",
-"title": "Pharmacy Undergraduate Summer Intern",
-"company": "Centene Corporation",
-"location": "Missouri, United States",
-"url": "https://www.linkedin.com/jobs/view/pharmacy-undergraduate-summer-intern-at-centene-corporation-4491768275",
-"posted_at": "2026-11-18T00:07Z",
-"found_at": "2026-11-18T00:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4491783121",
-"source": "LinkedIn",
-"title": "Summer 2027 Business Intelligence Analyst Internship",
-"company": "T-Mobile",
-"location": "New York, NY",
-"url": "https://www.linkedin.com/jobs/view/summer-2027-business-intelligence-analyst-internship-at-t-mobile-4491783121",
-"posted_at": "2026-11-18T00:07Z",
-"found_at": "2026-11-18T00:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4491436787",
-"source": "LinkedIn",
-"title": "Electrical Engineering Intern - Summer 2027 (Portland, OR)",
-"company": "Brown and Caldwell",
-"location": "Portland, OR",
-"url": "https://www.linkedin.com/jobs/view/electrical-engineering-intern-summer-2027-portland-or-at-brown-and-caldwell-4491436787",
-"posted_at": "2026-11-18T00:07Z",
-"found_at": "2026-11-18T00:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
 "id": "6afdecb50cde47528ec10047",
 "source": "Jobright",
 "title": "Portfolio Strategy Intern (MBA)",
@@ -40943,24 +40898,6 @@
 "degree": "Master's",
 "work_auth": "Sponsorship available",
 "work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "6afcea0994232f5ac42d330a",
-"source": "Jobright",
-"title": "Consulting Master's Intern",
-"company": "Kaiser Permanente",
-"location": "Pleasanton, CA",
-"url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=3429583&tz=UTC-05%3A00&tzname=America%2FNew_York",
-"posted_at": "2026-11-17T15:40Z",
-"found_at": "2026-11-18T00:07Z",
-"score": 81,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Sponsorship available",
-"work_model": "Hybrid",
 "employment": "Internship"
 },
 {
