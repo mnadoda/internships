@@ -1,7 +1,44 @@
 {
-"generated_at": "2026-12-09T13:11Z",
-"count": 2323,
+"generated_at": "2026-12-09T14:11Z",
+"count": 2325,
 "jobs": [
+{
+"id": "4490814565",
+"source": "LinkedIn",
+"title": "Summer 2027 Corporate Intern: Rewards, Loyalty and Engagement- Last Mile Delivery",
+"company": "Walmart",
+"location": "Bentonville, AR",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-corporate-intern-rewards-loyalty-and-engagement-last-mile-delivery-at-walmart-4490814565",
+"posted_at": "2026-12-09T13:07Z",
+"found_at": "2026-12-09T14:07Z",
+"score": null,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4499359121",
+"source": "LinkedIn",
+"title": "NFT Optimization in Comsol Internship - Summer 2027",
+"company": "Crosslinked",
+"location": "Bloomington, MN",
+"url": "https://www.linkedin.com/jobs/view/nft-optimization-in-comsol-internship-summer-2027-at-crosslinked-4499359121",
+"posted_at": "2026-12-09T13:07Z",
+"found_at": "2026-12-09T14:07Z",
+"score": null,
+"degrees": [
+"Master's",
+"PhD"
+],
+"degree": "Master's or PhD",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Volunteer"
+},
 {
 "id": "4491444409",
 "source": "LinkedIn",
@@ -8172,11 +8209,13 @@
 "posted_at": "2026-12-04T04:23Z",
 "found_at": "2026-12-04T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4495766728",
