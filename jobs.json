@@ -1,7 +1,95 @@
 {
-"generated_at": "2026-12-09T17:11Z",
-"count": 2306,
+"generated_at": "2026-12-09T18:13Z",
+"count": 2310,
 "jobs": [
+{
+"id": "4498308274",
+"source": "LinkedIn",
+"title": "2027 Summer Internship Program: CCIP Change Management Summer Intern",
+"company": "Takeda",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-internship-program-ccip-change-management-summer-intern-at-takeda-4498308274",
+"posted_at": "2026-12-09T18:05Z",
+"found_at": "2026-12-09T18:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Full-time"
+},
+{
+"id": "4498307320",
+"source": "LinkedIn",
+"title": "2027 Summer Internship Program: CCIP Change Management Summer Intern",
+"company": "Takeda",
+"location": "Boston, MA",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-internship-program-ccip-change-management-summer-intern-at-takeda-4498307320",
+"posted_at": "2026-12-09T18:05Z",
+"found_at": "2026-12-09T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4500423867",
+"source": "LinkedIn",
+"title": "Summer Intern, XQ Institute: Design",
+"company": "Emerson Collective",
+"location": "Oakland, CA",
+"url": "https://www.linkedin.com/jobs/view/summer-intern-xq-institute-design-at-emerson-collective-4500423867",
+"posted_at": "2026-12-09T17:54Z",
+"found_at": "2026-12-09T18:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4497996747",
+"source": "LinkedIn",
+"title": "2027 Summer Intern: Sales - U.S. Southeast",
+"company": "Hubbell Incorporated",
+"location": "Columbia, SC",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-intern-sales-u-s-southeast-at-hubbell-incorporated-4497996747",
+"posted_at": "2026-12-09T17:45Z",
+"found_at": "2026-12-09T18:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Full-time"
+},
+{
+"id": "4497983738",
+"source": "LinkedIn",
+"title": "Category Management Intern",
+"company": "RaceTrac",
+"location": "Atlanta, GA",
+"url": "https://www.linkedin.com/jobs/view/category-management-intern-at-racetrac-4497983738",
+"posted_at": "2026-12-09T17:07Z",
+"found_at": "2026-12-09T18:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "6b12d75c5be91c60e8da2abc",
 "source": "Jobright",
@@ -7779,11 +7867,13 @@
 "posted_at": "2026-12-04T09:59Z",
 "found_at": "2026-12-04T10:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "6b0b63cfa30f88bec139d4bc",
@@ -7831,11 +7921,13 @@
 "posted_at": "2026-12-04T09:47Z",
 "found_at": "2026-12-04T10:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4465600881",
@@ -7847,11 +7939,13 @@
 "posted_at": "2026-12-04T09:40Z",
 "found_at": "2026-12-04T10:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4464930038",
@@ -7863,11 +7957,14 @@
 "posted_at": "2026-12-04T09:33Z",
 "found_at": "2026-12-04T10:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4465602421",
@@ -7879,11 +7976,13 @@
 "posted_at": "2026-12-04T09:10Z",
 "found_at": "2026-12-04T10:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4481120993",
@@ -7895,11 +7994,14 @@
 "posted_at": "2026-12-04T09:09Z",
 "found_at": "2026-12-04T10:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Part-time"
 },
 {
 "id": "4473921898",
@@ -7911,11 +8013,13 @@
 "posted_at": "2026-12-04T09:07Z",
 "found_at": "2026-12-04T10:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4482077927",
@@ -7929,9 +8033,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "6b12726f085aa0770a934358",
@@ -7975,11 +8079,13 @@
 "posted_at": "2026-12-04T06:16Z",
 "found_at": "2026-12-04T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "6abd8449064da25272dfe24a",
@@ -8060,11 +8166,13 @@
 "posted_at": "2026-12-04T06:07Z",
 "found_at": "2026-12-04T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4492731631",
@@ -8076,11 +8184,13 @@
 "posted_at": "2026-12-04T06:07Z",
 "found_at": "2026-12-04T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Volunteer"
 },
 {
 "id": "4498279949",
@@ -8092,11 +8202,13 @@
 "posted_at": "2026-12-04T06:07Z",
 "found_at": "2026-12-04T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4495779346",
@@ -40056,22 +40168,6 @@
 "degree": "Master's",
 "work_auth": "Sponsorship available",
 "work_model": "Hybrid",
-"employment": "Internship"
-},
-{
-"id": "6afde3a38cffea7c97c8de71",
-"source": "Jobright",
-"title": "Summer NetSuite Implementation Intern",
-"company": "Sikich",
-"location": "United States",
-"url": "https://www.ziprecruiter.com/kn/AAL7TP_9cKR-MISXOvdSho-2xOgnmrvcE-qR3H6gUuM0rgQhwcK12SXG94nJ2Bcqjxd-igEPZyHE6C58i-TYmVbPebogSs4BcVdcxjruY0Nq8Fxbj1awVsSNnu5LMcY_wJmN1OXnwoRmSbiNtb7vy2vKbtX96e_qrY3T16OJG64ZXDVzW-P23Gh6EhulLMWLfNi_37VcVKO8xmfdjL-rOaW5qLVVGKqpoJ1GhsvjAbdmRraa0yjKSdFcmFan_Gs9teTlsyxu1KyQ-sj-yKKny517wgvYQmZy2ndlboNCIzxzuRqP_-9TXgb76S2bHDZq58oFF7Z99TtHf8hZPAg8jdkFwsHUAwg64YihygnCg76RnLK6Ca389qrvGl3D7iixuw6eofKe8bS_JkrR7jSkLyPrIwNwZrd7-EIBbhme4B78dPATGEx-WMUd3vB7UJwjP6DXsGY2Mg--1ExCGUYxjAdbm8knm3whiXMWCGT24TmeOMcBcfHQOMNu-So5Dlc?tsid=123468825",
-"posted_at": "2026-11-18T01:03Z",
-"found_at": "2026-11-18T18:07Z",
-"score": 84,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Remote",
 "employment": "Internship"
 },
 {
