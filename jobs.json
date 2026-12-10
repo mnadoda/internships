@@ -1,7 +1,124 @@
 {
-"generated_at": "2026-12-10T00:10Z",
-"count": 2292,
+"generated_at": "2026-12-10T01:11Z",
+"count": 2297,
 "jobs": [
+{
+"id": "4500601206",
+"source": "LinkedIn",
+"title": "Summer 2027 RF Engineering Internship",
+"company": "T-Mobile",
+"location": "Tampa, FL",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-rf-engineering-internship-at-t-mobile-4500601206",
+"posted_at": "2026-12-10T00:42Z",
+"found_at": "2026-12-10T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4498329552",
+"source": "LinkedIn",
+"title": "Leasing Intern (Summer Internship 6/7/2027 - 8/13/2027)",
+"company": "GGP",
+"location": "Frisco, TX",
+"url": "https://www.linkedin.com/jobs/view/leasing-intern-summer-internship-6-7-2027-8-13-2027-at-ggp-4498329552",
+"posted_at": "2026-12-10T00:11Z",
+"found_at": "2026-12-10T01:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4500495071",
+"source": "LinkedIn",
+"title": "Summer 2027 Internship: Tableau Analytics and Business Intelligence",
+"company": "QTS Data Centers",
+"location": "Overland Park, KS",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-internship-tableau-analytics-and-business-intelligence-at-qts-data-centers-4500495071",
+"posted_at": "2026-12-10T00:07Z",
+"found_at": "2026-12-10T01:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4500603001",
+"source": "LinkedIn",
+"title": "WSSI Internship - Virginia Beach, VA",
+"company": "The Davey Tree Expert Company",
+"location": "Virginia Beach, VA",
+"url": "https://www.linkedin.com/jobs/view/wssi-internship-virginia-beach-va-at-the-davey-tree-expert-company-4500603001",
+"posted_at": "2026-12-10T00:07Z",
+"found_at": "2026-12-10T01:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4500485899",
+"source": "LinkedIn",
+"title": "Strategic IT Portfolio Management Intern (Undergraduate Summer 2027)",
+"company": "Centene Corporation",
+"location": "Missouri, United States",
+"url": "https://www.linkedin.com/jobs/view/strategic-it-portfolio-management-intern-undergraduate-summer-2027-at-centene-corporation-4500485899",
+"posted_at": "2026-12-10T00:07Z",
+"found_at": "2026-12-10T01:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4500477971",
+"source": "LinkedIn",
+"title": "Technical Intern, Advanced Analysis Summer 2027",
+"company": "Simpson Gumpertz & Heger (SGH)",
+"location": "Atlanta, GA",
+"url": "https://www.linkedin.com/jobs/view/technical-intern-advanced-analysis-summer-2027-at-simpson-gumpertz-heger-sgh-4500477971",
+"posted_at": "2026-12-10T00:07Z",
+"found_at": "2026-12-10T01:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4500486972",
+"source": "LinkedIn",
+"title": "Commercial Lines Insurance Intern - Summer of 2027",
+"company": "Jewelers Mutual Group",
+"location": "Neenah, WI",
+"url": "https://www.linkedin.com/jobs/view/commercial-lines-insurance-intern-summer-of-2027-at-jewelers-mutual-group-4500486972",
+"posted_at": "2026-12-10T00:07Z",
+"found_at": "2026-12-10T01:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4500464665",
 "source": "LinkedIn",
@@ -8457,6 +8574,22 @@
 "employment": "Full-time"
 },
 {
+"id": "6b122515085aa0770a932a04",
+"source": "Jobright",
+"title": "Product Strategy Intern",
+"company": "REGENT",
+"location": "North Kingstown, RI",
+"url": "https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1/application",
+"posted_at": "2026-12-04T05:51Z",
+"found_at": "2026-12-10T01:07Z",
+"score": 84,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
 "id": "4495779346",
 "source": "LinkedIn",
 "title": "Gas Utilities Intern",
@@ -10069,6 +10202,24 @@
 "work_auth": "Not specified",
 "work_model": "Remote",
 "employment": "Full-time"
+},
+{
+"id": "6b121dc8d9699dd7c0d92062",
+"source": "Jobright",
+"title": "Strategic Operations Intern (Summer 2027 - Masters Degree)",
+"company": "ServiceNow",
+"location": "Santa Clara, CA",
+"url": "https://careers.servicenow.com/jobs/jbr0002914/strategic-operations-intern-summer-2027-masters-degree/?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73",
+"posted_at": "2026-12-03T15:55Z",
+"found_at": "2026-12-10T01:07Z",
+"score": 84,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "6b1190c1ffcc4a68edc4f226",
@@ -39782,76 +39933,6 @@
 "degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Hybrid",
-"employment": "Part-time"
-},
-{
-"id": "4492258358",
-"source": "LinkedIn",
-"title": "Intern - Cybersecurity",
-"company": "Bread Financial",
-"location": "Columbus, OH",
-"url": "https://www.linkedin.com/jobs/view/intern-cybersecurity-at-bread-financial-4492258358",
-"posted_at": "2026-11-19T01:06Z",
-"found_at": "2026-11-19T01:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Volunteer"
-},
-{
-"id": "4492233999",
-"source": "LinkedIn",
-"title": "Summer Intern 2027 - Engineering Automation & Data Analytics",
-"company": "Federal Express Corporation",
-"location": "Miami, FL",
-"url": "https://www.linkedin.com/jobs/view/summer-intern-2027-engineering-automation-data-analytics-at-federal-express-corporation-4492233999",
-"posted_at": "2026-11-19T00:47Z",
-"found_at": "2026-11-19T01:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4492240641",
-"source": "LinkedIn",
-"title": "Risk Solutions Claims Intern - Summer 2027",
-"company": "Great American Insurance Group",
-"location": "Cincinnati, OH",
-"url": "https://www.linkedin.com/jobs/view/risk-solutions-claims-intern-summer-2027-at-great-american-insurance-group-4492240641",
-"posted_at": "2026-11-19T00:37Z",
-"found_at": "2026-11-19T01:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Part-time"
-},
-{
-"id": "4492234861",
-"source": "LinkedIn",
-"title": "Customer Intelligence/Experience Intern - Summer 2027",
-"company": "Great American Insurance Group",
-"location": "Cincinnati, OH",
-"url": "https://www.linkedin.com/jobs/view/customer-intelligence-experience-intern-summer-2027-at-great-american-insurance-group-4492234861",
-"posted_at": "2026-11-19T00:21Z",
-"found_at": "2026-11-19T01:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
 "employment": "Part-time"
 },
 {
