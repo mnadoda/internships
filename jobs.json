@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-10T18:13Z",
-"count": 2303,
+"generated_at": "2026-12-10T19:11Z",
+"count": 2306,
 "jobs": [
+{
+"id": "6b1af6d6c4310730532533a2",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Chicago, IL",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-10T19:00Z",
+"found_at": "2026-12-10T19:07Z",
+"score": 92,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b1af6bb8bc4b81ca059e05d",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-10T19:00Z",
+"found_at": "2026-12-10T19:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "4500881432",
 "source": "LinkedIn",
@@ -3813,6 +3845,22 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
+},
+{
+"id": "6b178865de7588c096cb32a2",
+"source": "Jobright",
+"title": "Category Management Project Intern (TikTok Shop - US Operation) - 2027 Start",
+"company": "TikTok",
+"location": "New York, NY",
+"url": "https://lifeattiktok.com/search/7714684676640884997",
+"posted_at": "2026-12-08T05:21Z",
+"found_at": "2026-12-10T19:07Z",
+"score": 80,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4496834680",
@@ -9070,11 +9118,14 @@
 "posted_at": "2026-12-04T18:40Z",
 "found_at": "2026-12-04T19:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4497563373",
