@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-10T10:12Z",
-"count": 2318,
+"generated_at": "2026-12-10T11:10Z",
+"count": 2309,
 "jobs": [
 {
 "id": "4498399814",
@@ -8756,11 +8756,13 @@
 "posted_at": "2026-12-04T16:56Z",
 "found_at": "2026-12-04T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "4498555387",
@@ -8806,11 +8808,13 @@
 "posted_at": "2026-12-04T16:07Z",
 "found_at": "2026-12-04T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4497530603",
@@ -8895,7 +8899,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4498541446",
@@ -40068,171 +40072,6 @@
 "work_auth": "Authorization required",
 "work_model": "Hybrid",
 "employment": "Part-time"
-},
-{
-"id": "4492415450",
-"source": "LinkedIn",
-"title": "Undergrad Intern - Change Readiness and Organization Effectiveness (Summer 2027)",
-"company": "Amgen",
-"location": "United States",
-"url": "https://www.linkedin.com/jobs/view/undergrad-intern-change-readiness-and-organization-effectiveness-summer-2027-at-amgen-4492415450",
-"posted_at": "2026-11-19T11:04Z",
-"found_at": "2026-11-19T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4482566725",
-"source": "LinkedIn",
-"title": "Power Distribution Intern",
-"company": "TRC Companies, Inc.",
-"location": "Fresno, CA",
-"url": "https://www.linkedin.com/jobs/view/power-distribution-intern-at-trc-companies-inc-4482566725",
-"posted_at": "2026-11-19T10:24Z",
-"found_at": "2026-11-19T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Part-time"
-},
-{
-"id": "4482549288",
-"source": "LinkedIn",
-"title": "Power Distribution Intern",
-"company": "TRC Companies, Inc.",
-"location": "Arlington, TX",
-"url": "https://www.linkedin.com/jobs/view/power-distribution-intern-at-trc-companies-inc-4482549288",
-"posted_at": "2026-11-19T10:22Z",
-"found_at": "2026-11-19T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Part-time"
-},
-{
-"id": "4462567587",
-"source": "LinkedIn",
-"title": "2027 Summer Internships – Supply Chain",
-"company": "Mary Kay Global",
-"location": "Lewisville, TX",
-"url": "https://www.linkedin.com/jobs/view/2027-summer-internships-%E2%80%93-supply-chain-at-mary-kay-global-4462567587",
-"posted_at": "2026-11-19T10:19Z",
-"found_at": "2026-11-19T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "4483849847",
-"source": "LinkedIn",
-"title": "Corporate Trainee Agency - Media Internship",
-"company": "Quad",
-"location": "Chicago, IL",
-"url": "https://www.linkedin.com/jobs/view/corporate-trainee-agency-media-internship-at-quad-4483849847",
-"posted_at": "2026-11-19T10:16Z",
-"found_at": "2026-11-19T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Hybrid",
-"employment": "Volunteer"
-},
-{
-"id": "4457112710",
-"source": "LinkedIn",
-"title": "Risk Management Graduate Intern – Business Summer 2027",
-"company": "Freddie Mac",
-"location": "McLean, VA",
-"url": "https://www.linkedin.com/jobs/view/risk-management-graduate-intern-%E2%80%93-business-summer-2027-at-freddie-mac-4457112710",
-"posted_at": "2026-11-19T10:07Z",
-"found_at": "2026-11-19T11:07Z",
-"score": null,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4457107742",
-"source": "LinkedIn",
-"title": "Risk Management Graduate Intern – Quantitative Summer 2027",
-"company": "Freddie Mac",
-"location": "McLean, VA",
-"url": "https://www.linkedin.com/jobs/view/risk-management-graduate-intern-%E2%80%93-quantitative-summer-2027-at-freddie-mac-4457107742",
-"posted_at": "2026-11-19T10:07Z",
-"found_at": "2026-11-19T11:07Z",
-"score": null,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4465902549",
-"source": "LinkedIn",
-"title": "Quality Internship",
-"company": "Reyes Coca-Cola Bottling",
-"location": "Milwaukee, WI",
-"url": "https://www.linkedin.com/jobs/view/quality-internship-at-reyes-coca-cola-bottling-4465902549",
-"posted_at": "2026-11-19T10:07Z",
-"found_at": "2026-11-19T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Temporary"
-},
-{
-"id": "4462567586",
-"source": "LinkedIn",
-"title": "2027 Summer Internships – Sales Force Support",
-"company": "Mary Kay Global",
-"location": "Dallas, TX",
-"url": "https://www.linkedin.com/jobs/view/2027-summer-internships-%E2%80%93-sales-force-support-at-mary-kay-global-4462567586",
-"posted_at": "2026-11-19T10:07Z",
-"found_at": "2026-11-19T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Onsite",
-"employment": "Internship"
 },
 {
 "id": "6afe3d0b8cffea7c97c9185d",
