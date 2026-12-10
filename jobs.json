@@ -1,7 +1,57 @@
 {
-"generated_at": "2026-12-10T12:11Z",
-"count": 2308,
+"generated_at": "2026-12-10T13:11Z",
+"count": 2312,
 "jobs": [
+{
+"id": "6b1aa26cc431073053250ebe",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Austin, TX",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-10T13:00Z",
+"found_at": "2026-12-10T13:07Z",
+"score": 89,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b1aa2658bc4b81ca059bd2f",
+"source": "Jobright",
+"title": "Fellow Intern",
+"company": "McKinsey & Company",
+"location": "San Jose, CA",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
+"posted_at": "2026-12-10T13:00Z",
+"found_at": "2026-12-10T13:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4474613981",
+"source": "LinkedIn",
+"title": "Risk Consultant Intern - Summer 2027 - Detroit, Michigan",
+"company": "Federated Insurance",
+"location": "Detroit, MI",
+"url": "https://www.linkedin.com/jobs/view/risk-consultant-intern-summer-2027-detroit-michigan-at-federated-insurance-4474613981",
+"posted_at": "2026-12-10T12:25Z",
+"found_at": "2026-12-10T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
 {
 "id": "4491321295",
 "source": "LinkedIn",
@@ -71,6 +121,24 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
+},
+{
+"id": "6ac50444064da25272e143c7",
+"source": "Jobright",
+"title": "2027 MBA Internship - Strategic Project",
+"company": "Hunter Douglas, Inc.",
+"location": "Irvine, CA",
+"url": "https://job-boards.greenhouse.io/embed/job_app?for=hunterdouglas&token=8014482003",
+"posted_at": "2026-12-10T09:15Z",
+"found_at": "2026-12-10T13:07Z",
+"score": 79,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "4492068833",
@@ -8829,8 +8897,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4498552389",
@@ -8882,7 +8950,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4472329156",
