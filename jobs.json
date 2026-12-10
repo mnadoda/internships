@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-10T09:11Z",
-"count": 2316,
+"generated_at": "2026-12-10T10:12Z",
+"count": 2318,
 "jobs": [
+{
+"id": "4498399814",
+"source": "LinkedIn",
+"title": "Cybersecurity Awareness Program Intern - Summer 2027",
+"company": "Idaho National Laboratory",
+"location": "Idaho Falls, ID",
+"url": "https://www.linkedin.com/jobs/view/cybersecurity-awareness-program-intern-summer-2027-at-idaho-national-laboratory-4498399814",
+"posted_at": "2026-12-10T10:02Z",
+"found_at": "2026-12-10T10:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"degree": "Bachelor's or Master's or PhD",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Part-time"
+},
+{
+"id": "4474650008",
+"source": "LinkedIn",
+"title": "Visual Communications Intern (Summer 2027)",
+"company": "Zurn Elkay Water Solutions",
+"location": "Milwaukee, WI",
+"url": "https://www.linkedin.com/jobs/view/visual-communications-intern-summer-2027-at-zurn-elkay-water-solutions-4474650008",
+"posted_at": "2026-12-10T09:57Z",
+"found_at": "2026-12-10T10:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4492068833",
 "source": "LinkedIn",
