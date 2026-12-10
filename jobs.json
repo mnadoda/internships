@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-10T15:11Z",
-"count": 2299,
+"generated_at": "2026-12-10T16:11Z",
+"count": 2302,
 "jobs": [
 {
 "id": "4476395822",
@@ -137,6 +137,22 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
+},
+{
+"id": "6afcc473d86c15318a38e0ac",
+"source": "Jobright",
+"title": "Graduate Intern, Concessions Excellence",
+"company": "APM Terminals",
+"location": "Charlotte, NC",
+"url": "https://maersk.wd3.myworkdayjobs.com/apmt_careers/job/USCNC05---Charlotte---9300-Arrowpoint-Boulevard/Graduate-Intern--Concessions-Excellence_R203266",
+"posted_at": "2026-12-10T11:16Z",
+"found_at": "2026-12-10T16:07Z",
+"score": 86,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4498711739",
@@ -2485,6 +2501,22 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Full-time"
+},
+{
+"id": "6b184838cba916cb1a6356fa",
+"source": "Jobright",
+"title": "Summer Internship - Product & Market Intelligence",
+"company": "PACCAR",
+"location": "Renton, WA",
+"url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/",
+"posted_at": "2026-12-08T22:30Z",
+"found_at": "2026-12-10T16:07Z",
+"score": 89,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4500061913",
@@ -5352,6 +5384,22 @@
 "degree": "Not specified",
 "work_auth": "Sponsorship available",
 "work_model": "Hybrid",
+"employment": "Internship"
+},
+{
+"id": "6b17140f846376c5e53c7f75",
+"source": "Jobright",
+"title": "Intern, Change Acceleration",
+"company": "Constellation Brands New Zealand & Australia",
+"location": "Rochester, NY",
+"url": "https://cbrands.wd5.myworkdayjobs.com/cbi_external_careers/job/Rochester-New-York/Intern--Change-Acceleration_R-41659",
+"posted_at": "2026-12-07T00:00Z",
+"found_at": "2026-12-10T16:07Z",
+"score": 83,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
 "employment": "Internship"
 },
 {
@@ -8789,6 +8837,22 @@
 "employment": "Internship"
 },
 {
+"id": "6b1306f21d0a5ca530b3fe98",
+"source": "Jobright",
+"title": "Marketing Intern",
+"company": "Franklin Electric",
+"location": "Madison, WI",
+"url": "https://franklin-electric.pinpointhq.com/en/postings/b6bad9f3-fe40-420e-928a-cca9fa66480b",
+"posted_at": "2026-12-04T19:32Z",
+"found_at": "2026-12-10T16:07Z",
+"score": 85,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
 "id": "4473998968",
 "source": "LinkedIn",
 "title": "Infrastructure Intern",
@@ -8830,11 +8894,14 @@
 "posted_at": "2026-12-04T18:35Z",
 "found_at": "2026-12-04T19:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4465307418",
@@ -8895,12 +8962,13 @@
 "found_at": "2026-12-04T19:07Z",
 "score": null,
 "degrees": [
-"Bachelor's"
+"Bachelor's",
+"Master's"
 ],
-"degree": "Bachelor's",
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4484382423",
@@ -39872,22 +39940,6 @@
 "posted_at": "2026-11-19T16:09Z",
 "found_at": "2026-11-19T17:07Z",
 "score": 85,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6aff14aeaea17e3f50eacf6b",
-"source": "Jobright",
-"title": "Associate Intern",
-"company": "McKinsey & Company",
-"location": "Atlanta, GA",
-"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/14918",
-"posted_at": "2026-11-19T15:24Z",
-"found_at": "2026-11-19T16:07Z",
-"score": 84,
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Sponsorship available",
