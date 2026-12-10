@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-10T03:12Z",
-"count": 2310,
+"generated_at": "2026-12-10T04:10Z",
+"count": 2312,
 "jobs": [
 {
 "id": "6b1a160e3323ac5e829eb9e6",
@@ -463,6 +463,22 @@
 "employment": ""
 },
 {
+"id": "6b1a1a2b47779124769ad819",
+"source": "Jobright",
+"title": "Business Strategy Intern",
+"company": "Spacelabs Healthcare",
+"location": "Snoqualmie, WA",
+"url": "https://www.osi-systems.jobs/jobs/41043?lang=en-usBusiness+Strategy+Intern&mode=apply&iis=jobright",
+"posted_at": "2026-12-09T23:39Z",
+"found_at": "2026-12-10T04:07Z",
+"score": 88,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
 "id": "6b19ffc98efeb8502719b45f",
 "source": "Jobright",
 "title": "Graduate Internship – Operations and Strategy Management",
@@ -786,6 +802,22 @@
 "work_auth": "Not specified",
 "work_model": "Remote",
 "employment": "Full-time"
+},
+{
+"id": "6b1a1ca2251d77672327dc4a",
+"source": "Jobright",
+"title": "Graduate Internship – Operations and Strategy Management",
+"company": "Idaho National Laboratory",
+"location": "Idaho Falls, ID",
+"url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2497",
+"posted_at": "2026-12-09T17:20Z",
+"found_at": "2026-12-10T04:07Z",
+"score": 79,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4497983738",
