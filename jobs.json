@@ -1,7 +1,41 @@
 {
-"generated_at": "2026-12-10T11:10Z",
-"count": 2309,
+"generated_at": "2026-12-10T12:11Z",
+"count": 2308,
 "jobs": [
+{
+"id": "4491321295",
+"source": "LinkedIn",
+"title": "Customer Service Analyst Intern",
+"company": "Carboline",
+"location": "St Louis, MO",
+"url": "https://www.linkedin.com/jobs/view/customer-service-analyst-intern-at-carboline-4491321295",
+"posted_at": "2026-12-10T11:23Z",
+"found_at": "2026-12-10T12:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4498711739",
+"source": "LinkedIn",
+"title": "Quantum Information Research Intern",
+"company": "Nokia",
+"location": "New Providence, NJ",
+"url": "https://www.linkedin.com/jobs/view/quantum-information-research-intern-at-nokia-4498711739",
+"posted_at": "2026-12-10T11:07Z",
+"found_at": "2026-12-10T12:07Z",
+"score": null,
+"degrees": [
+"PhD"
+],
+"degree": "PhD",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
 {
 "id": "4498399814",
 "source": "LinkedIn",
@@ -1388,6 +1422,24 @@
 "score": 79,
 "degrees": [],
 "degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b1a9173b24cbc6d68328eaa",
+"source": "Jobright",
+"title": "Undergraduate Internship - Operations and Strategy Management",
+"company": "Idaho National Laboratory",
+"location": "Idaho Falls, ID",
+"url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2498",
+"posted_at": "2026-12-09T17:19Z",
+"found_at": "2026-12-10T12:07Z",
+"score": 83,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
 "employment": "Internship"
@@ -40002,76 +40054,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Full-time"
-},
-{
-"id": "4465937066",
-"source": "LinkedIn",
-"title": "IT Cybersecurity Analyst Intern - Summer 2027",
-"company": "Fenner Precision Polymers",
-"location": "Lititz, PA",
-"url": "https://www.linkedin.com/jobs/view/it-cybersecurity-analyst-intern-summer-2027-at-fenner-precision-polymers-4465937066",
-"posted_at": "2026-11-19T12:04Z",
-"found_at": "2026-11-19T12:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4484116975",
-"source": "LinkedIn",
-"title": "Transportation Design Intern - Summer 2027",
-"company": "DOWL",
-"location": "Anchorage, AK",
-"url": "https://www.linkedin.com/jobs/view/transportation-design-intern-summer-2027-at-dowl-4484116975",
-"posted_at": "2026-11-19T11:07Z",
-"found_at": "2026-11-19T12:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4466584143",
-"source": "LinkedIn",
-"title": "Summer 2027 Building Engineering Intern",
-"company": "HDR",
-"location": "Orlando, FL",
-"url": "https://www.linkedin.com/jobs/view/summer-2027-building-engineering-intern-at-hdr-4466584143",
-"posted_at": "2026-11-19T11:07Z",
-"found_at": "2026-11-19T12:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4465798760",
-"source": "LinkedIn",
-"title": "Human Resources Intern",
-"company": "GEICO",
-"location": "Bethesda, MD",
-"url": "https://www.linkedin.com/jobs/view/human-resources-intern-at-geico-4465798760",
-"posted_at": "2026-11-19T11:07Z",
-"found_at": "2026-11-19T12:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Hybrid",
-"employment": "Part-time"
 },
 {
 "id": "6afe3d0b8cffea7c97c9185d",
