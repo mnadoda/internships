@@ -1,7 +1,135 @@
 {
-"generated_at": "2026-12-11T19:10Z",
-"count": 2311,
+"generated_at": "2026-12-11T20:12Z",
+"count": 2306,
 "jobs": [
+{
+"id": "4499183789",
+"source": "LinkedIn",
+"title": "Intern",
+"company": "Swim & Social",
+"location": "California, United States",
+"url": "https://www.linkedin.com/jobs/view/intern-at-swim-social-4499183789",
+"posted_at": "2026-12-11T20:02Z",
+"found_at": "2026-12-11T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501514601",
+"source": "LinkedIn",
+"title": "Intern, Identity and Access Management",
+"company": "The Clearing House",
+"location": "Manhattan, NY",
+"url": "https://www.linkedin.com/jobs/view/intern-identity-and-access-management-at-the-clearing-house-4501514601",
+"posted_at": "2026-12-11T19:24Z",
+"found_at": "2026-12-11T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501513645",
+"source": "LinkedIn",
+"title": "Estimating Intern - Summer 2027",
+"company": "Royal Electric Company",
+"location": "Sacramento, CA",
+"url": "https://www.linkedin.com/jobs/view/estimating-intern-summer-2027-at-royal-electric-company-4501513645",
+"posted_at": "2026-12-11T19:24Z",
+"found_at": "2026-12-11T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501515519",
+"source": "LinkedIn",
+"title": "Intern, Security Engineering",
+"company": "Octaura",
+"location": "New York, United States",
+"url": "https://www.linkedin.com/jobs/view/intern-security-engineering-at-octaura-4501515519",
+"posted_at": "2026-12-11T19:22Z",
+"found_at": "2026-12-11T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501506874",
+"source": "LinkedIn",
+"title": "Estimating Intern - Summer 2027",
+"company": "Royal Electric Company",
+"location": "Dallas, TX",
+"url": "https://www.linkedin.com/jobs/view/estimating-intern-summer-2027-at-royal-electric-company-4501506874",
+"posted_at": "2026-12-11T19:15Z",
+"found_at": "2026-12-11T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4499180790",
+"source": "LinkedIn",
+"title": "Summer Intern, Sustainability",
+"company": "The Port Authority of New York & New Jersey",
+"location": "New York, NY",
+"url": "https://www.linkedin.com/jobs/view/summer-intern-sustainability-at-the-port-authority-of-new-york-new-jersey-4499180790",
+"posted_at": "2026-12-11T19:07Z",
+"found_at": "2026-12-11T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4499190349",
+"source": "LinkedIn",
+"title": "Summer Intern, Climate Resilience & Sustainable Design",
+"company": "The Port Authority of New York & New Jersey",
+"location": "New York, NY",
+"url": "https://www.linkedin.com/jobs/view/summer-intern-climate-resilience-sustainable-design-at-the-port-authority-of-new-york-new-jersey-4499190349",
+"posted_at": "2026-12-11T19:07Z",
+"found_at": "2026-12-11T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501504674",
+"source": "LinkedIn",
+"title": "Product Marketing Intern",
+"company": "TE Connectivity",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/product-marketing-intern-at-te-connectivity-4501504674",
+"posted_at": "2026-12-11T19:07Z",
+"found_at": "2026-12-11T20:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4499177818",
 "source": "LinkedIn",
@@ -10323,11 +10451,13 @@
 "posted_at": "2026-12-05T01:07Z",
 "found_at": "2026-12-05T02:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4491966874",
@@ -10339,11 +10469,13 @@
 "posted_at": "2026-12-05T01:07Z",
 "found_at": "2026-12-05T02:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4497701348",
@@ -10371,11 +10503,14 @@
 "posted_at": "2026-12-05T00:52Z",
 "found_at": "2026-12-05T01:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4498837710",
@@ -10425,9 +10560,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4496163169",
@@ -10492,11 +10627,14 @@
 "posted_at": "2026-12-05T00:07Z",
 "found_at": "2026-12-05T01:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4498824954",
@@ -10508,11 +10646,14 @@
 "posted_at": "2026-12-05T00:07Z",
 "found_at": "2026-12-05T01:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "6b134f2e94d171c12f0e1329",
@@ -39741,232 +39882,6 @@
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
 "employment": "Internship"
-},
-{
-"id": "6b00a01be0dc961959282abf",
-"source": "Jobright",
-"title": "Intern, Business Strategy & Performance Analytics",
-"company": "Holland America Line",
-"location": "Miami, FL",
-"url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/14513",
-"posted_at": "2026-11-20T19:31Z",
-"found_at": "2026-11-20T20:07Z",
-"score": 90,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6b009d153a9a0230ab028f86",
-"source": "Jobright",
-"title": "Intern, Business Strategy & Performance Analytics",
-"company": "Princess Cruises",
-"location": "Miami, FL",
-"url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HAGroup/job/14513",
-"posted_at": "2026-11-20T19:18Z",
-"found_at": "2026-11-20T20:07Z",
-"score": 91,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6b009d06dfa58e4c244dcded",
-"source": "Jobright",
-"title": "Intern, AI-Powered Competitive Intelligence & Revenue Analytics",
-"company": "Princess Cruises",
-"location": "Seattle, WA",
-"url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HAGroup/job/14511",
-"posted_at": "2026-11-20T19:18Z",
-"found_at": "2026-11-20T20:07Z",
-"score": 83,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Hybrid",
-"employment": "Internship"
-},
-{
-"id": "4492975554",
-"source": "LinkedIn",
-"title": "Customer Success Internship- Customer Advocacy & Engagement",
-"company": "FieldPulse",
-"location": "Dallas, TX",
-"url": "https://www.linkedin.com/jobs/view/customer-success-internship-customer-advocacy-engagement-at-fieldpulse-4492975554",
-"posted_at": "2026-11-20T19:07Z",
-"found_at": "2026-11-20T20:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4465916436",
-"source": "LinkedIn",
-"title": "Sustainability Intern",
-"company": "Ocean Spray Cranberries",
-"location": "Lakeville, MA",
-"url": "https://www.linkedin.com/jobs/view/sustainability-intern-at-ocean-spray-cranberries-4465916436",
-"posted_at": "2026-11-20T19:07Z",
-"found_at": "2026-11-20T20:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4492973714",
-"source": "LinkedIn",
-"title": "Customer Success Operation & Automations Intern",
-"company": "FieldPulse",
-"location": "Dallas, TX",
-"url": "https://www.linkedin.com/jobs/view/customer-success-operation-automations-intern-at-fieldpulse-4492973714",
-"posted_at": "2026-11-20T19:07Z",
-"found_at": "2026-11-20T20:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4485267352",
-"source": "LinkedIn",
-"title": "I/O Intern (Summer 2027)",
-"company": "Systems Planning & Analysis",
-"location": "Alexandria, VA",
-"url": "https://www.linkedin.com/jobs/view/i-o-intern-summer-2027-at-systems-planning-analysis-4485267352",
-"posted_at": "2026-11-20T19:07Z",
-"found_at": "2026-11-20T20:07Z",
-"score": null,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4492996150",
-"source": "LinkedIn",
-"title": "Desktop AI Intern - Summer 2027",
-"company": "Great American Insurance Group",
-"location": "Cincinnati, OH",
-"url": "https://www.linkedin.com/jobs/view/desktop-ai-intern-summer-2027-at-great-american-insurance-group-4492996150",
-"posted_at": "2026-11-20T19:07Z",
-"found_at": "2026-11-20T20:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Part-time"
-},
-{
-"id": "4485229050",
-"source": "LinkedIn",
-"title": "Quality Intern (Year-Round)",
-"company": "Schreiber Foods",
-"location": "Green Bay, WI",
-"url": "https://www.linkedin.com/jobs/view/quality-intern-year-round-at-schreiber-foods-4485229050",
-"posted_at": "2026-11-20T19:07Z",
-"found_at": "2026-11-20T20:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Part-time"
-},
-{
-"id": "4456946967",
-"source": "LinkedIn",
-"title": "Internship – Environmental Focus – Engineering or Geology (Hybrid)",
-"company": "Barr Engineering Co.",
-"location": "Minneapolis, MN",
-"url": "https://www.linkedin.com/jobs/view/internship-%E2%80%93-environmental-focus-%E2%80%93-engineering-or-geology-hybrid-at-barr-engineering-co-4456946967",
-"posted_at": "2026-11-20T19:07Z",
-"found_at": "2026-11-20T20:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4485207809",
-"source": "LinkedIn",
-"title": "Innovation Intern - Year Round - Green Bay , WI",
-"company": "Schreiber Foods",
-"location": "Green Bay, WI",
-"url": "https://www.linkedin.com/jobs/view/innovation-intern-year-round-green-bay-wi-at-schreiber-foods-4485207809",
-"posted_at": "2026-11-20T19:07Z",
-"found_at": "2026-11-20T20:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Part-time"
-},
-{
-"id": "4468814259",
-"source": "LinkedIn",
-"title": "Year-Round Intern - Service Management",
-"company": "The Options Clearing Corporation (OCC)",
-"location": "Dallas-Fort Worth Metroplex",
-"url": "https://www.linkedin.com/jobs/view/year-round-intern-service-management-at-the-options-clearing-corporation-occ-4468814259",
-"posted_at": "2026-11-20T19:07Z",
-"found_at": "2026-11-20T20:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Part-time"
-},
-{
-"id": "4492981502",
-"source": "LinkedIn",
-"title": "Area Leader Trainee Intern",
-"company": "7-Eleven",
-"location": "Orlando, FL",
-"url": "https://www.linkedin.com/jobs/view/area-leader-trainee-intern-at-7-eleven-4492981502",
-"posted_at": "2026-11-20T19:07Z",
-"found_at": "2026-11-20T20:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Volunteer"
 },
 {
 "id": "6aee6114caf8e660b87df314",
