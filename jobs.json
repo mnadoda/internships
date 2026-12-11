@@ -1,7 +1,44 @@
 {
-"generated_at": "2026-12-11T12:11Z",
-"count": 2320,
+"generated_at": "2026-12-11T13:11Z",
+"count": 2321,
 "jobs": [
+{
+"id": "4501346616",
+"source": "LinkedIn",
+"title": "Casino Marketing Analytics & AI Automation Intern",
+"company": "Holland America Line",
+"location": "Miami, FL",
+"url": "https://www.linkedin.com/jobs/view/casino-marketing-analytics-ai-automation-intern-at-holland-america-line-4501346616",
+"posted_at": "2026-12-11T12:20Z",
+"found_at": "2026-12-11T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4492461648",
+"source": "LinkedIn",
+"title": "Summer Broking Internship Program – Korean Practice",
+"company": "Howden",
+"location": "New York City Metropolitan Area",
+"url": "https://www.linkedin.com/jobs/view/summer-broking-internship-program-%E2%80%93-korean-practice-at-howden-4492461648",
+"posted_at": "2026-12-11T12:07Z",
+"found_at": "2026-12-11T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
 {
 "id": "4501349497",
 "source": "LinkedIn",
@@ -10165,11 +10202,13 @@
 "posted_at": "2026-12-05T00:13Z",
 "found_at": "2026-12-05T01:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "4496155415",
@@ -10320,7 +10359,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4497575545",
@@ -40118,24 +40157,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Volunteer"
-},
-{
-"id": "6ae378aac3139b475b5ad4f6",
-"source": "Jobright",
-"title": "Strategy and Planning Manager MBA (Intern) - United States",
-"company": "Cisco",
-"location": "San Francisco, CA",
-"url": "https://careers.cisco.com/global/en/job/2024804/strategy-and-planning-manager-mba-intern-united-states",
-"posted_at": "2026-11-20T12:06Z",
-"found_at": "2026-11-20T13:07Z",
-"score": 87,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Sponsorship available",
-"work_model": "Hybrid",
-"employment": "Internship"
 },
 {
 "id": "6aee6114caf8e660b87df314",
