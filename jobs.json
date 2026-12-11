@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-11T18:11Z",
-"count": 2312,
+"generated_at": "2026-12-11T19:10Z",
+"count": 2311,
 "jobs": [
 {
 "id": "4499177818",
@@ -10387,11 +10387,13 @@
 "posted_at": "2026-12-05T00:38Z",
 "found_at": "2026-12-05T01:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4498848243",
@@ -10403,11 +10405,13 @@
 "posted_at": "2026-12-05T00:38Z",
 "found_at": "2026-12-05T01:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4498834570",
@@ -10476,7 +10480,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4496149449",
@@ -39963,22 +39967,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Volunteer"
-},
-{
-"id": "6b0094610f536e0ba7275353",
-"source": "Jobright",
-"title": "Intern, AI-Powered Competitive Intelligence & Revenue Analytics",
-"company": "Carnival Corporation",
-"location": "Seattle, WA",
-"url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14511",
-"posted_at": "2026-11-20T18:41Z",
-"found_at": "2026-11-20T19:07Z",
-"score": 83,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Hybrid",
-"employment": "Internship"
 },
 {
 "id": "6aee6114caf8e660b87df314",
