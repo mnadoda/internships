@@ -1,7 +1,94 @@
 {
-"generated_at": "2026-12-11T15:11Z",
-"count": 2311,
+"generated_at": "2026-12-11T16:12Z",
+"count": 2318,
 "jobs": [
+{
+"id": "6b1c1fb690b92e4d0cd55dd4",
+"source": "Jobright",
+"title": "Business Analyst Intern",
+"company": "McKinsey & Company",
+"location": "Denver, CO",
+"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
+"posted_at": "2026-12-11T16:07Z",
+"found_at": "2026-12-11T16:08Z",
+"score": 93,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4501330995",
+"source": "LinkedIn",
+"title": "Grad Intern - Biostatistics (Summer 2027)",
+"company": "Amgen",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/grad-intern-biostatistics-summer-2027-at-amgen-4501330995",
+"posted_at": "2026-12-11T15:34Z",
+"found_at": "2026-12-11T16:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501374498",
+"source": "LinkedIn",
+"title": "Field Applications Engineer Intern",
+"company": "Renesas Electronics",
+"location": "Bridgewater, NJ",
+"url": "https://www.linkedin.com/jobs/view/field-applications-engineer-intern-at-renesas-electronics-4501374498",
+"posted_at": "2026-12-11T15:29Z",
+"found_at": "2026-12-11T16:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "4484138309",
+"source": "LinkedIn",
+"title": "User Experience Intern",
+"company": "Sonos, Inc.",
+"location": "Seattle, WA",
+"url": "https://www.linkedin.com/jobs/view/user-experience-intern-at-sonos-inc-4484138309",
+"posted_at": "2026-12-11T15:07Z",
+"found_at": "2026-12-11T16:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Full-time"
+},
+{
+"id": "4468243525",
+"source": "LinkedIn",
+"title": "Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Summer 2027)",
+"company": "Marathon Petroleum Corporation",
+"location": "Tulsa, OK",
+"url": "https://www.linkedin.com/jobs/view/intern-co-op-midstream-natural-gas-and-ngl-services-chemical-mechanical-civil-petroleum-electrical-engineering-summer-2027-at-marathon-petroleum-corporation-4468243525",
+"posted_at": "2026-12-11T15:07Z",
+"found_at": "2026-12-11T16:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
 {
 "id": "4501346616",
 "source": "LinkedIn",
@@ -2948,6 +3035,24 @@
 "employment": "Internship"
 },
 {
+"id": "6b1af5fe8a4d453428afe8e6",
+"source": "Jobright",
+"title": "Undergrad Intern - Operations – Cambridge, MA (Summer 2027)",
+"company": "Amgen",
+"location": "Cambridge, MA",
+"url": "https://amgen.wd1.myworkdayjobs.com/careers/job/US---Massachusetts---Cambridge/Undergrad-Intern---Operations---Cambridge--MA--Summer-2027-_R-254515",
+"posted_at": "2026-12-10T00:00Z",
+"found_at": "2026-12-11T16:08Z",
+"score": 90,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
 "id": "6b1a1a2b47779124769ad819",
 "source": "Jobright",
 "title": "Business Strategy Intern",
@@ -3215,6 +3320,22 @@
 "work_auth": "Not specified",
 "work_model": "Onsite",
 "employment": "Full-time"
+},
+{
+"id": "6b1b889862673928271be605",
+"source": "Jobright",
+"title": "Seasonal Hire for Intern in Office of Business Affairs & Strategy",
+"company": "UTHealth Houston",
+"location": "Houston, TX",
+"url": "https://careers.uth.tmc.edu/us/en/job/UHHUHHUS260002QIEXTERNALENUS/seasonal-hire-for-intern-in-office-of-business-affairs-strategy",
+"posted_at": "2026-12-09T18:06Z",
+"found_at": "2026-12-11T16:08Z",
+"score": 90,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "4498308274",
