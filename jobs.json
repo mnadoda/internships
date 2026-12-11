@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T09:14Z",
+"generated_at": "2026-12-11T10:11Z",
 "count": 2321,
 "jobs": [
 {
@@ -10201,11 +10201,14 @@
 "posted_at": "2026-12-04T22:15Z",
 "found_at": "2026-12-04T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Full-time"
 },
 {
 "id": "4497584151",
