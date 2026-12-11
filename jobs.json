@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-11T07:12Z",
-"count": 2314,
+"generated_at": "2026-12-11T08:11Z",
+"count": 2315,
 "jobs": [
 {
 "id": "6b1ba0ce5fc04ceb21a7eda5",
@@ -8158,6 +8158,24 @@
 "employment": ""
 },
 {
+"id": "6a8dbc6ad34f700f87fd57c3",
+"source": "Jobright",
+"title": "MBA Marketing Summer 2027 Intern",
+"company": "UPS",
+"location": "Atlanta, GA",
+"url": "https://hcmportal.wd5.myworkdayjobs.com/search/job/US---UPS-CORPORATE-OFFICES-GACOR/MBA-Marketing-Summer-2027-Intern_R26029690",
+"posted_at": "2026-12-05T23:41Z",
+"found_at": "2026-12-11T08:07Z",
+"score": 82,
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
 "id": "4498943221",
 "source": "LinkedIn",
 "title": "2027 PC Network Support Tech Intern - Roy UT",
@@ -10108,11 +10126,14 @@
 "posted_at": "2026-12-04T22:07Z",
 "found_at": "2026-12-04T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4498591566",
