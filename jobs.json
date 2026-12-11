@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T05:11Z",
+"generated_at": "2026-12-11T06:11Z",
 "count": 2311,
 "jobs": [
 {
@@ -9811,11 +9811,14 @@
 "posted_at": "2026-12-04T22:30Z",
 "found_at": "2026-12-04T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4498823384",
