@@ -1,7 +1,111 @@
 {
-"generated_at": "2026-12-11T08:11Z",
-"count": 2315,
+"generated_at": "2026-12-11T09:14Z",
+"count": 2321,
 "jobs": [
+{
+"id": "4491635448",
+"source": "LinkedIn",
+"title": "Air Handling Product Management & Engineering Intern",
+"company": "Johnson Controls",
+"location": "York, PA",
+"url": "https://www.linkedin.com/jobs/view/air-handling-product-management-engineering-intern-at-johnson-controls-4491635448",
+"posted_at": "2026-12-11T09:04Z",
+"found_at": "2026-12-11T09:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4491635597",
+"source": "LinkedIn",
+"title": "Assurance Intern - Summer 2027 (Norfolk)",
+"company": "BDO USA",
+"location": "Norfolk, VA",
+"url": "https://www.linkedin.com/jobs/view/assurance-intern-summer-2027-norfolk-at-bdo-usa-4491635597",
+"posted_at": "2026-12-11T09:03Z",
+"found_at": "2026-12-11T09:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4500112746",
+"source": "LinkedIn",
+"title": "1919 Internship - Marketing & Growth Team",
+"company": "Remote Hunter",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/1919-internship-marketing-growth-team-at-remote-hunter-4500112746",
+"posted_at": "2026-12-11T08:25Z",
+"found_at": "2026-12-11T09:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4499134160",
+"source": "LinkedIn",
+"title": "Georgia-Pacific Electrical Engineering Internship - Summer 2027 - Brewton, AL",
+"company": "Georgia Pacific",
+"location": "Brewton, AL",
+"url": "https://www.linkedin.com/jobs/view/georgia-pacific-electrical-engineering-internship-summer-2027-brewton-al-at-georgia-pacific-4499134160",
+"posted_at": "2026-12-11T08:07Z",
+"found_at": "2026-12-11T09:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Volunteer"
+},
+{
+"id": "4501332376",
+"source": "LinkedIn",
+"title": "Technical Sales Intern",
+"company": "Captiveaire - Region 114 Western PA",
+"location": "Eagan, MN",
+"url": "https://www.linkedin.com/jobs/view/technical-sales-intern-at-captiveaire-region-114-western-pa-4501332376",
+"posted_at": "2026-12-11T08:07Z",
+"found_at": "2026-12-11T09:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501320568",
+"source": "LinkedIn",
+"title": "Technical Sales Intern - Tampa",
+"company": "Captiveaire - Region 114 Western PA",
+"location": "Tampa, FL",
+"url": "https://www.linkedin.com/jobs/view/technical-sales-intern-tampa-at-captiveaire-region-114-western-pa-4501320568",
+"posted_at": "2026-12-11T08:07Z",
+"found_at": "2026-12-11T09:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "6b1ba0ce5fc04ceb21a7eda5",
 "source": "Jobright",
@@ -10062,11 +10166,14 @@
 "posted_at": "2026-12-04T22:27Z",
 "found_at": "2026-12-04T23:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Contract"
 },
 {
 "id": "4487955559",
