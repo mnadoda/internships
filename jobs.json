@@ -1,7 +1,73 @@
 {
-"generated_at": "2026-12-11T20:12Z",
-"count": 2306,
+"generated_at": "2026-12-11T21:11Z",
+"count": 2309,
 "jobs": [
+{
+"id": "4501519595",
+"source": "LinkedIn",
+"title": "Human Resources Intern (Summer 27')",
+"company": "Evolv Technology",
+"location": "Waltham, MA",
+"url": "https://www.linkedin.com/jobs/view/human-resources-intern-summer-27-at-evolv-technology-4501519595",
+"posted_at": "2026-12-11T20:43Z",
+"found_at": "2026-12-11T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "6b1c5de65ce7b69084d9d957",
+"source": "Jobright",
+"title": "Business Intern - Project Coordinator",
+"company": "Ascension",
+"location": "United States",
+"url": "https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/41604",
+"posted_at": "2026-12-11T20:32Z",
+"found_at": "2026-12-11T21:08Z",
+"score": 83,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Remote",
+"employment": "Internship"
+},
+{
+"id": "4501384999",
+"source": "LinkedIn",
+"title": "Market Research Intern - Summer 2027",
+"company": "Ipsos in US",
+"location": "Washington, DC",
+"url": "https://www.linkedin.com/jobs/view/market-research-intern-summer-2027-at-ipsos-in-us-4501384999",
+"posted_at": "2026-12-11T20:20Z",
+"found_at": "2026-12-11T21:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Internship"
+},
+{
+"id": "4501397561",
+"source": "LinkedIn",
+"title": "Market Research Intern - Summer 2027",
+"company": "Ipsos in US",
+"location": "Cincinnati, OH",
+"url": "https://www.linkedin.com/jobs/view/market-research-intern-summer-2027-at-ipsos-in-us-4501397561",
+"posted_at": "2026-12-11T20:20Z",
+"found_at": "2026-12-11T21:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4499183789",
 "source": "LinkedIn",
@@ -39897,22 +39963,6 @@
 "degree": "Not specified",
 "work_auth": "Sponsorship available",
 "work_model": "Hybrid",
-"employment": "Internship"
-},
-{
-"id": "6afe3d0b8cffea7c97c9185d",
-"source": "Jobright",
-"title": "Newmark Management Consulting Intern",
-"company": "Newmark",
-"location": "Oklahoma State",
-"url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250563",
-"posted_at": "2026-11-19T00:04Z",
-"found_at": "2026-11-20T21:07Z",
-"score": 80,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
 "employment": "Internship"
 }
 ]
