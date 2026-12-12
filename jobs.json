@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T02:10Z",
+"generated_at": "2026-12-12T03:11Z",
 "count": 2283,
 "jobs": [
 {
@@ -10493,9 +10493,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4498853171",
