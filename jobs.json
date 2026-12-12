@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-12T21:11Z",
-"count": 2237,
+"generated_at": "2026-12-12T22:11Z",
+"count": 2228,
 "jobs": [
 {
 "id": "4501728709",
@@ -10798,11 +10798,14 @@
 "posted_at": "2026-12-05T06:07Z",
 "found_at": "2026-12-05T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's",
+"PhD"
+],
+"degree": "Master's or PhD",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4498870476",
@@ -38484,161 +38487,6 @@
 "work_auth": "Not specified",
 "work_model": "Hybrid",
 "employment": "Volunteer"
-},
-{
-"id": "4492315792",
-"source": "LinkedIn",
-"title": "Combination Device Intern",
-"company": "Tech World Networking",
-"location": "Providence, RI",
-"url": "https://www.linkedin.com/jobs/view/combination-device-intern-at-tech-world-networking-4492315792",
-"posted_at": "2026-11-21T22:00Z",
-"found_at": "2026-11-21T22:07Z",
-"score": null,
-"degrees": [
-"Master's",
-"PhD"
-],
-"degree": "Master's or PhD",
-"work_auth": "Authorization required",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "4492323410",
-"source": "LinkedIn",
-"title": "Sales Intern",
-"company": "Kyndrix",
-"location": "Madison, WI",
-"url": "https://www.linkedin.com/jobs/view/sales-intern-at-kyndrix-4492323410",
-"posted_at": "2026-11-21T21:45Z",
-"found_at": "2026-11-21T22:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4492322490",
-"source": "LinkedIn",
-"title": "Entertainment Licensing & Business Development Intern",
-"company": "Brackwell Hiring Network",
-"location": "El Segundo, CA",
-"url": "https://www.linkedin.com/jobs/view/entertainment-licensing-business-development-intern-at-brackwell-hiring-network-4492322490",
-"posted_at": "2026-11-21T21:33Z",
-"found_at": "2026-11-21T22:07Z",
-"score": null,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4493311259",
-"source": "LinkedIn",
-"title": "Township of Hanover Administration Department Internship",
-"company": "Township of Hanover, NJ",
-"location": "Township of Delran, NJ",
-"url": "https://www.linkedin.com/jobs/view/township-of-hanover-administration-department-internship-at-township-of-hanover-nj-4493311259",
-"posted_at": "2026-11-21T21:07Z",
-"found_at": "2026-11-21T22:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Volunteer"
-},
-{
-"id": "4492891908",
-"source": "LinkedIn",
-"title": "GTM Internship",
-"company": "Vent Now",
-"location": "United States",
-"url": "https://www.linkedin.com/jobs/view/gtm-internship-at-vent-now-4492891908",
-"posted_at": "2026-11-21T21:07Z",
-"found_at": "2026-11-21T22:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "4492893985",
-"source": "LinkedIn",
-"title": "Social Media & Creator Partnerships Intern",
-"company": "Electro",
-"location": "New York, NY",
-"url": "https://www.linkedin.com/jobs/view/social-media-creator-partnerships-intern-at-electro-4492893985",
-"posted_at": "2026-11-21T21:07Z",
-"found_at": "2026-11-21T22:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "4493314112",
-"source": "LinkedIn",
-"title": "Sales Intern - Student Athletes",
-"company": "VIRTUALSALES",
-"location": "United States",
-"url": "https://www.linkedin.com/jobs/view/sales-intern-student-athletes-at-virtualsales-4493314112",
-"posted_at": "2026-11-21T21:07Z",
-"found_at": "2026-11-21T22:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "4492325329",
-"source": "LinkedIn",
-"title": "Engineering/Manufacturing Intern",
-"company": "VertoTech",
-"location": "Louisville, KY",
-"url": "https://www.linkedin.com/jobs/view/engineering-manufacturing-intern-at-vertotech-4492325329",
-"posted_at": "2026-11-21T21:07Z",
-"found_at": "2026-11-21T22:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4493309247",
-"source": "LinkedIn",
-"title": "Athlete Sales & Marketing Internship (Remote)",
-"company": "VIRTUALSALES",
-"location": "United States",
-"url": "https://www.linkedin.com/jobs/view/athlete-sales-marketing-internship-remote-at-virtualsales-4493309247",
-"posted_at": "2026-11-21T21:07Z",
-"found_at": "2026-11-21T22:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Internship"
 },
 {
 "id": "6b02206c9378f7b150e11b24",
