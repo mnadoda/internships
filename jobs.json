@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T07:12Z",
+"generated_at": "2026-12-12T08:11Z",
 "count": 2268,
 "jobs": [
 {
@@ -10409,11 +10409,14 @@
 "posted_at": "2026-12-05T04:04Z",
 "found_at": "2026-12-05T04:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Temporary"
 },
 {
 "id": "4497714001",
