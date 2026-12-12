@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-12T12:10Z",
-"count": 2261,
+"generated_at": "2026-12-12T13:11Z",
+"count": 2251,
 "jobs": [
 {
 "id": "4499539946",
@@ -10600,11 +10600,13 @@
 "posted_at": "2026-12-05T04:24Z",
 "found_at": "2026-12-05T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4497703842",
@@ -10792,7 +10794,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4498850331",
@@ -38917,191 +38919,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Volunteer"
-},
-{
-"id": "4476883618",
-"source": "LinkedIn",
-"title": "Low Voltage Technology Internship - Summer 2027",
-"company": "P2S",
-"location": "Long Beach, CA",
-"url": "https://www.linkedin.com/jobs/view/low-voltage-technology-internship-summer-2027-at-p2s-4476883618",
-"posted_at": "2026-11-21T13:00Z",
-"found_at": "2026-11-21T13:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Volunteer"
-},
-{
-"id": "4476889516",
-"source": "LinkedIn",
-"title": "Electrical Engineer Internship - Summer 2027",
-"company": "P2S",
-"location": "San Diego, CA",
-"url": "https://www.linkedin.com/jobs/view/electrical-engineer-internship-summer-2027-at-p2s-4476889516",
-"posted_at": "2026-11-21T13:00Z",
-"found_at": "2026-11-21T13:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Volunteer"
-},
-{
-"id": "4458026897",
-"source": "LinkedIn",
-"title": "Data Analytics Intern - Summer 2027 - IntelliScript",
-"company": "Milliman IntelliScript",
-"location": "Brookfield, WI",
-"url": "https://www.linkedin.com/jobs/view/data-analytics-intern-summer-2027-intelliscript-at-milliman-intelliscript-4458026897",
-"posted_at": "2026-11-21T12:44Z",
-"found_at": "2026-11-21T13:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4493271666",
-"source": "LinkedIn",
-"title": "Intern, Industrial Engineering (CCL)",
-"company": "Carnival Cruise Line",
-"location": "Miami, FL",
-"url": "https://www.linkedin.com/jobs/view/intern-industrial-engineering-ccl-at-carnival-cruise-line-4493271666",
-"posted_at": "2026-11-21T12:21Z",
-"found_at": "2026-11-21T13:07Z",
-"score": null,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4493285280",
-"source": "LinkedIn",
-"title": "Intern, Ancillary Revenue AI & Data Automation",
-"company": "Holland America Line",
-"location": "Miami, FL",
-"url": "https://www.linkedin.com/jobs/view/intern-ancillary-revenue-ai-data-automation-at-holland-america-line-4493285280",
-"posted_at": "2026-11-21T12:21Z",
-"found_at": "2026-11-21T13:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4493281333",
-"source": "LinkedIn",
-"title": "Intern, Business Strategy & Performance Analytics",
-"company": "Holland America Line",
-"location": "Miami, FL",
-"url": "https://www.linkedin.com/jobs/view/intern-business-strategy-performance-analytics-at-holland-america-line-4493281333",
-"posted_at": "2026-11-21T12:21Z",
-"found_at": "2026-11-21T13:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4493287232",
-"source": "LinkedIn",
-"title": "Sustainability Assurance Intern",
-"company": "3R Sustainability",
-"location": "United States",
-"url": "https://www.linkedin.com/jobs/view/sustainability-assurance-intern-at-3r-sustainability-4493287232",
-"posted_at": "2026-11-21T12:07Z",
-"found_at": "2026-11-21T13:07Z",
-"score": null,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Authorization required",
-"work_model": "Remote",
-"employment": "Full-time"
-},
-{
-"id": "4483903320",
-"source": "LinkedIn",
-"title": "Employee Benefits Intern - Summer 2027",
-"company": "IMA Financial Group, Inc.",
-"location": "Overland Park, KS",
-"url": "https://www.linkedin.com/jobs/view/employee-benefits-intern-summer-2027-at-ima-financial-group-inc-4483903320",
-"posted_at": "2026-11-21T12:07Z",
-"found_at": "2026-11-21T13:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4485636817",
-"source": "LinkedIn",
-"title": "Insurance Technology & AI Analytics Intern, Summer 2027",
-"company": "Revantage, A Blackstone Portfolio Company",
-"location": "Chicago, IL",
-"url": "https://www.linkedin.com/jobs/view/insurance-technology-ai-analytics-intern-summer-2027-at-revantage-a-blackstone-portfolio-company-4485636817",
-"posted_at": "2026-11-21T12:07Z",
-"found_at": "2026-11-21T13:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4492301709",
-"source": "LinkedIn",
-"title": "Marketing Graduate Internship.",
-"company": "Synerga Partners",
-"location": "Dallas, TX",
-"url": "https://www.linkedin.com/jobs/view/marketing-graduate-internship-at-synerga-partners-4492301709",
-"posted_at": "2026-11-21T12:07Z",
-"found_at": "2026-11-21T13:07Z",
-"score": null,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
 }
 ]
 }
