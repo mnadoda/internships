@@ -1,7 +1,143 @@
 {
-"generated_at": "2026-12-12T06:11Z",
-"count": 2270,
+"generated_at": "2026-12-12T07:12Z",
+"count": 2268,
 "jobs": [
+{
+"id": "4500038448",
+"source": "LinkedIn",
+"title": "Intern - Advanced Product Development",
+"company": "Cooper Standard",
+"location": "Livonia, MI",
+"url": "https://www.linkedin.com/jobs/view/intern-advanced-product-development-at-cooper-standard-4500038448",
+"posted_at": "2026-12-12T06:35Z",
+"found_at": "2026-12-12T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4499541169",
+"source": "LinkedIn",
+"title": "People and Culture Intern",
+"company": "Valorantum Capital",
+"location": "Houston, TX",
+"url": "https://www.linkedin.com/jobs/view/people-and-culture-intern-at-valorantum-capital-4499541169",
+"posted_at": "2026-12-12T06:29Z",
+"found_at": "2026-12-12T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501560542",
+"source": "LinkedIn",
+"title": "Summer Engineer Intern",
+"company": "Snohomish County PUD",
+"location": "Everett, WA",
+"url": "https://www.linkedin.com/jobs/view/summer-engineer-intern-at-snohomish-county-pud-4501560542",
+"posted_at": "2026-12-12T06:23Z",
+"found_at": "2026-12-12T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4488397708",
+"source": "LinkedIn",
+"title": "Community Engagement Intern- Summer 2027",
+"company": "Arkansas Children's",
+"location": "Little Rock, AR",
+"url": "https://www.linkedin.com/jobs/view/community-engagement-intern-summer-2027-at-arkansas-children-s-4488397708",
+"posted_at": "2026-12-12T06:08Z",
+"found_at": "2026-12-12T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501585686",
+"source": "LinkedIn",
+"title": "Commercial Intern",
+"company": "BioSpace",
+"location": "Bridgewater, NJ",
+"url": "https://www.linkedin.com/jobs/view/commercial-intern-at-biospace-4501585686",
+"posted_at": "2026-12-12T06:07Z",
+"found_at": "2026-12-12T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Volunteer"
+},
+{
+"id": "4501595192",
+"source": "LinkedIn",
+"title": "Summer 2026 Artificial Intelligence/Machine Learning Associate Internship",
+"company": "General Dynamics Information Technology",
+"location": "Falls Church, VA",
+"url": "https://www.linkedin.com/jobs/view/summer-2026-artificial-intelligence-machine-learning-associate-internship-at-general-dynamics-information-technology-4501595192",
+"posted_at": "2026-12-12T06:07Z",
+"found_at": "2026-12-12T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
+},
+{
+"id": "4501579986",
+"source": "LinkedIn",
+"title": "Undergrad Intern  Inclusive Global Health and Impact (Summer 2027)",
+"company": "BioSpace",
+"location": "Thousand Oaks, CA",
+"url": "https://www.linkedin.com/jobs/view/undergrad-intern-inclusive-global-health-and-impact-summer-2027-at-biospace-4501579986",
+"posted_at": "2026-12-12T06:07Z",
+"found_at": "2026-12-12T07:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Volunteer"
+},
+{
+"id": "4501596281",
+"source": "LinkedIn",
+"title": "Student Intern Program, Summer 2027 - Engineering, Architecture, Landscape Architecture, Construction Management, Project Management, and Land Surveying – Public Works (5380) (5381) (5382)",
+"company": "City and County of San Francisco",
+"location": "San Francisco, CA",
+"url": "https://www.linkedin.com/jobs/view/student-intern-program-summer-2027-engineering-architecture-landscape-architecture-construction-management-project-management-and-land-surveying-%E2%80%93-public-works-5380-5381-5382-at-city-and-county-of-san-francisco-4501596281",
+"posted_at": "2026-12-12T06:07Z",
+"found_at": "2026-12-12T07:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "6b1c9e10959ce4f699bfc2a0",
 "source": "Jobright",
@@ -10321,11 +10457,13 @@
 "posted_at": "2026-12-05T04:00Z",
 "found_at": "2026-12-05T04:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4498868214",
@@ -10337,11 +10475,13 @@
 "posted_at": "2026-12-05T03:58Z",
 "found_at": "2026-12-05T04:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "6b138bbb94d171c12f0e2543",
@@ -39093,186 +39233,6 @@
 "degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4493258803",
-"source": "LinkedIn",
-"title": "SI/PI Intern",
-"company": "Etched",
-"location": "San Jose, CA",
-"url": "https://www.linkedin.com/jobs/view/si-pi-intern-at-etched-4493258803",
-"posted_at": "2026-11-21T06:44Z",
-"found_at": "2026-11-21T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4491986914",
-"source": "LinkedIn",
-"title": "Technical sales and Consulting Intern",
-"company": "Wrenfield Staffing Group",
-"location": "Charlotte, NC",
-"url": "https://www.linkedin.com/jobs/view/technical-sales-and-consulting-intern-at-wrenfield-staffing-group-4491986914",
-"posted_at": "2026-11-21T06:23Z",
-"found_at": "2026-11-21T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "4491985865",
-"source": "LinkedIn",
-"title": "Technical Sales & Consulting Intern",
-"company": "Novalyft Media",
-"location": "Chelmsford, MA",
-"url": "https://www.linkedin.com/jobs/view/technical-sales-consulting-intern-at-novalyft-media-4491985865",
-"posted_at": "2026-11-21T06:10Z",
-"found_at": "2026-11-21T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "4491998348",
-"source": "LinkedIn",
-"title": "Data and Analytics Intern",
-"company": "Molex",
-"location": "Lisle, IL",
-"url": "https://www.linkedin.com/jobs/view/data-and-analytics-intern-at-molex-4491998348",
-"posted_at": "2026-11-21T06:07Z",
-"found_at": "2026-11-21T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4493247909",
-"source": "LinkedIn",
-"title": "Hardware Systems Engineering Intern",
-"company": "Aurora",
-"location": "Pittsburgh, PA",
-"url": "https://www.linkedin.com/jobs/view/hardware-systems-engineering-intern-at-aurora-4493247909",
-"posted_at": "2026-11-21T06:07Z",
-"found_at": "2026-11-21T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Volunteer"
-},
-{
-"id": "4493248829",
-"source": "LinkedIn",
-"title": "Intern: Quality Engineer (Summer 2027)",
-"company": "Volvo Group",
-"location": "Hagerstown, MD",
-"url": "https://www.linkedin.com/jobs/view/intern-quality-engineer-summer-2027-at-volvo-group-4493248829",
-"posted_at": "2026-11-21T06:07Z",
-"found_at": "2026-11-21T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4482721252",
-"source": "LinkedIn",
-"title": "Marketing Technology Intern",
-"company": "Guarantee Electrical Company",
-"location": "Denver, CO",
-"url": "https://www.linkedin.com/jobs/view/marketing-technology-intern-at-guarantee-electrical-company-4482721252",
-"posted_at": "2026-11-21T06:07Z",
-"found_at": "2026-11-21T07:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Temporary"
-},
-{
-"id": "4493224344",
-"source": "LinkedIn",
-"title": "Electrical Engineering Intern - Summer 2027",
-"company": "Gentherm",
-"location": "Racine, WI",
-"url": "https://www.linkedin.com/jobs/view/electrical-engineering-intern-summer-2027-at-gentherm-4493224344",
-"posted_at": "2026-11-21T06:07Z",
-"found_at": "2026-11-21T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4493250912",
-"source": "LinkedIn",
-"title": "Graduate Student Intern- Climate Smart (Unclassified) (Part-time) - Energy Department",
-"company": "City of San José",
-"location": "San Jose, CA",
-"url": "https://www.linkedin.com/jobs/view/graduate-student-intern-climate-smart-unclassified-part-time-energy-department-at-city-of-san-jos%C3%A9-4493250912",
-"posted_at": "2026-11-21T06:07Z",
-"found_at": "2026-11-21T07:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Part-time"
-},
-{
-"id": "6b00a3e53a9a0230ab029291",
-"source": "Jobright",
-"title": "Intern, Business Strategy & Performance Analytics",
-"company": "Carnival Corporation",
-"location": "Miami, FL",
-"url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14513",
-"posted_at": "2026-11-20T19:47Z",
-"found_at": "2026-11-21T07:07Z",
-"score": 91,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
 "employment": "Internship"
 }
 ]
