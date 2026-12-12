@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-12T14:10Z",
-"count": 2247,
+"generated_at": "2026-12-12T15:11Z",
+"count": 2240,
 "jobs": [
 {
 "id": "4499539946",
@@ -38713,40 +38713,6 @@
 "employment": "Volunteer"
 },
 {
-"id": "4492310600",
-"source": "LinkedIn",
-"title": "Customer Success Intern",
-"company": "True Northon",
-"location": "Milwaukee, WI",
-"url": "https://www.linkedin.com/jobs/view/customer-success-intern-at-true-northon-4492310600",
-"posted_at": "2026-11-21T15:02Z",
-"found_at": "2026-11-21T15:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4484868825",
-"source": "LinkedIn",
-"title": "2027 Cybersecurity Summer Intern",
-"company": "GCM Grosvenor",
-"location": "Chicago, IL",
-"url": "https://www.linkedin.com/jobs/view/2027-cybersecurity-summer-intern-at-gcm-grosvenor-4484868825",
-"posted_at": "2026-11-21T14:55Z",
-"found_at": "2026-11-21T15:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Volunteer"
-},
-{
 "id": "6ae36eecc3139b475b5acefe",
 "source": "Jobright",
 "title": "2027 Summer Internship Program - CareSource Military and Veterans Intern",
@@ -38761,90 +38727,6 @@
 "work_auth": "Sponsorship available",
 "work_model": "Remote",
 "employment": "Internship"
-},
-{
-"id": "4476816153",
-"source": "LinkedIn",
-"title": "Risk Consultant Intern - Summer 2027 - Hartford, Connecticut",
-"company": "Federated Insurance",
-"location": "Hartford, CT",
-"url": "https://www.linkedin.com/jobs/view/risk-consultant-intern-summer-2027-hartford-connecticut-at-federated-insurance-4476816153",
-"posted_at": "2026-11-21T14:34Z",
-"found_at": "2026-11-21T15:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4460383052",
-"source": "LinkedIn",
-"title": "Intern/Co-op - Refining Electrical Engineering (Summer 2027)",
-"company": "Marathon Petroleum Corporation",
-"location": "Salt Lake City, UT",
-"url": "https://www.linkedin.com/jobs/view/intern-co-op-refining-electrical-engineering-summer-2027-at-marathon-petroleum-corporation-4460383052",
-"posted_at": "2026-11-21T14:29Z",
-"found_at": "2026-11-21T15:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4437695242",
-"source": "LinkedIn",
-"title": "Water Engineer Co-op/Intern",
-"company": "Arcadis",
-"location": "Columbus, OH",
-"url": "https://www.linkedin.com/jobs/view/water-engineer-co-op-intern-at-arcadis-4437695242",
-"posted_at": "2026-11-21T14:27Z",
-"found_at": "2026-11-21T15:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4466613474",
-"source": "LinkedIn",
-"title": "Category Marketing Intern",
-"company": "Graco",
-"location": "Rogers, MN",
-"url": "https://www.linkedin.com/jobs/view/category-marketing-intern-at-graco-4466613474",
-"posted_at": "2026-11-21T14:21Z",
-"found_at": "2026-11-21T15:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4460381075",
-"source": "LinkedIn",
-"title": "Intern/Co-op - Refining Electrical Engineering (Summer 2027)",
-"company": "Marathon Petroleum Corporation",
-"location": "El Paso, TX",
-"url": "https://www.linkedin.com/jobs/view/intern-co-op-refining-electrical-engineering-summer-2027-at-marathon-petroleum-corporation-4460381075",
-"posted_at": "2026-11-21T14:14Z",
-"found_at": "2026-11-21T15:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Full-time"
 }
 ]
 }
