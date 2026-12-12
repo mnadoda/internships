@@ -1,7 +1,23 @@
 {
-"generated_at": "2026-12-12T00:11Z",
+"generated_at": "2026-12-12T01:10Z",
 "count": 2289,
 "jobs": [
+{
+"id": "6b1c9626959ce4f699bfc095",
+"source": "Jobright",
+"title": "Business Intern - Project Management (Winter 2026)",
+"company": "Parsons Corporation",
+"location": "United States",
+"url": "https://parsons.wd5.myworkdayjobs.com/search/job/US---Remote-Any-Location/Business-Intern---Project-Management--Winter-2026-_R189560",
+"posted_at": "2026-12-12T00:24Z",
+"found_at": "2026-12-12T01:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Remote",
+"employment": "Internship"
+},
 {
 "id": "4501519595",
 "source": "LinkedIn",
@@ -39562,22 +39578,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Full-time"
-},
-{
-"id": "6b009fea0f536e0ba7275a4d",
-"source": "Jobright",
-"title": "Intern, AI-Powered Competitive Intelligence & Revenue Analytics",
-"company": "Holland America Line",
-"location": "Seattle, WA",
-"url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/14511",
-"posted_at": "2026-11-21T00:20Z",
-"found_at": "2026-11-21T01:07Z",
-"score": 82,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Hybrid",
-"employment": "Internship"
 },
 {
 "id": "6b00a3e53a9a0230ab029291",
