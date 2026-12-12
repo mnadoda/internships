@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-12T03:11Z",
-"count": 2283,
+"generated_at": "2026-12-12T04:11Z",
+"count": 2273,
 "jobs": [
 {
 "id": "6b1c9e10959ce4f699bfc2a0",
@@ -28,6 +28,22 @@
 "posted_at": "2026-12-12T00:24Z",
 "found_at": "2026-12-12T01:07Z",
 "score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Remote",
+"employment": "Internship"
+},
+{
+"id": "6b1cbcc92e69ff207dfbc9fb",
+"source": "Jobright",
+"title": "Business Intern - Project Coordinator",
+"company": "Ascension",
+"location": "United States",
+"url": "https://jobs.ascension.org/us/en/job/AHEAHUUS41604EXTERNALENUS/business-intern-project-coordinator",
+"posted_at": "2026-12-11T23:49Z",
+"found_at": "2026-12-12T04:07Z",
+"score": 92,
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Sponsorship available",
@@ -10373,7 +10389,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4498847824",
@@ -10510,8 +10526,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4497587786",
@@ -39298,184 +39314,6 @@
 "employment": "Part-time"
 },
 {
-"id": "4492861794",
-"source": "LinkedIn",
-"title": "Outside Sales Intern- Dallas/Ft Worth",
-"company": "LP Building Solutions",
-"location": "Dallas, TX",
-"url": "https://www.linkedin.com/jobs/view/outside-sales-intern-dallas-ft-worth-at-lp-building-solutions-4492861794",
-"posted_at": "2026-11-21T04:07Z",
-"found_at": "2026-11-21T04:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Full-time"
-},
-{
-"id": "4492876212",
-"source": "LinkedIn",
-"title": "Outside Sales Intern- Tampa",
-"company": "LP Building Solutions",
-"location": "Tampa, FL",
-"url": "https://www.linkedin.com/jobs/view/outside-sales-intern-tampa-at-lp-building-solutions-4492876212",
-"posted_at": "2026-11-21T04:07Z",
-"found_at": "2026-11-21T04:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Full-time"
-},
-{
-"id": "4492871317",
-"source": "LinkedIn",
-"title": "Marketing Intern - CH - Student Experience",
-"company": "Aramark",
-"location": "Philadelphia, PA",
-"url": "https://www.linkedin.com/jobs/view/marketing-intern-ch-student-experience-at-aramark-4492871317",
-"posted_at": "2026-11-21T04:00Z",
-"found_at": "2026-11-21T04:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Volunteer"
-},
-{
-"id": "4491996176",
-"source": "LinkedIn",
-"title": "Applied Science Intern",
-"company": "SmartMove Solutions",
-"location": "San Jose, CA",
-"url": "https://www.linkedin.com/jobs/view/applied-science-intern-at-smartmove-solutions-4491996176",
-"posted_at": "2026-11-21T04:00Z",
-"found_at": "2026-11-21T04:07Z",
-"score": null,
-"degrees": [
-"PhD"
-],
-"degree": "PhD",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4491992399",
-"source": "LinkedIn",
-"title": "Spatial Computing Intern - Summer 2027",
-"company": "Idaho National Laboratory",
-"location": "Idaho Falls, ID",
-"url": "https://www.linkedin.com/jobs/view/spatial-computing-intern-summer-2027-at-idaho-national-laboratory-4491992399",
-"posted_at": "2026-11-21T03:59Z",
-"found_at": "2026-11-21T04:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"degree": "Bachelor's or Master's or PhD",
-"work_auth": "Authorization required",
-"work_model": "Remote",
-"employment": "Part-time"
-},
-{
-"id": "4491996187",
-"source": "LinkedIn",
-"title": "Used Fuel Management Department Intern - Summer 2027",
-"company": "Idaho National Laboratory",
-"location": "Idaho Falls, ID",
-"url": "https://www.linkedin.com/jobs/view/used-fuel-management-department-intern-summer-2027-at-idaho-national-laboratory-4491996187",
-"posted_at": "2026-11-21T03:59Z",
-"found_at": "2026-11-21T04:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"degree": "Bachelor's or Master's or PhD",
-"work_auth": "Authorization required",
-"work_model": "Onsite",
-"employment": "Part-time"
-},
-{
-"id": "4493243934",
-"source": "LinkedIn",
-"title": "Environmental Services Intern / Crothall Healthcare, Lifebridge Sinai Hospital",
-"company": "Crothall Healthcare",
-"location": "Baltimore, MD",
-"url": "https://www.linkedin.com/jobs/view/environmental-services-intern-crothall-healthcare-lifebridge-sinai-hospital-at-crothall-healthcare-4493243934",
-"posted_at": "2026-11-21T03:56Z",
-"found_at": "2026-11-21T04:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4492867353",
-"source": "LinkedIn",
-"title": "Marketing Intern",
-"company": "Cerion Consulting Partners",
-"location": "United States",
-"url": "https://www.linkedin.com/jobs/view/marketing-intern-at-cerion-consulting-partners-4492867353",
-"posted_at": "2026-11-21T03:09Z",
-"found_at": "2026-11-21T04:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Full-time"
-},
-{
-"id": "4470960570",
-"source": "LinkedIn",
-"title": "Summer 2027 Electrical/Software Engineering Co-op",
-"company": "Franklin Electric",
-"location": "Fort Wayne, IN",
-"url": "https://www.linkedin.com/jobs/view/summer-2027-electrical-software-engineering-co-op-at-franklin-electric-4470960570",
-"posted_at": "2026-11-21T03:07Z",
-"found_at": "2026-11-21T04:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4492871192",
-"source": "LinkedIn",
-"title": "Arboriculture Internship",
-"company": "Bartlett Tree Experts",
-"location": "Charlottesville, VA",
-"url": "https://www.linkedin.com/jobs/view/arboriculture-internship-at-bartlett-tree-experts-4492871192",
-"posted_at": "2026-11-21T03:07Z",
-"found_at": "2026-11-21T04:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
 "id": "6b00a3e53a9a0230ab029291",
 "source": "Jobright",
 "title": "Intern, Business Strategy & Performance Analytics",
@@ -39489,22 +39327,6 @@
 "degree": "Not specified",
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6aee6114caf8e660b87df314",
-"source": "Jobright",
-"title": "Business Analytics & Strategy Intern",
-"company": "Johns Manville",
-"location": "Denver, CO",
-"url": "https://jm.wd103.myworkdayjobs.com/external/job/Denver-CO-WHQ/Business-Analytics---Strategy-Intern_R26_2002",
-"posted_at": "2026-11-20T00:00Z",
-"found_at": "2026-11-21T04:07Z",
-"score": 93,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Hybrid",
 "employment": "Internship"
 }
 ]
