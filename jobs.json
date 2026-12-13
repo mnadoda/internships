@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T17:10Z",
+"generated_at": "2026-12-13T18:10Z",
 "count": 2199,
 "jobs": [
 {
@@ -10837,11 +10837,13 @@
 "posted_at": "2026-12-05T19:07Z",
 "found_at": "2026-12-05T20:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4464108267",
@@ -10944,7 +10946,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4497764006",
