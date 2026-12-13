@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-13T05:10Z",
-"count": 2218,
+"generated_at": "2026-12-13T06:10Z",
+"count": 2214,
 "jobs": [
 {
 "id": "4501752349",
@@ -10634,11 +10634,14 @@
 "posted_at": "2026-12-05T11:54Z",
 "found_at": "2026-12-05T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"PhD"
+],
+"degree": "Bachelor's or PhD",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4490764483",
@@ -38228,78 +38231,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Internship"
-},
-{
-"id": "4486951702",
-"source": "LinkedIn",
-"title": "Intern, R&D Undergradudate Year-Round -  Center for Integrated Nanotechnologies (CINT), Onsite",
-"company": "Sandia National Laboratories",
-"location": "Albuquerque, NM",
-"url": "https://www.linkedin.com/jobs/view/intern-r-d-undergradudate-year-round-center-for-integrated-nanotechnologies-cint-onsite-at-sandia-national-laboratories-4486951702",
-"posted_at": "2026-11-22T05:54Z",
-"found_at": "2026-11-22T06:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Remote",
-"employment": "Full-time"
-},
-{
-"id": "4493318665",
-"source": "LinkedIn",
-"title": "2027 Critical Skills Development Intern - Remote",
-"company": "Northrop Grumman",
-"location": "United States",
-"url": "https://www.linkedin.com/jobs/view/2027-critical-skills-development-intern-remote-at-northrop-grumman-4493318665",
-"posted_at": "2026-11-22T05:49Z",
-"found_at": "2026-11-22T06:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "4493337174",
-"source": "LinkedIn",
-"title": "SUMMER INTERN - STATE FARM AGENT TEAM MEMBER",
-"company": "Kevin Craft - State Farm Insurance Agent",
-"location": "Guthrie, OK",
-"url": "https://www.linkedin.com/jobs/view/summer-intern-state-farm-agent-team-member-at-kevin-craft-state-farm-insurance-agent-4493337174",
-"posted_at": "2026-11-22T05:39Z",
-"found_at": "2026-11-22T06:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4492337663",
-"source": "LinkedIn",
-"title": "Thermal Engineering Intern",
-"company": "BeamSphere",
-"location": "Los Angeles, CA",
-"url": "https://www.linkedin.com/jobs/view/thermal-engineering-intern-at-beamsphere-4492337663",
-"posted_at": "2026-11-22T05:11Z",
-"found_at": "2026-11-22T06:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Remote",
-"employment": "Full-time"
 },
 {
 "id": "6b03b5d4754c32e575312edb",
