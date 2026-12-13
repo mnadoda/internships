@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-13T12:11Z",
-"count": 2211,
+"generated_at": "2026-12-13T13:11Z",
+"count": 2212,
 "jobs": [
+{
+"id": "4459455807",
+"source": "LinkedIn",
+"title": "Pine Mountain Summer Intern 2027",
+"company": "Milliken & Company",
+"location": "Pine Mountain, GA",
+"url": "https://www.linkedin.com/jobs/view/pine-mountain-summer-intern-2027-at-milliken-company-4459455807",
+"posted_at": "2026-12-13T13:07Z",
+"found_at": "2026-12-13T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4467571660",
+"source": "LinkedIn",
+"title": "Analytics Engineering Intern",
+"company": "Greystar",
+"location": "Texas, United States",
+"url": "https://www.linkedin.com/jobs/view/analytics-engineering-intern-at-greystar-4467571660",
+"posted_at": "2026-12-13T12:44Z",
+"found_at": "2026-12-13T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4485103874",
 "source": "LinkedIn",
@@ -10858,11 +10890,13 @@
 "posted_at": "2026-12-05T16:17Z",
 "found_at": "2026-12-05T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4465376939",
@@ -38113,22 +38147,6 @@
 ],
 "degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6b0093f9dfa58e4c244dc797",
-"source": "Jobright",
-"title": "Graduate Intern – R&D Execution, Operations & Strategy (R&D EOS)(summer 2027)",
-"company": "Amgen",
-"location": "Washington, DC",
-"url": "https://careers.amgen.com/en/job/washington-d-c/graduate-intern-r-and-d-execution-operations-and-strategy-r-and-d-eos-summer-2027/87/103564600000",
-"posted_at": "2026-11-22T11:41Z",
-"found_at": "2026-11-22T13:07Z",
-"score": 89,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
 "work_model": "Onsite",
 "employment": "Internship"
 },
