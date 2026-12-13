@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-13T15:11Z",
-"count": 2201,
+"generated_at": "2026-12-13T16:11Z",
+"count": 2199,
 "jobs": [
 {
 "id": "4446261355",
@@ -10904,11 +10904,13 @@
 "posted_at": "2026-12-05T18:07Z",
 "found_at": "2026-12-05T19:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4498899928",
@@ -37913,44 +37915,6 @@
 "work_auth": "Authorization required",
 "work_model": "Not specified",
 "employment": "Internship"
-},
-{
-"id": "4468818169",
-"source": "LinkedIn",
-"title": "Summer Intern - Agile Management Solutions",
-"company": "The Options Clearing Corporation (OCC)",
-"location": "Greater Chicago Area",
-"url": "https://www.linkedin.com/jobs/view/summer-intern-agile-management-solutions-at-the-options-clearing-corporation-occ-4468818169",
-"posted_at": "2026-11-22T15:28Z",
-"found_at": "2026-11-22T16:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Full-time"
-},
-{
-"id": "4460385275",
-"source": "LinkedIn",
-"title": "Human Resources Intern | Summer 2027",
-"company": "Tractor Supply Company",
-"location": "Brentwood, TN",
-"url": "https://www.linkedin.com/jobs/view/human-resources-intern-summer-2027-at-tractor-supply-company-4460385275",
-"posted_at": "2026-11-22T15:24Z",
-"found_at": "2026-11-22T16:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Part-time"
 },
 {
 "id": "6b03b5d4754c32e575312edb",
