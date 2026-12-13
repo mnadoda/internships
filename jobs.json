@@ -1,7 +1,23 @@
 {
-"generated_at": "2026-12-13T03:12Z",
-"count": 2227,
+"generated_at": "2026-12-13T04:11Z",
+"count": 2228,
 "jobs": [
+{
+"id": "4501752349",
+"source": "LinkedIn",
+"title": "Human Interactive Driving Research Intern, Decision-Making for Driving at the Limits",
+"company": "Toyota Research Institute",
+"location": "Los Altos, CA",
+"url": "https://www.linkedin.com/jobs/view/human-interactive-driving-research-intern-decision-making-for-driving-at-the-limits-at-toyota-research-institute-4501752349",
+"posted_at": "2026-12-13T04:02Z",
+"found_at": "2026-12-13T04:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4499568483",
 "source": "LinkedIn",
@@ -10670,9 +10686,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Volunteer"
 },
 {
 "id": "4464812593",
