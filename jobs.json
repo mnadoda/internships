@@ -1,7 +1,41 @@
 {
-"generated_at": "2026-12-13T11:10Z",
-"count": 2219,
+"generated_at": "2026-12-13T12:11Z",
+"count": 2211,
 "jobs": [
+{
+"id": "4485103874",
+"source": "LinkedIn",
+"title": "Summer 2027 Risk Management Intern-Norfolk, VA",
+"company": "Harbor Group Management Company",
+"location": "Norfolk, VA",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-risk-management-intern-norfolk-va-at-harbor-group-management-company-4485103874",
+"posted_at": "2026-12-13T11:19Z",
+"found_at": "2026-12-13T12:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501771525",
+"source": "LinkedIn",
+"title": "Undergrad Intern - Operations - New Albany, OH (Summer 2027)",
+"company": "Amgen",
+"location": "New Albany, OH",
+"url": "https://www.linkedin.com/jobs/view/undergrad-intern-operations-new-albany-oh-summer-2027-at-amgen-4501771525",
+"posted_at": "2026-12-13T11:07Z",
+"found_at": "2026-12-13T12:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4458670933",
 "source": "LinkedIn",
@@ -38083,62 +38117,6 @@
 "employment": "Internship"
 },
 {
-"id": "4458938027",
-"source": "LinkedIn",
-"title": "Environmental Engineering Intern, Summer 2027",
-"company": "Ahlstrom",
-"location": "Stevens Point, WI",
-"url": "https://www.linkedin.com/jobs/view/environmental-engineering-intern-summer-2027-at-ahlstrom-4458938027",
-"posted_at": "2026-11-22T12:02Z",
-"found_at": "2026-11-22T12:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Authorization required",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "4468096223",
-"source": "LinkedIn",
-"title": "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship – Summer 2027",
-"company": "Qualcomm",
-"location": "Austin, TX",
-"url": "https://www.linkedin.com/jobs/view/hardware-cpu-gpu-soc-digital-design-dv-engineering-internship-%E2%80%93-summer-2027-at-qualcomm-4468096223",
-"posted_at": "2026-11-22T11:53Z",
-"found_at": "2026-11-22T12:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"degree": "Bachelor's or Master's or PhD",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4493353945",
-"source": "LinkedIn",
-"title": "Graduate Intern – R&D Execution, Operations & Strategy (R&D EOS)(summer 2027)",
-"company": "Amgen",
-"location": "United States",
-"url": "https://www.linkedin.com/jobs/view/graduate-intern-%E2%80%93-r-d-execution-operations-strategy-r-d-eos-summer-2027-at-amgen-4493353945",
-"posted_at": "2026-11-22T11:41Z",
-"found_at": "2026-11-22T12:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"degree": "Bachelor's or Master's or PhD",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
 "id": "6b0093f9dfa58e4c244dc797",
 "source": "Jobright",
 "title": "Graduate Intern – R&D Execution, Operations & Strategy (R&D EOS)(summer 2027)",
@@ -38153,132 +38131,6 @@
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
 "employment": "Internship"
-},
-{
-"id": "4492352549",
-"source": "LinkedIn",
-"title": "Grid Integration and Analysis Intern",
-"company": "Future Mode",
-"location": "Houston, TX",
-"url": "https://www.linkedin.com/jobs/view/grid-integration-and-analysis-intern-at-future-mode-4492352549",
-"posted_at": "2026-11-22T11:32Z",
-"found_at": "2026-11-22T12:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4458048017",
-"source": "LinkedIn",
-"title": "Transportation Intern - Roadway",
-"company": "Garver",
-"location": "Huntsville, AL",
-"url": "https://www.linkedin.com/jobs/view/transportation-intern-roadway-at-garver-4458048017",
-"posted_at": "2026-11-22T11:22Z",
-"found_at": "2026-11-22T12:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Volunteer"
-},
-{
-"id": "4469254129",
-"source": "LinkedIn",
-"title": "UX Design Intern (Summer 2027)",
-"company": "Vertiv",
-"location": "Westerville, OH",
-"url": "https://www.linkedin.com/jobs/view/ux-design-intern-summer-2027-at-vertiv-4469254129",
-"posted_at": "2026-11-22T11:13Z",
-"found_at": "2026-11-22T12:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4483940537",
-"source": "LinkedIn",
-"title": "Power Distribution Intern",
-"company": "TRC Companies, Inc.",
-"location": "Phoenix, AZ",
-"url": "https://www.linkedin.com/jobs/view/power-distribution-intern-at-trc-companies-inc-4483940537",
-"posted_at": "2026-11-22T11:07Z",
-"found_at": "2026-11-22T12:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Part-time"
-},
-{
-"id": "4483934808",
-"source": "LinkedIn",
-"title": "Power Distribution Intern",
-"company": "TRC Companies, Inc.",
-"location": "Carrollton, GA",
-"url": "https://www.linkedin.com/jobs/view/power-distribution-intern-at-trc-companies-inc-4483934808",
-"posted_at": "2026-11-22T11:07Z",
-"found_at": "2026-11-22T12:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Part-time"
-},
-{
-"id": "4469279991",
-"source": "LinkedIn",
-"title": "Intern/Co-op - Environmental (Summer 2027)",
-"company": "Langan Engineering & Environmental Services",
-"location": "Miami, FL",
-"url": "https://www.linkedin.com/jobs/view/intern-co-op-environmental-summer-2027-at-langan-engineering-environmental-services-4469279991",
-"posted_at": "2026-11-22T11:07Z",
-"found_at": "2026-11-22T12:07Z",
-"score": null,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Temporary"
-},
-{
-"id": "4458676469",
-"source": "LinkedIn",
-"title": "Traveling Intern - In-Plant Special Projects Division",
-"company": "Gray",
-"location": "Franklin, TN",
-"url": "https://www.linkedin.com/jobs/view/traveling-intern-in-plant-special-projects-division-at-gray-4458676469",
-"posted_at": "2026-11-22T11:07Z",
-"found_at": "2026-11-22T12:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Volunteer"
 },
 {
 "id": "6b03b5d4754c32e575312edb",
