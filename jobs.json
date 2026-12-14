@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-14T08:12Z",
-"count": 2198,
+"generated_at": "2026-12-14T09:11Z",
+"count": 2194,
 "jobs": [
 {
 "id": "4499944407",
@@ -49,6 +49,22 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": ""
+},
+{
+"id": "6b1f9676a3e8a71b2c7dd4ac",
+"source": "Jobright",
+"title": "Internship - Global Retail Client Experience",
+"company": "Tiffany & Co.",
+"location": "New York, NY",
+"url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174",
+"posted_at": "2026-12-14T07:10Z",
+"found_at": "2026-12-14T09:07Z",
+"score": 83,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4501929276",
@@ -37725,93 +37741,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Internship"
-},
-{
-"id": "4430283781",
-"source": "LinkedIn",
-"title": "Analytics Internship: Summer 2027",
-"company": "Susquehanna International Group",
-"location": "Richmond, VA",
-"url": "https://www.linkedin.com/jobs/view/analytics-internship-summer-2027-at-susquehanna-international-group-4430283781",
-"posted_at": "2026-11-23T09:07Z",
-"found_at": "2026-11-23T09:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4477202861",
-"source": "LinkedIn",
-"title": "Intern - Fab Equipment Maintenance Technician",
-"company": "Micron Technology",
-"location": "Manassas, VA",
-"url": "https://www.linkedin.com/jobs/view/intern-fab-equipment-maintenance-technician-at-micron-technology-4477202861",
-"posted_at": "2026-11-23T09:05Z",
-"found_at": "2026-11-23T09:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Full-time"
-},
-{
-"id": "4420747186",
-"source": "LinkedIn",
-"title": "ETF Sales Internship: Summer 2027",
-"company": "Susquehanna International Group",
-"location": "Bala-Cynwyd, PA",
-"url": "https://www.linkedin.com/jobs/view/etf-sales-internship-summer-2027-at-susquehanna-international-group-4420747186",
-"posted_at": "2026-11-23T09:05Z",
-"found_at": "2026-11-23T09:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Onsite",
-"employment": "Volunteer"
-},
-{
-"id": "4486129304",
-"source": "LinkedIn",
-"title": "Ad Sales and Revenue Solutions Intern",
-"company": "Roku",
-"location": "New York, NY",
-"url": "https://www.linkedin.com/jobs/view/ad-sales-and-revenue-solutions-intern-at-roku-4486129304",
-"posted_at": "2026-11-23T09:02Z",
-"found_at": "2026-11-23T09:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Volunteer"
-},
-{
-"id": "4486130285",
-"source": "LinkedIn",
-"title": "Software Engineer Intern, AI Engineering",
-"company": "Roku",
-"location": "San Jose, CA",
-"url": "https://www.linkedin.com/jobs/view/software-engineer-intern-ai-engineering-at-roku-4486130285",
-"posted_at": "2026-11-23T09:02Z",
-"found_at": "2026-11-23T09:07Z",
-"score": null,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Volunteer"
 },
 {
 "id": "6b038897ba759e898387a643",
