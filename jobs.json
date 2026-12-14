@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-13T23:10Z",
-"count": 2197,
+"generated_at": "2026-12-14T00:10Z",
+"count": 2194,
 "jobs": [
 {
 "id": "4501791871",
@@ -11156,11 +11156,13 @@
 "posted_at": "2026-12-05T20:56Z",
 "found_at": "2026-12-05T21:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4496162883",
@@ -37791,63 +37793,6 @@
 "degree": "Not specified",
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "4493536935",
-"source": "LinkedIn",
-"title": "Environmental Engineering Co-op (Boston, MA)",
-"company": "Brown and Caldwell",
-"location": "Andover, MA",
-"url": "https://www.linkedin.com/jobs/view/environmental-engineering-co-op-boston-ma-at-brown-and-caldwell-4493536935",
-"posted_at": "2026-11-22T23:19Z",
-"found_at": "2026-11-23T00:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4493543606",
-"source": "LinkedIn",
-"title": "Environmental Engineering Co-op (Boston, MA)",
-"company": "Brown and Caldwell",
-"location": "Boston, MA",
-"url": "https://www.linkedin.com/jobs/view/environmental-engineering-co-op-boston-ma-at-brown-and-caldwell-4493543606",
-"posted_at": "2026-11-22T23:19Z",
-"found_at": "2026-11-23T00:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4492371324",
-"source": "LinkedIn",
-"title": "Security Analyst Intern",
-"company": "Future Mode",
-"location": "Culver City, CA",
-"url": "https://www.linkedin.com/jobs/view/security-analyst-intern-at-future-mode-4492371324",
-"posted_at": "2026-11-22T23:11Z",
-"found_at": "2026-11-23T00:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
 "employment": "Internship"
 },
 {
