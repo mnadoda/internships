@@ -1,7 +1,45 @@
 {
-"generated_at": "2026-12-14T13:11Z",
-"count": 2176,
+"generated_at": "2026-12-14T14:11Z",
+"count": 2177,
 "jobs": [
+{
+"id": "4499984538",
+"source": "LinkedIn",
+"title": "Business Analyst Intern",
+"company": "BrilliaCore",
+"location": "Richmond, VA",
+"url": "https://www.linkedin.com/jobs/view/business-analyst-intern-at-brilliacore-4499984538",
+"posted_at": "2026-12-14T13:37Z",
+"found_at": "2026-12-14T14:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4476892392",
+"source": "LinkedIn",
+"title": "Electrical Engineer Internship - Summer 2027",
+"company": "P2S",
+"location": "Long Beach, CA",
+"url": "https://www.linkedin.com/jobs/view/electrical-engineer-internship-summer-2027-at-p2s-4476892392",
+"posted_at": "2026-12-14T13:07Z",
+"found_at": "2026-12-14T14:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Onsite",
+"employment": "Volunteer"
+},
 {
 "id": "4499995025",
 "source": "LinkedIn",
@@ -37394,22 +37432,6 @@
 "degree": "Not specified",
 "work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "6b044565526905eb2bcf5b33",
-"source": "Jobright",
-"title": "Shopper Insights Intern",
-"company": "StratosNex",
-"location": "El Segundo, CA",
-"url": "https://www.linkedin.com/jobs/view/4492621139",
-"posted_at": "2026-11-23T13:53Z",
-"found_at": "2026-11-23T14:07Z",
-"score": 82,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
 "employment": "Internship"
 },
 {
