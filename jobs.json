@@ -1,7 +1,105 @@
 {
-"generated_at": "2026-12-14T02:11Z",
-"count": 2198,
+"generated_at": "2026-12-14T03:11Z",
+"count": 2204,
 "jobs": [
+{
+"id": "4501539722",
+"source": "LinkedIn",
+"title": "IT Talent Acquisition / Recruiting / Sourcer Intern (Paid)",
+"company": "Delta Computer Consulting",
+"location": "Torrance, CA",
+"url": "https://www.linkedin.com/jobs/view/it-talent-acquisition-recruiting-sourcer-intern-paid-at-delta-computer-consulting-4501539722",
+"posted_at": "2026-12-14T02:34Z",
+"found_at": "2026-12-14T03:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501908419",
+"source": "LinkedIn",
+"title": "Social Media & NIL Athlete Engagement Intern",
+"company": "Electro",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/social-media-nil-athlete-engagement-intern-at-electro-4501908419",
+"posted_at": "2026-12-14T02:24Z",
+"found_at": "2026-12-14T03:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4500933627",
+"source": "LinkedIn",
+"title": "Accounting & AI Operations Intern",
+"company": "Fostr",
+"location": "Hackensack, NJ",
+"url": "https://www.linkedin.com/jobs/view/accounting-ai-operations-intern-at-fostr-4500933627",
+"posted_at": "2026-12-14T02:20Z",
+"found_at": "2026-12-14T03:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4500943063",
+"source": "LinkedIn",
+"title": "Social Media & Content Intern",
+"company": "Vent Now",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/social-media-content-intern-at-vent-now-4500943063",
+"posted_at": "2026-12-14T02:18Z",
+"found_at": "2026-12-14T03:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4499921913",
+"source": "LinkedIn",
+"title": "Supply Chain & Operations Intern",
+"company": "Novareth",
+"location": "Sidney, OH",
+"url": "https://www.linkedin.com/jobs/view/supply-chain-operations-intern-at-novareth-4499921913",
+"posted_at": "2026-12-14T02:15Z",
+"found_at": "2026-12-14T03:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4501918127",
+"source": "LinkedIn",
+"title": "Mechanical Engineering Intern",
+"company": "Warker LLC",
+"location": "Sandusky, OH",
+"url": "https://www.linkedin.com/jobs/view/mechanical-engineering-intern-at-warker-llc-4501918127",
+"posted_at": "2026-12-14T02:07Z",
+"found_at": "2026-12-14T03:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4499927070",
 "source": "LinkedIn",
@@ -11492,7 +11590,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4497776020",
@@ -11507,8 +11605,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Full-time"
 },
 {
 "id": "4498932166",
