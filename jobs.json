@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-14T14:11Z",
-"count": 2177,
+"generated_at": "2026-12-14T15:11Z",
+"count": 2179,
 "jobs": [
+{
+"id": "4501990108",
+"source": "LinkedIn",
+"title": "Social Media Strategy Intern",
+"company": "DW1",
+"location": "Peachtree Corners, GA",
+"url": "https://www.linkedin.com/jobs/view/social-media-strategy-intern-at-dw1-4501990108",
+"posted_at": "2026-12-14T15:05Z",
+"found_at": "2026-12-14T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4483579883",
+"source": "LinkedIn",
+"title": "Summer 2027 Engineering & Technical Internship Opportunities",
+"company": "Hanwha Philly Shipyard",
+"location": "Philadelphia, PA",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-engineering-technical-internship-opportunities-at-hanwha-philly-shipyard-4483579883",
+"posted_at": "2026-12-14T14:29Z",
+"found_at": "2026-12-14T15:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4499984538",
 "source": "LinkedIn",
@@ -12070,8 +12102,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4497778017",
