@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-15T19:10Z",
-"count": 2105,
+"generated_at": "2026-12-15T20:14Z",
+"count": 2103,
 "jobs": [
 {
 "id": "6b2150511622c669628f9068",
@@ -11691,11 +11691,14 @@
 "posted_at": "2026-12-07T02:59Z",
 "found_at": "2026-12-07T03:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4496437004",
@@ -11774,8 +11777,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4498030598",
@@ -11823,7 +11826,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Remote",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4498023727",
@@ -36154,40 +36157,6 @@
 "degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "6a96d609246d697dcee016da",
-"source": "Jobright",
-"title": "2027 Summer Business Analyst",
-"company": "Activate Consulting",
-"location": "New York, NY",
-"url": "https://activateconsulting.applytojob.com/apply/3JDuAkKAkT/2027-Summer-Business-Analyst",
-"posted_at": "2026-11-24T18:37Z",
-"found_at": "2026-11-24T20:07Z",
-"score": 90,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6b05e9070e7eacd1ea64458e",
-"source": "Jobright",
-"title": "Strategy Intern",
-"company": "Vertex Inc.",
-"location": "United States",
-"url": "https://vertexinc.wd1.myworkdayjobs.com/vertexinc/job/Remote-USA/Strategy-Intern_JR102780-1",
-"posted_at": "2026-11-24T00:00Z",
-"found_at": "2026-11-24T20:07Z",
-"score": 88,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Sponsorship available",
-"work_model": "Remote",
 "employment": "Internship"
 },
 {
