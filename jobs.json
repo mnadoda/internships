@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-15T10:11Z",
-"count": 2147,
+"generated_at": "2026-12-15T11:12Z",
+"count": 2141,
 "jobs": [
+{
+"id": "4501473220",
+"source": "LinkedIn",
+"title": "Insurance Intern Summer 2027 (Pulte Insurance Agency)",
+"company": "PulteGroup",
+"location": "Coppell, TX",
+"url": "https://www.linkedin.com/jobs/view/insurance-intern-summer-2027-pulte-insurance-agency-at-pultegroup-4501473220",
+"posted_at": "2026-12-15T10:49Z",
+"found_at": "2026-12-15T11:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4501462544",
+"source": "LinkedIn",
+"title": "Customer Care Intern Summer 2027 - Minnesota",
+"company": "PulteGroup",
+"location": "Greater Minneapolis-St. Paul Area",
+"url": "https://www.linkedin.com/jobs/view/customer-care-intern-summer-2027-minnesota-at-pultegroup-4501462544",
+"posted_at": "2026-12-15T10:49Z",
+"found_at": "2026-12-15T11:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4502638567",
+"source": "LinkedIn",
+"title": "2027 Summer Creative Internship",
+"company": "&Barr",
+"location": "Orlando, FL",
+"url": "https://www.linkedin.com/jobs/view/2027-summer-creative-internship-at-barr-4502638567",
+"posted_at": "2026-12-15T10:33Z",
+"found_at": "2026-12-15T11:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4481656491",
 "source": "LinkedIn",
@@ -36704,42 +36752,6 @@
 "employment": "Full-time"
 },
 {
-"id": "4494110725",
-"source": "LinkedIn",
-"title": "Financial Analyst Intern -  Minneapolis, MN (Starting Summer, 2027)",
-"company": "Target",
-"location": "Minneapolis, MN",
-"url": "https://www.linkedin.com/jobs/view/financial-analyst-intern-minneapolis-mn-starting-summer-2027-at-target-4494110725",
-"posted_at": "2026-11-24T11:04Z",
-"found_at": "2026-11-24T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4494115444",
-"source": "LinkedIn",
-"title": "Summer 2027 Intern - Business Transformation Analyst",
-"company": "Keurig Dr Pepper Inc.",
-"location": "Frisco, TX",
-"url": "https://www.linkedin.com/jobs/view/summer-2027-intern-business-transformation-analyst-at-keurig-dr-pepper-inc-4494115444",
-"posted_at": "2026-11-24T11:03Z",
-"found_at": "2026-11-24T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
 "id": "6acd3cd0002e496d4bef1421",
 "source": "Jobright",
 "title": "Business and Administrative Intern - Strategy Analyst, CCO Strategy and Program Management",
@@ -36754,133 +36766,6 @@
 "work_auth": "Sponsorship available",
 "work_model": "Onsite",
 "employment": "Internship"
-},
-{
-"id": "4494119368",
-"source": "LinkedIn",
-"title": "2027 Property Management Intern - Summer (Multiple Locations)",
-"company": "CBRE",
-"location": "Dallas, TX",
-"url": "https://www.linkedin.com/jobs/view/2027-property-management-intern-summer-multiple-locations-at-cbre-4494119368",
-"posted_at": "2026-11-24T10:56Z",
-"found_at": "2026-11-24T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"degree": "Bachelor's or Master's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4460066361",
-"source": "LinkedIn",
-"title": "Intern, Architecture Design",
-"company": "Gray AES",
-"location": "Atlanta, GA",
-"url": "https://www.linkedin.com/jobs/view/intern-architecture-design-at-gray-aes-4460066361",
-"posted_at": "2026-11-24T10:28Z",
-"found_at": "2026-11-24T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Authorization required",
-"work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "4494114273",
-"source": "LinkedIn",
-"title": "GIS Intern",
-"company": "Fervo Energy",
-"location": "Salt Lake City, UT",
-"url": "https://www.linkedin.com/jobs/view/gis-intern-at-fervo-energy-4494114273",
-"posted_at": "2026-11-24T10:15Z",
-"found_at": "2026-11-24T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's",
-"Master's",
-"PhD"
-],
-"degree": "Bachelor's or Master's or PhD",
-"work_auth": "Not specified",
-"work_model": "Hybrid",
-"employment": "Volunteer"
-},
-{
-"id": "4424111015",
-"source": "LinkedIn",
-"title": "Summer Intern",
-"company": "Comfort Systems USA",
-"location": "Greater Houston",
-"url": "https://www.linkedin.com/jobs/view/summer-intern-at-comfort-systems-usa-4424111015",
-"posted_at": "2026-11-24T10:11Z",
-"found_at": "2026-11-24T11:07Z",
-"score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4486417208",
-"source": "LinkedIn",
-"title": "Operations Analyst Intern - Summer of 2027",
-"company": "Jewelers Mutual Group",
-"location": "Neenah, WI",
-"url": "https://www.linkedin.com/jobs/view/operations-analyst-intern-summer-of-2027-at-jewelers-mutual-group-4486417208",
-"posted_at": "2026-11-24T10:07Z",
-"found_at": "2026-11-24T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4477919162",
-"source": "LinkedIn",
-"title": "Site Civil Intern (Summer 2027)",
-"company": "HDR",
-"location": "Greenville, SC",
-"url": "https://www.linkedin.com/jobs/view/site-civil-intern-summer-2027-at-hdr-4477919162",
-"posted_at": "2026-11-24T10:07Z",
-"found_at": "2026-11-24T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
-},
-{
-"id": "4477907463",
-"source": "LinkedIn",
-"title": "Site Civil Intern (Summer 2027)",
-"company": "HDR",
-"location": "Charleston County, SC",
-"url": "https://www.linkedin.com/jobs/view/site-civil-intern-summer-2027-at-hdr-4477907463",
-"posted_at": "2026-11-24T10:07Z",
-"found_at": "2026-11-24T11:07Z",
-"score": null,
-"degrees": [
-"Bachelor's"
-],
-"degree": "Bachelor's",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": "Full-time"
 },
 {
 "id": "6b05dbfdd43f730eab596cdd",
