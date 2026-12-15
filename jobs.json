@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-15T22:17Z",
-"count": 2111,
+"generated_at": "2026-12-15T23:11Z",
+"count": 2112,
 "jobs": [
 {
 "id": "4501847095",
@@ -1069,6 +1069,22 @@
 "posted_at": "2026-12-15T00:00Z",
 "found_at": "2026-12-15T22:08Z",
 "score": 84,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
+{
+"id": "6b21c814f16ddea9fb4c2ba1",
+"source": "Jobright",
+"title": "Strategic Planning Intern-2",
+"company": "Children's Healthcare of Atlanta",
+"location": "Brookhaven, GA",
+"url": "https://careers.choa.org/us/en/job/CHOAUSR39676EXTERNALENUS/strategic-planning-intern-2",
+"posted_at": "2026-12-15T00:00Z",
+"found_at": "2026-12-15T23:07Z",
+"score": 87,
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Sponsorship available",
@@ -11832,11 +11848,13 @@
 "posted_at": "2026-12-07T04:41Z",
 "found_at": "2026-12-07T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4498063388",
@@ -12019,7 +12037,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4496417825",
@@ -12035,7 +12053,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4498036703",
@@ -12050,8 +12068,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4498051005",
@@ -12067,7 +12085,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Remote",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4498036587",
@@ -12117,8 +12135,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4498032369",
