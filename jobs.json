@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-15T02:11Z",
+"generated_at": "2026-12-15T03:12Z",
 "count": 2156,
 "jobs": [
 {
@@ -12361,11 +12361,15 @@
 "posted_at": "2026-12-06T04:45Z",
 "found_at": "2026-12-06T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"degree": "Bachelor's or Master's or PhD",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Volunteer"
 },
 {
 "id": "4497778492",
@@ -12377,11 +12381,14 @@
 "posted_at": "2026-12-06T04:36Z",
 "found_at": "2026-12-06T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4498939787",
@@ -12393,11 +12400,13 @@
 "posted_at": "2026-12-06T04:20Z",
 "found_at": "2026-12-06T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4489642321",
@@ -12409,11 +12418,13 @@
 "posted_at": "2026-12-06T04:12Z",
 "found_at": "2026-12-06T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"PhD"
+],
+"degree": "PhD",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Volunteer"
 },
 {
 "id": "4496198143",
@@ -12425,11 +12436,13 @@
 "posted_at": "2026-12-06T04:07Z",
 "found_at": "2026-12-06T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Volunteer"
 },
 {
 "id": "4496192448",
