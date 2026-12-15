@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-15T13:11Z",
-"count": 2135,
+"generated_at": "2026-12-15T14:10Z",
+"count": 2133,
 "jobs": [
 {
 "id": "4494068505",
@@ -11839,11 +11839,13 @@
 "posted_at": "2026-12-07T00:19Z",
 "found_at": "2026-12-07T01:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Volunteer"
 },
 {
 "id": "4498032044",
@@ -11990,7 +11992,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4496185148",
@@ -12006,7 +12008,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4497354216",
@@ -36638,38 +36640,6 @@
 "work_auth": "Not specified",
 "work_model": "Hybrid",
 "employment": "Volunteer"
-},
-{
-"id": "6b058dad2cb8a4d8561c4eba",
-"source": "Jobright",
-"title": "Fellow Intern",
-"company": "McKinsey & Company",
-"location": "San Jose, CA",
-"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
-"posted_at": "2026-11-24T13:14Z",
-"found_at": "2026-11-24T14:07Z",
-"score": 84,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6acd3cd0002e496d4bef1421",
-"source": "Jobright",
-"title": "Business and Administrative Intern - Strategy Analyst, CCO Strategy and Program Management",
-"company": "Rivian",
-"location": "Palo Alto, CA",
-"url": "https://careers.rivian.com/jobs/34239",
-"posted_at": "2026-11-24T11:02Z",
-"found_at": "2026-11-24T14:07Z",
-"score": 88,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
 },
 {
 "id": "6b05dbfdd43f730eab596cdd",
