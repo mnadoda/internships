@@ -1,7 +1,83 @@
 {
-"generated_at": "2026-12-15T09:11Z",
-"count": 2146,
+"generated_at": "2026-12-15T10:11Z",
+"count": 2147,
 "jobs": [
+{
+"id": "4481656491",
+"source": "LinkedIn",
+"title": "Cyber Security Internship 2027",
+"company": "C.H. Robinson",
+"location": "Eden Prairie, MN",
+"url": "https://www.linkedin.com/jobs/view/cyber-security-internship-2027-at-c-h-robinson-4481656491",
+"posted_at": "2026-12-15T10:07Z",
+"found_at": "2026-12-15T10:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Remote",
+"employment": "Volunteer"
+},
+{
+"id": "4492650924",
+"source": "LinkedIn",
+"title": "Reliability Engineering Intern",
+"company": "Oatey Company",
+"location": "Omaha, NE",
+"url": "https://www.linkedin.com/jobs/view/reliability-engineering-intern-at-oatey-company-4492650924",
+"posted_at": "2026-12-15T09:33Z",
+"found_at": "2026-12-15T10:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Volunteer"
+},
+{
+"id": "4494035637",
+"source": "LinkedIn",
+"title": "Summer 2027 Intern-Provider Experience",
+"company": "Blue Cross Blue Shield of Michigan",
+"location": "Detroit, MI",
+"url": "https://www.linkedin.com/jobs/view/summer-2027-intern-provider-experience-at-blue-cross-blue-shield-of-michigan-4494035637",
+"posted_at": "2026-12-15T09:31Z",
+"found_at": "2026-12-15T10:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"degree": "Bachelor's or Master's or PhD",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
+{
+"id": "4493937694",
+"source": "LinkedIn",
+"title": "Innovation Intern",
+"company": "Ameren",
+"location": "St Louis, MO",
+"url": "https://www.linkedin.com/jobs/view/innovation-intern-at-ameren-4493937694",
+"posted_at": "2026-12-15T09:25Z",
+"found_at": "2026-12-15T10:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": "Full-time"
+},
 {
 "id": "4460512396",
 "source": "LinkedIn",
@@ -11795,9 +11871,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4498266577",
@@ -11876,8 +11952,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4485200205",
@@ -11889,11 +11965,13 @@
 "posted_at": "2026-12-06T23:07Z",
 "found_at": "2026-12-07T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Full-time"
 },
 {
 "id": "4498973498",
@@ -11905,11 +11983,14 @@
 "posted_at": "2026-12-06T23:07Z",
 "found_at": "2026-12-07T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4498010563",
@@ -11953,11 +12034,13 @@
 "posted_at": "2026-12-06T21:50Z",
 "found_at": "2026-12-06T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Full-time"
 },
 {
 "id": "4498001781",
@@ -11969,11 +12052,13 @@
 "posted_at": "2026-12-06T21:47Z",
 "found_at": "2026-12-06T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4498011235",
@@ -11989,7 +12074,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Remote",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4497797786",
@@ -12019,11 +12104,13 @@
 "posted_at": "2026-12-06T21:07Z",
 "found_at": "2026-12-06T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Volunteer"
 },
 {
 "id": "4496191990",
@@ -12035,11 +12122,13 @@
 "posted_at": "2026-12-06T21:07Z",
 "found_at": "2026-12-06T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4498015043",
@@ -12051,11 +12140,13 @@
 "posted_at": "2026-12-06T21:07Z",
 "found_at": "2026-12-06T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4498005571",
@@ -12067,11 +12158,14 @@
 "posted_at": "2026-12-06T21:07Z",
 "found_at": "2026-12-06T22:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4498011248",
@@ -12087,7 +12181,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Remote",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "6b15be53a46132e54641b588",
@@ -12166,11 +12260,14 @@
 "posted_at": "2026-12-06T18:07Z",
 "found_at": "2026-12-06T19:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4457566763",
@@ -12182,11 +12279,13 @@
 "posted_at": "2026-12-06T16:55Z",
 "found_at": "2026-12-06T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4498010043",
@@ -12202,7 +12301,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4473374034",
@@ -12216,9 +12315,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4465153024",
@@ -12234,7 +12333,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4496417155",
@@ -12248,9 +12347,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
+"work_auth": "Authorization required",
 "work_model": "Remote",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4465887193",
@@ -12262,11 +12361,14 @@
 "posted_at": "2026-12-06T16:07Z",
 "found_at": "2026-12-06T17:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4491246017",
@@ -12282,7 +12384,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4464686797",
@@ -12294,11 +12396,14 @@
 "posted_at": "2026-12-06T14:12Z",
 "found_at": "2026-12-06T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4464825352",
@@ -12313,8 +12418,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Hybrid",
+"employment": "Part-time"
 },
 {
 "id": "4483184014",
@@ -12326,11 +12431,13 @@
 "posted_at": "2026-12-06T14:07Z",
 "found_at": "2026-12-06T15:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4496411276",
@@ -12342,11 +12449,13 @@
 "posted_at": "2026-12-06T13:06Z",
 "found_at": "2026-12-06T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Internship"
 },
 {
 "id": "4475042083",
@@ -12358,11 +12467,14 @@
 "posted_at": "2026-12-06T12:34Z",
 "found_at": "2026-12-06T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"PhD"
+],
+"degree": "Bachelor's or PhD",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Volunteer"
 },
 {
 "id": "4496405466",
@@ -12374,11 +12486,14 @@
 "posted_at": "2026-12-06T12:13Z",
 "found_at": "2026-12-06T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4496195787",
@@ -12406,11 +12521,13 @@
 "posted_at": "2026-12-06T12:09Z",
 "found_at": "2026-12-06T13:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Onsite",
+"employment": "Full-time"
 },
 {
 "id": "4446303542",
@@ -12422,11 +12539,14 @@
 "posted_at": "2026-12-06T11:38Z",
 "found_at": "2026-12-06T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4475054658",
@@ -12442,7 +12562,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4475059413",
@@ -12474,7 +12594,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Part-time"
 },
 {
 "id": "4456063193",
@@ -12486,11 +12606,14 @@
 "posted_at": "2026-12-06T11:07Z",
 "found_at": "2026-12-06T12:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Full-time"
 },
 {
 "id": "4464823538",
@@ -12506,7 +12629,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4465188169",
@@ -12518,11 +12641,13 @@
 "posted_at": "2026-12-06T10:15Z",
 "found_at": "2026-12-06T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4496403451",
@@ -12534,11 +12659,14 @@
 "posted_at": "2026-12-06T10:15Z",
 "found_at": "2026-12-06T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4465184198",
@@ -12550,11 +12678,13 @@
 "posted_at": "2026-12-06T10:07Z",
 "found_at": "2026-12-06T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4477928611",
@@ -12566,11 +12696,13 @@
 "posted_at": "2026-12-06T10:07Z",
 "found_at": "2026-12-06T11:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4472976840",
@@ -12584,9 +12716,9 @@
 "score": null,
 "degrees": [],
 "degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_auth": "Authorization required",
+"work_model": "Remote",
+"employment": "Volunteer"
 },
 {
 "id": "4492001095",
@@ -12598,11 +12730,14 @@
 "posted_at": "2026-12-06T06:49Z",
 "found_at": "2026-12-06T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4497789102",
@@ -12614,11 +12749,13 @@
 "posted_at": "2026-12-06T06:41Z",
 "found_at": "2026-12-06T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's"
+],
+"degree": "Master's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4497790072",
@@ -12630,11 +12767,14 @@
 "posted_at": "2026-12-06T06:39Z",
 "found_at": "2026-12-06T07:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
+"degrees": [
+"Master's",
+"PhD"
+],
+"degree": "Master's or PhD",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Full-time"
 },
 {
 "id": "4496195404",
@@ -36741,54 +36881,6 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Full-time"
-},
-{
-"id": "6b055c343210e87f92af8aa4",
-"source": "Jobright",
-"title": "Business Analyst Intern",
-"company": "McKinsey & Company",
-"location": "Detroit, MI",
-"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
-"posted_at": "2026-11-24T09:43Z",
-"found_at": "2026-11-24T10:07Z",
-"score": 92,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6b055c323210e87f92af8aa3",
-"source": "Jobright",
-"title": "Associate Intern",
-"company": "McKinsey & Company",
-"location": "Boston, MA",
-"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/14918",
-"posted_at": "2026-11-24T09:43Z",
-"found_at": "2026-11-24T10:07Z",
-"score": 87,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6b055c2d8bbd2d7c0a8cd34a",
-"source": "Jobright",
-"title": "Fellow Intern",
-"company": "McKinsey & Company",
-"location": "San Jose, CA",
-"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
-"posted_at": "2026-11-24T09:43Z",
-"found_at": "2026-11-24T10:07Z",
-"score": 87,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
 },
 {
 "id": "6b05dbfdd43f730eab596cdd",
