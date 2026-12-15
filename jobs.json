@@ -1,7 +1,41 @@
 {
-"generated_at": "2026-12-15T12:10Z",
-"count": 2133,
+"generated_at": "2026-12-15T13:11Z",
+"count": 2135,
 "jobs": [
+{
+"id": "4494068505",
+"source": "LinkedIn",
+"title": "Summer Intern - Bridge Design",
+"company": "Larson Design Group",
+"location": "King of Prussia, PA",
+"url": "https://www.linkedin.com/jobs/view/summer-intern-bridge-design-at-larson-design-group-4494068505",
+"posted_at": "2026-12-15T12:32Z",
+"found_at": "2026-12-15T13:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4490166794",
+"source": "LinkedIn",
+"title": "Intern - Client Partnerships",
+"company": "Bread Financial",
+"location": "Columbus, OH",
+"url": "https://www.linkedin.com/jobs/view/intern-client-partnerships-at-bread-financial-4490166794",
+"posted_at": "2026-12-15T12:07Z",
+"found_at": "2026-12-15T13:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Hybrid",
+"employment": "Volunteer"
+},
 {
 "id": "4501473220",
 "source": "LinkedIn",
@@ -12072,11 +12106,14 @@
 "posted_at": "2026-12-06T23:07Z",
 "found_at": "2026-12-07T00:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4498005694",
