@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-15T00:11Z",
-"count": 2159,
+"generated_at": "2026-12-15T01:10Z",
+"count": 2157,
 "jobs": [
 {
 "id": "4498138637",
@@ -12360,8 +12360,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Full-time"
 },
 {
 "id": "4498926756",
@@ -12392,8 +12392,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Part-time"
 },
 {
 "id": "4497251519",
@@ -37010,24 +37010,6 @@
 "employment": "Full-time"
 },
 {
-"id": "6b04d94e7fd2e33bde097de6",
-"source": "Jobright",
-"title": "MBA Intern (Summer 2027)",
-"company": "Health Advances",
-"location": "Newton, MA",
-"url": "https://healthadvances.clearcompany.com/careers/jobs/79049d84-40d5-1a1a-d84e-790088709a8a/apply",
-"posted_at": "2026-11-24T00:24Z",
-"found_at": "2026-11-24T01:07Z",
-"score": 81,
-"degrees": [
-"Master's"
-],
-"degree": "Master's",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
 "id": "6b05dbfdd43f730eab596cdd",
 "source": "Jobright",
 "title": "Networking Strategy and Execution Intern MBA",
@@ -37061,22 +37043,6 @@
 "degree": "Master's",
 "work_auth": "Sponsorship available",
 "work_model": "Remote",
-"employment": "Internship"
-},
-{
-"id": "6b04bf3d7fd2e33bde096e8b",
-"source": "Jobright",
-"title": "Innovation Intern",
-"company": "Ameren",
-"location": "St. Louis, MO",
-"url": "https://ameren.wd1.myworkdayjobs.com/collegiate/job/St-Louis-MO/Innovation-Intern_033797",
-"posted_at": "2026-11-23T23:57Z",
-"found_at": "2026-11-24T01:07Z",
-"score": 90,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
 "employment": "Internship"
 },
 {
