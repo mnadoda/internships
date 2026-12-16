@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T11:10Z",
+"generated_at": "2026-12-16T12:10Z",
 "count": 2086,
 "jobs": [
 {
@@ -12435,8 +12435,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Full-time"
 },
 {
 "id": "4497773752",
@@ -12537,7 +12537,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Remote",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "4498051211",
