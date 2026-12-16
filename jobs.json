@@ -1,7 +1,23 @@
 {
-"generated_at": "2026-12-16T19:11Z",
-"count": 2074,
+"generated_at": "2026-12-16T20:10Z",
+"count": 2075,
 "jobs": [
+{
+"id": "6b22e83ed650a1260a428ca0",
+"source": "Jobright",
+"title": "2027 Summer Intern, Tech Incubation & Acceleration",
+"company": "Samsung Research America (SRA)",
+"location": "Mountain View, CA",
+"url": "https://job-boards.greenhouse.io/embed/job_app?for=samsungresearchamericainternship&token=8981580002",
+"posted_at": "2026-12-16T19:36Z",
+"found_at": "2026-12-16T20:07Z",
+"score": 79,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Onsite",
+"employment": "Internship"
+},
 {
 "id": "4503250533",
 "source": "LinkedIn",
@@ -12615,7 +12631,7 @@
 "degree": "Not specified",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": ""
+"employment": "Internship"
 },
 {
 "id": "6b0388afba759e898387a693",
