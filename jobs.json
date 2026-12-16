@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T01:12Z",
+"generated_at": "2026-12-16T02:10Z",
 "count": 2114,
 "jobs": [
 {
@@ -12117,11 +12117,14 @@
 "posted_at": "2026-12-07T04:07Z",
 "found_at": "2026-12-07T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Onsite",
+"employment": "Internship"
 },
 {
 "id": "4498055171",
