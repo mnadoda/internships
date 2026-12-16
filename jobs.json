@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-15T23:11Z",
+"generated_at": "2026-12-16T00:10Z",
 "count": 2112,
 "jobs": [
 {
@@ -11816,11 +11816,13 @@
 "posted_at": "2026-12-07T05:03Z",
 "found_at": "2026-12-07T05:07Z",
 "score": null,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Authorization required",
+"work_model": "Hybrid",
+"employment": "Full-time"
 },
 {
 "id": "4499217619",
