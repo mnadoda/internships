@@ -1,6 +1,6 @@
 {
-"generated_at": "2026-12-16T17:11Z",
-"count": 2078,
+"generated_at": "2026-12-16T18:10Z",
+"count": 2077,
 "jobs": [
 {
 "id": "4467615418",
@@ -892,6 +892,22 @@
 "work_auth": "Not specified",
 "work_model": "Not specified",
 "employment": "Full-time"
+},
+{
+"id": "6b22ca51a6f00505d4e624d4",
+"source": "Jobright",
+"title": "Maaco Operations Summer Intern",
+"company": "Driven Brands Inc.",
+"location": "Charlotte, NC",
+"url": "https://careers.drivenbrands.com/us/en/job/DBJDBNUSJR131898EXTERNALENUS/maaco-operations-summer-intern",
+"posted_at": "2026-12-16T00:00Z",
+"found_at": "2026-12-16T18:07Z",
+"score": 87,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Sponsorship available",
+"work_model": "Hybrid",
+"employment": "Internship"
 },
 {
 "id": "4501847095",
@@ -35622,38 +35638,6 @@
 "work_auth": "Not specified",
 "work_model": "Onsite",
 "employment": "Full-time"
-},
-{
-"id": "6b071d6120135524ca729e8b",
-"source": "Jobright",
-"title": "Fellow Intern",
-"company": "McKinsey & Company",
-"location": "San Jose, CA",
-"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/20421",
-"posted_at": "2026-11-25T17:39Z",
-"found_at": "2026-11-25T18:07Z",
-"score": 87,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6b071d4508b131a5c6577d7a",
-"source": "Jobright",
-"title": "Business Analyst Intern",
-"company": "McKinsey & Company",
-"location": "Columbus, OH",
-"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/15275",
-"posted_at": "2026-11-25T17:39Z",
-"found_at": "2026-11-25T18:07Z",
-"score": 92,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
 },
 {
 "id": "6acd7d65d113c967e3c7e123",
