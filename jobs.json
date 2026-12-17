@@ -1,7 +1,58 @@
 {
-"generated_at": "2026-12-17T01:11Z",
-"count": 2060,
+"generated_at": "2026-12-17T02:12Z",
+"count": 2061,
 "jobs": [
+{
+"id": "4503295989",
+"source": "LinkedIn",
+"title": "Sales Internship - Workplace Benefits (Summer 2027) *Updated Location - Houston & Charlotte*",
+"company": "Principal Financial Group",
+"location": "Charlotte, NC",
+"url": "https://www.linkedin.com/jobs/view/sales-internship-workplace-benefits-summer-2027-updated-location-houston-charlotte-at-principal-financial-group-4503295989",
+"posted_at": "2026-12-17T01:07Z",
+"found_at": "2026-12-17T02:07Z",
+"score": null,
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"degree": "Bachelor's or Master's",
+"work_auth": "Authorization required",
+"work_model": "Not specified",
+"employment": "Internship"
+},
+{
+"id": "4503407084",
+"source": "LinkedIn",
+"title": "2027 Vendor Management Internship",
+"company": "Symetra",
+"location": "United States",
+"url": "https://www.linkedin.com/jobs/view/2027-vendor-management-internship-at-symetra-4503407084",
+"posted_at": "2026-12-17T01:07Z",
+"found_at": "2026-12-17T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4501636197",
+"source": "LinkedIn",
+"title": "ASPIRE Corporate IT Intern",
+"company": "Ben E. Keith Company",
+"location": "Fort Worth, TX",
+"url": "https://www.linkedin.com/jobs/view/aspire-corporate-it-intern-at-ben-e-keith-company-4501636197",
+"posted_at": "2026-12-17T01:07Z",
+"found_at": "2026-12-17T02:07Z",
+"score": null,
+"degrees": [],
+"degree": "Not specified",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4503298911",
 "source": "LinkedIn",
@@ -12961,8 +13012,8 @@
 "degrees": [],
 "degree": "Not specified",
 "work_auth": "Not specified",
-"work_model": "Not specified",
-"employment": ""
+"work_model": "Remote",
+"employment": "Full-time"
 },
 {
 "id": "4498074639",
@@ -35268,38 +35319,6 @@
 "degree": "Bachelor's",
 "work_auth": "Not specified",
 "work_model": "Not specified",
-"employment": "Internship"
-},
-{
-"id": "6b078cb31c953ffe4a37d81b",
-"source": "Jobright",
-"title": "Associate Intern",
-"company": "McKinsey & Company",
-"location": "St. Louis, MO",
-"url": "https://jobs.mckinsey.com/en_US/careers/ApplicationMethods/14918",
-"posted_at": "2026-11-26T01:34Z",
-"found_at": "2026-11-26T02:07Z",
-"score": 87,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
-"employment": "Internship"
-},
-{
-"id": "6b0765a608b131a5c657a347",
-"source": "Jobright",
-"title": "Commercial Strategy Intern",
-"company": "Advanced Sterilization Products",
-"location": "Everett, WA",
-"url": "https://fortive.eightfold.ai/careers?pid=893398178643",
-"posted_at": "2026-11-26T00:48Z",
-"found_at": "2026-11-26T02:07Z",
-"score": 88,
-"degrees": [],
-"degree": "Not specified",
-"work_auth": "Sponsorship available",
-"work_model": "Onsite",
 "employment": "Internship"
 },
 {
