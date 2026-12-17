@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-16T23:11Z",
-"count": 2059,
+"generated_at": "2026-12-17T00:11Z",
+"count": 2061,
 "jobs": [
+{
+"id": "4503286690",
+"source": "LinkedIn",
+"title": "Financial Planning & Analysis Undergraduate Summer Intern",
+"company": "Centene Corporation",
+"location": "Missouri, United States",
+"url": "https://www.linkedin.com/jobs/view/financial-planning-analysis-undergraduate-summer-intern-at-centene-corporation-4503286690",
+"posted_at": "2026-12-16T23:33Z",
+"found_at": "2026-12-17T00:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
+{
+"id": "4503289411",
+"source": "LinkedIn",
+"title": "Undergraduate Business Internship (Associate in Business - Levels I - IV)",
+"company": "Mission Support and Test Services, LLC",
+"location": "North Las Vegas, NV",
+"url": "https://www.linkedin.com/jobs/view/undergraduate-business-internship-associate-in-business-levels-i-iv-at-mission-support-and-test-services-llc-4503289411",
+"posted_at": "2026-12-16T23:11Z",
+"found_at": "2026-12-17T00:07Z",
+"score": null,
+"degrees": [
+"Bachelor's"
+],
+"degree": "Bachelor's",
+"work_auth": "Not specified",
+"work_model": "Not specified",
+"employment": ""
+},
 {
 "id": "4503275903",
 "source": "LinkedIn",
